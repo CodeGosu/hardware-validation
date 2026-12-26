@@ -7103,9 +7103,9 @@
    ],
    "counts": {
     "working": 41,
-    "partial": 6,
+    "partial": 8,
     "broken": 2,
-    "untested": 20,
+    "untested": 18,
     "na": 0,
     "applicable": 69,
     "working_on_pin": 0,
@@ -7253,6 +7253,17 @@
      "kernel": "461837dc6091",
      "aura": "1.0.0b23.1-1-g839d6986",
      "note": "Fedora 45 -86, OS fw 27.2. FaceTime HD Camera (platform:384000000.isp, /dev/video0) with aurora-camera-denoise confirmed working by owner.",
+     "matches_pin": false
+    },
+    "capture-privacy-overlay": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#capture-privacy-overlay",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92-sweep3.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92-sweep3.md",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). Kernel boot log shows capture_privacy: mode 0 (off: desktops show their own indicator), style auto, panel off: revoke, camera: auto; /sys/class/misc/capture-privacy present, /sys/module/capture_privacy/parameters/ reports camera=auto, mode=0, panel_off=revoke, position=0,0, style=auto, uncovered=0, and /sys/devices/platform/soc/384000000.isp/capture_active reads 0. Remains partial: kernel capture_privacy module, misc device, and ISP capture_active sysfs verified live; GNOME Settings / fullscreen visual overlay test not run on Omarchy/Hyprland.",
      "matches_pin": false
     },
     "wifi": {
@@ -7452,6 +7463,17 @@
      "kernel": "7d329139b7c4",
      "aura": "1.0.0b23.2",
      "note": "Aurora NixOS, OS fw 27.2. wdctl /dev/watchdog0 verified (Apple SoC Watchdog v0, 30s timeout, KEEPALIVEPING 1, exit 0) plus 5 clean reboots and 2 clean power-offs across boots with zero hangs.",
+     "matches_pin": false
+    },
+    "nvram": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#nvram",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92-sweep3.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92-sweep3.md",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). Kernel spi0.0 MTD partition 0x000000700000-0x000000800000 (\"nvram\") live; /sys/class/mtd/mtd0..4 show mtd0=aura_stage1.log (16384 B, ram), mtd1=aura_stage2.log (16384 B, ram), mtd2=adt (507904 B, ram), mtd3=nvram (1048576 B, nor), mtd4=firmware (7340032 B, nor). Remains partial: read-only MTD/NVRAM partition presence verified on running system; startup-disk write and reboot-to-macOS/recovery test deferred (no-reboot session).",
      "matches_pin": false
     },
     "nvme": {
