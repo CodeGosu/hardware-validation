@@ -6228,7 +6228,7 @@
      "start": {
       "state": "working",
       "src": "Boards/j815.md#validation",
-      "kernel": "5c54ae5ad223"
+      "kernel": "2da6454c36e9"
      }
     }
    ],
@@ -6598,13 +6598,26 @@
      "nano_texture": true,
      "source": "https://support.apple.com/en-us/126318",
      "start": {
-      "state": "unknown"
+      "state": "working",
+      "who": "outside tester",
+      "kernel": "ecd83d78d58a",
+      "src": "evidence/j714c/20261225-fedora45-94.md",
+      "note": "40 of 40 GPU cores"
      }
     }
    ],
    "parts": {
     "nvram_flash": {},
-    "internal_storage": {},
+    "internal_storage": {
+     "ssd-ap2048z": {
+      "seen": [
+       {
+        "who": "outside tester",
+        "src": "evidence/j714c/20261225-fedora45-94.md"
+       }
+      ]
+     }
+    },
     "memory_maker": {},
     "panel_controller": {
      "dp855": {
