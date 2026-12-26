@@ -48,14 +48,14 @@ Every feature the board tracks, and which series it applies to. A series only sh
 | <a id="battery"></a>SMC battery + charging (incl. charge limit) (only j316s, j313, j293, j314s, j314c, j316c, j413, j415, j493, j414s, j414c, j416s, j416c, j613, j615, j504, j514s, j516s, j514c, j516c, j514m, j516m, j616s, j713, j604, j715, j614s, j614c, j616c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, k114c, k116s, k116c, j804, j700) | `battery` | 4/6 | 2/7 | 4/9 | 6/7 | 5/11 | 0/1 | 1/1 |  |
 | <a id="magsafe"></a>MagSafe 3 charging + charge LED (amber/green) (only j316s, j314s, j314c, j316c, j413, j415, j414s, j414c, j416s, j416c, j613, j615, j504, j514s, j516s, j514c, j516c, j514m, j516m, j616s, j713, j604, j715, j614s, j614c, j616c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, k114c, k116s, k116c, j804) | `magsafe` | 2/4 | 2/6 | 3/9 | 4/7 | 3/11 | 1/1 |  |  |
 | <a id="usb-pd"></a>USB-C power delivery: charge from any USB-C port, fast charge, power to devices | `usb-pd` | 4/11 | 2/12 | 2/12 | 4/12 | 4/14 | 2/3 | 0/1 |  |
-| <a id="power-profiles"></a>Power profiles (low power / balanced / performance, macOS-like budgets) | `power-profiles` | 4/11 | 2/12 | 4/12 | 6/12 | 7/14 | 1/3 | 1/1 |  |
+| <a id="power-profiles"></a>Power profiles (low power / balanced / performance, macOS-like budgets) | `power-profiles` | 4/11 | 3/12 | 4/12 | 6/12 | 7/14 | 1/3 | 1/1 |  |
 | <a id="cpufreq"></a>CPU frequency scaling (all clusters reach max, idle down) | `cpufreq` | 5/11 | 3/12 | 4/12 | 7/12 | 8/14 | 2/3 | 1/1 |  |
 | <a id="cpuidle"></a>CPU idle states (deep idle, residency) | `cpuidle` | 5/11 | 3/12 | 5/12 | 6/12 | 6/14 | 2/3 | 1/1 |  |
 | <a id="perf-pmu"></a>CPU performance counters (perf on every core type) | `perf-pmu` | 5/11 | 3/12 | 4/12 | 7/12 | 7/14 | 2/3 | 1/1 |  |
 | <a id="sme"></a>Arm SME matrix unit (M4 / A18 Pro and later) (only j616s, j713, j604, j715, j773g, j623, j624, j614s, j773s, j614c, j616c, j575c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, j873s, j775c, j775d, k114c, k116s, k116c, j804, j873g, j833ct, j700) | `sme` |  |  |  | 4/12 | 6/14 | 1/3 | 0/1 |  |
 | <a id="mte"></a>Memory tagging (EMTE / Memory Integrity Enforcement, M5 and later) (only k114s, j813, j815, j704, j714s, j714c, j716s, j716c, j873s, j775c, j775d, k114c, k116s, k116c, j804, j873g, j833ct) | `mte` |  |  |  |  | 5/14 | 2/3 |  |  |
 | <a id="s2idle"></a>Sleep (s2idle) + wake | `s2idle` | 5/11 | 3/12 | 5/12 | 5/12 | 8/14 | 2/3 | 1/1 |  |
-| <a id="deep-sleep"></a>Deep sleep (SoC off) + wake | `deep-sleep` | 4/11 | 2/12 | 3/12 | 4/12 | 5/14 | 1/3 | 1/1 |  |
+| <a id="deep-sleep"></a>Deep sleep (SoC off) + wake | `deep-sleep` | 4/11 | 3/12 | 3/12 | 4/12 | 5/14 | 1/3 | 1/1 |  |
 | <a id="reboot"></a>Reboot, power off, watchdog | `reboot` | 4/11 | 2/12 | 3/12 | 5/12 | 7/14 | 1/3 | 1/1 |  |
 | <a id="nvram"></a>Boot NVRAM: set startup disk, reboot to macOS / recovery | `nvram` | 4/11 | 2/12 | 2/12 | 4/12 | 6/14 | 1/3 | 1/1 |  |
 | <a id="nvme"></a>Internal NVMe storage (ANS): throughput, TRIM, flush across sleep | `nvme` | 4/11 | 2/12 | 4/12 | 5/12 | 7/14 | 2/3 | 1/1 |  |

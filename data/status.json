@@ -7102,14 +7102,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 30,
-    "partial": 10,
+    "working": 32,
+    "partial": 9,
     "broken": 1,
-    "untested": 28,
+    "untested": 27,
     "na": 0,
     "applicable": 69,
     "working_on_pin": 0,
-    "stale_working": 30
+    "stale_working": 32
    },
    "features": {
     "boot": {
@@ -7355,14 +7355,14 @@
      "matches_pin": false
     },
     "power-profiles": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#power-profiles",
-     "date": "2026-12-26",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
-     "kernel": "ecade607cd56",
-     "aura": "1.0.0b23.1",
-     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). power-profiles-daemon exposes balanced (active) and power-saver via platform_profile; runtime profile switching not exercised.",
+     "date": "2026-12-25",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261225-nixos-7.3.0-1ce5def.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261225-nixos-7.3.0-1ce5def.md",
+     "kernel": "1ce5def3908e",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS, OS fw 27.2. power-saver caps the performance clusters at 2400 MHz (7-Zip 55.4 GIPS), balanced allows 3504 MHz (65.9 GIPS). Power draw not compared with macOS.",
      "matches_pin": false
     },
     "cpufreq": {
@@ -7407,6 +7407,17 @@
      "kernel": "461837dc6091",
      "aura": "1.0.0b23.1-1-g839d6986",
      "note": "Fedora 45 -86, OS fw 27.2. Two s2idle suspend/resume cycles with Studio Display attached (deep sleep vetoed by f01ac0000.cio) resumed cleanly with zero GPU or RTKit faults.",
+     "matches_pin": false
+    },
+    "deep-sleep": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#deep-sleep",
+     "date": "2026-12-25",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261225-nixos-deep-sleep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261225-nixos-deep-sleep.md",
+     "kernel": "1ce5def3908e",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS, OS fw 27.2. Four deep sleeps of 4 to 49 minutes in normal use all woke on the same boot; boot object resumes 0 to 3 in one boot, GPU back in 3.2 ms. Sleep power and external displays not tested.",
      "matches_pin": false
     },
     "reboot": {
