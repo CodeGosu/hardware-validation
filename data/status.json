@@ -7102,14 +7102,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 27,
-    "partial": 8,
-    "broken": 0,
-    "untested": 34,
+    "working": 30,
+    "partial": 10,
+    "broken": 1,
+    "untested": 28,
     "na": 0,
     "applicable": 69,
     "working_on_pin": 0,
-    "stale_working": 27
+    "stale_working": 30
    },
    "features": {
     "boot": {
@@ -7154,6 +7154,17 @@
      "kernel": "461837dc6091",
      "aura": "1.0.0b23.1-1-g839d6986",
      "note": "Fedora 45 -86, OS fw 27.2. ProMotion modes 120/60/59.94/50/48/47.95 Hz exposed on eDP-1; owner confirmed refresh-rate switching without DCP faults.",
+     "matches_pin": false
+    },
+    "vrr": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#vrr",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). modetest -M apple -c confirms vrr_capable: 1 on both internal eDP-1 (3024x1964@120Hz) and external DP-3 (3840x2160@144Hz over TB4 dock), and Hyprland enables vrr: true on both. Dynamic refresh sweep not exercised.",
      "matches_pin": false
     },
     "hdr": {
@@ -7244,6 +7255,17 @@
      "note": "Fedora 45 -86, OS fw 27.2. wld0 held a stable 5 GHz 160 MHz link across full-day use (6 GHz untested).",
      "matches_pin": false
     },
+    "wifi-6ghz": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#wifi-6ghz",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). Broadcom BCM4388 (14e4:4434) PHY exposes 6 GHz channels (5955/6115/6435 MHz, 30 dBm); no 6 GHz AP joined in this run.",
+     "matches_pin": false
+    },
     "bluetooth": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#bluetooth",
@@ -7278,14 +7300,14 @@
      "matches_pin": false
     },
     "sep": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#sep",
-     "date": "2026-12-22",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "kernel": "461837dc6091",
-     "aura": "1.0.0b23.1-1-g839d6986",
-     "note": "Fedora 45 -86, OS fw 27.2. apple_sep loaded with /dev/sep-{attest,bio,bio-rearm,key,pnon} and Touch ID auth works; standalone TRNG and secure-storage tests not run.",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). apple_sep ready in 619 ms, 12 endpoints (cntl sbio scrd sse hdcp xars sks xarm hibe pnon skdl stac), trusted key type registered, xART APFS-resolved writes enabled (13 macOS records protected), Touch ID restored 2 enrolled identities across reboot; standalone /dev/hwrng (apple-sep) 256 KiB read passed (Shannon entropy 7.9993 bits/byte, zlib compression ratio 1.0003).",
      "matches_pin": false
     },
     "smc": {
@@ -7332,6 +7354,17 @@
      "note": "Fedora 45 -86, OS fw 27.2. Four tps6598x controllers bound and Studio Display USB-C/TB charging worked; per-port fast-charge wattage not separately measured.",
      "matches_pin": false
     },
+    "power-profiles": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#power-profiles",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). power-profiles-daemon exposes balanced (active) and power-saver via platform_profile; runtime profile switching not exercised.",
+     "matches_pin": false
+    },
     "cpufreq": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#cpufreq",
@@ -7352,6 +7385,17 @@
      "kernel": "461837dc6091",
      "aura": "1.0.0b23.1-1-g839d6986",
      "note": "Fedora 45 -86, OS fw 27.2. apple_idle with menu governor active; both WFI (state0) and CPU PD (state1) accumulated residency across E- and P-clusters.",
+     "matches_pin": false
+    },
+    "perf-pmu": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#perf-pmu",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). apple_blizzard_pmu (CPUs 0-3) and apple_avalanche_pmu (CPUs 4-9) verified via perf_event_open (cycles + instructions) on a pinned 2M-iteration loop across all 3 clusters: cpu0 IPC 3.78 (2,908,932,471 insns), cpu4 IPC 7.01 (2,907,031,976 insns), cpu7 IPC 7.03 (2,906,915,548 insns). Sampling (perf record) not tested.",
      "matches_pin": false
     },
     "s2idle": {
@@ -7398,6 +7442,18 @@
      "note": "Fedora 45 -86, OS fw 27.2. GStreamer 1.28.10 on avd (/dev/video10): v4l2slh264dec, v4l2slh265dec, and v4l2slvp9dec each decoded 12 distinct 640x480 NV12 frames (SHA-256 verified).",
      "matches_pin": false
     },
+    "video-enc": {
+     "state": "broken",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#video-enc",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/8397",
+     "url": "https://github.com/aurora-silicon/linux/issues/8397",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). apple-ave (40d100000.video-codec) fails probe with error -22 (-EINVAL: unexpected firmware segment sizes TEXT 0x13c000 DATA 0x134000), matching aurora-silicon/linux#8397.",
+     "matches_pin": false
+    },
     "jpeg": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#jpeg",
@@ -7429,6 +7485,17 @@
      "kernel": "461837dc6091",
      "aura": "1.0.0b23.1-1-g839d6986",
      "note": "Fedora 45 -86, OS fw 27.2. Thunderbolt domains 0-2 bound; Apple Studio Display USB hub and USB audio worked through full-day use.",
+     "matches_pin": false
+    },
+    "usb4-pcie": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#usb4-pcie",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). Belkin Thunderbolt 4 Dock (domain 2-1) active PCIe tunnel via Intel Thunderbolt 4 Bridge [Goshen Ridge 2020] (0001:01:00.0, 8086:0b26) with 5 downstream PCIe bridges (02-07), Realtek 2.5G LAN (0bda:8156), USB 3.1/3.0/2.0 hubs, USB audio (0bda:48f0), USB storage (05e3:0764), and Logi Bolt receiver (046d:c548). Minor boot/hotplug dmesg: pcieport 0001:02:00.0/04.0 of_irq_parse_pci rc=-22.",
      "matches_pin": false
     },
     "tb-display-tunnel": {
