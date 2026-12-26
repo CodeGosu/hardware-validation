@@ -15554,14 +15554,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 23,
-    "partial": 8,
+    "working": 26,
+    "partial": 9,
     "broken": 1,
-    "untested": 43,
+    "untested": 39,
     "na": 0,
     "applicable": 75,
     "working_on_pin": 0,
-    "stale_working": 23
+    "stale_working": 26
    },
    "features": {
     "boot": {
@@ -15573,6 +15573,17 @@
      "kernel": "844781f1",
      "aura": "1.0.0b17-g5a244b5b",
      "note": "Receipt 2026-11-30: Fedora Aurora Remix 45 Nightly KDE installed with Alpha 27 on macOS 27.2.1, first boot to Plasma. os-fw 26.6.2, system-fw 27.2. kernel-aurora 7.3.0-47 = 844781f1 per linux#3619 (same tester and Mac).",
+     "matches_pin": false
+    },
+    "stub-272": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#stub-272",
+     "date": "2026-12-25",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-power-gpu-stub.md#stub",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-power-gpu-stub.md#stub",
+     "kernel": "1ce5def3908e21552866975449f133e45f7e7183",
+     "aura": "1.0.0b23.2",
+     "note": "OS FW 27.2, iBoot2 mBoot-20457.41.3. System FW reads unknown, iBoot1 mBoot-20457.61.4 (27.3 per adt-collection#20).",
      "matches_pin": false
     },
     "display": {
@@ -15629,6 +15640,17 @@
      "kernel": "84734bd09c79",
      "aura": "1.0.0b20-gfaaeed17",
      "note": "stub 26.6.2. Apple M4 Pro (G16S B1), Mesa 26.3.0-devel git-73256d5c5e: GL 4.6 + GLES 3.2 accelerated, Vulkan 1.4.363 Borealis enumerates rayQuery/meshShader; glmark2 800x600 score 5746.",
+     "matches_pin": false
+    },
+    "gpu-rt-mesh": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#gpu-rt-mesh",
+     "date": "2026-12-25",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-power-gpu-stub.md#ray-query-and-mesh-shaders",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-power-gpu-stub.md#ray-query-and-mesh-shaders",
+     "kernel": "1ce5def3908e21552866975449f133e45f7e7183",
+     "aura": "1.0.0b23.2",
+     "note": "Stub 27.2. Mesa 27.0.0-devel git-6e98bc6c87 (Borealis), G16S B1: ray query matches a CPU calculation for 1.3M rays, task+mesh shader output exact for 1.3M pixels, 0 wrong. Ray tracing pipeline exposed but not tested; no CTS.",
      "matches_pin": false
     },
     "speakers": {
@@ -15752,6 +15774,17 @@
      "note": "stub 26.6.2. MagSafe 3: unplug -> macsmc-ac online 0 / battery Discharging, replug -> online 1; LED green at 100% (user observed); amber charging LED not observed.",
      "matches_pin": false
     },
+    "power-profiles": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#power-profiles",
+     "date": "2026-12-25",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-power-gpu-stub.md#power-profiles",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-power-gpu-stub.md#power-profiles",
+     "kernel": "1ce5def3908e21552866975449f133e45f7e7183",
+     "aura": "1.0.0b23.2",
+     "note": "Stub 27.2. apple-clpc low-power/balanced/performance switch with matching readback. 14-thread load: power-saver 2616 MHz P cores, 16 W system; balanced and performance 4512 MHz, 28-29 W. Restored to balanced. Battery and GPU load not tested.",
+     "matches_pin": false
+    },
     "cpufreq": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#cpufreq",
@@ -15814,6 +15847,17 @@
      "kernel": "844781f1",
      "aura": "1.0.0b17",
      "note": "Receipt 2026-11-30: boot NOR NVRAM writes admitted, panel brightness persisted across reboot. Startup-disk switch (aurora-bless) and reboot to macOS/recovery not exercised.",
+     "matches_pin": false
+    },
+    "nvme": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#nvme",
+     "date": "2026-12-25",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-nvme.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-nvme.md",
+     "kernel": "1ce5def3908e21552866975449f133e45f7e7183",
+     "aura": "1.0.0b23.2",
+     "note": "Stub 27.2. APPLE SSD AP2048Z fw 241.60.3, Btrfs over dm-crypt: 256 MiB direct write/read SHA-256 match; 4 GiB sequential dd (3 runs) write 2.6-2.9 GB/s, read 4.7-4.9 GB/s; TRIM reaches the SSD through dm-crypt; no errors logged. Flush across sleep not tested.",
      "matches_pin": false
     },
     "video": {

@@ -5271,7 +5271,11 @@
      "nano_texture": true,
      "source": "https://support.apple.com/en-us/121553",
      "start": {
-      "state": "unknown"
+      "state": "working",
+      "who": "outside tester",
+      "kernel": "1ce5def3908e",
+      "src": "evidence/j614s/20261225-power-gpu-stub.md",
+      "note": "14 CPU cores; GPU core count not read"
      }
     }
    ],
