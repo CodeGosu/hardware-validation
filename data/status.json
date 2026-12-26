@@ -7102,14 +7102,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 32,
-    "partial": 9,
-    "broken": 1,
-    "untested": 27,
+    "working": 40,
+    "partial": 5,
+    "broken": 2,
+    "untested": 22,
     "na": 0,
     "applicable": 69,
     "working_on_pin": 0,
-    "stale_working": 32
+    "stale_working": 40
    },
    "features": {
     "boot": {
@@ -7157,14 +7157,14 @@
      "matches_pin": false
     },
     "vrr": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#vrr",
      "date": "2026-12-26",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92.md",
-     "kernel": "ecade607cd56",
-     "aura": "1.0.0b23.1",
-     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). modetest -M apple -c confirms vrr_capable: 1 on both internal eDP-1 (3024x1964@120Hz) and external DP-3 (3840x2160@144Hz over TB4 dock), and Hyprland enables vrr: true on both. Dynamic refresh sweep not exercised.",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "kernel": "7d329139b7c4",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS, OS fw 27.2, KWin 6.8.4 on eDP-1 3024x1890@120Hz. vrr_capable=1, VRR_ENABLED 0<->1<->0 without modeset; wp_presentation across 24-120 fps confirmed 240 Hz-tick (4.167 ms) cadence (48 fps 71-91% and 80 fps 91-94% within 1 ms vs 0% under never, median commit-to-present 5.5-6.6 ms vs 16.8-21.3 ms), 0 kernel errors, post-deep-sleep.",
      "matches_pin": false
     },
     "hdr": {
@@ -7311,14 +7311,14 @@
      "matches_pin": false
     },
     "smc": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#smc",
-     "date": "2026-12-22",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "kernel": "461837dc6091",
-     "aura": "1.0.0b23.1-1-g839d6986",
-     "note": "Fedora 45 -86, OS fw 27.2. macsmc_hwmon exposed 2 fans and 23 temp sensors; AC adapter, lid switch, and power button worked; RTC wake not timed.",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "kernel": "7d329139b7c4",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS, OS fw 27.2. macsmc_hwmon exposes 2 fans, 23 temps, 4 power sensors; rtcwake -d /dev/rtc0 -m mem -s 20 entered deep sleep and woke autonomously in 21 s (NUB.SPMI0Sw3IRQ, SLC back on in 16/16 planes, exit 0).",
      "matches_pin": false
     },
     "battery": {
@@ -7344,14 +7344,14 @@
      "matches_pin": false
     },
     "usb-pd": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#usb-pd",
-     "date": "2026-12-22",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "kernel": "461837dc6091",
-     "aura": "1.0.0b23.1-1-g839d6986",
-     "note": "Fedora 45 -86, OS fw 27.2. Four tps6598x controllers bound and Studio Display USB-C/TB charging worked; per-port fast-charge wattage not separately measured.",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "kernel": "7d329139b7c4",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS, OS fw 27.2. All 3 USB-C ports (port0 0-0038, port1 0-003f, port2 0-003b) negotiated C [PD] 20.00V/3.27A (65.40W), macsmc-ac 65.40W limit, battery charging on every port, 0 kernel errors. Downstream power sourcing not separately metered.",
      "matches_pin": false
     },
     "power-profiles": {
@@ -7421,25 +7421,25 @@
      "matches_pin": false
     },
     "reboot": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#reboot",
-     "date": "2026-12-22",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "kernel": "461837dc6091",
-     "aura": "1.0.0b23.1-1-g839d6986",
-     "note": "Fedora 45 -86, OS fw 27.2. Multiple clean reboots verified; power-off and watchdog fault tests not run separately.",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "kernel": "7d329139b7c4",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS, OS fw 27.2. wdctl /dev/watchdog0 verified (Apple SoC Watchdog v0, 30s timeout, KEEPALIVEPING 1, exit 0) plus 5 clean reboots and 2 clean power-offs across boots with zero hangs.",
      "matches_pin": false
     },
     "nvme": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#nvme",
-     "date": "2026-12-22",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "kernel": "461837dc6091",
-     "aura": "1.0.0b23.1-1-g839d6986",
-     "note": "Fedora 45 -86, OS fw 27.2. APPLE SSD AP0512Z ran encrypted Btrfs across reboots and s2idle; fio throughput, TRIM, and deep-sleep flush not benchmarked.",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "kernel": "7d329139b7c4",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS, OS fw 27.2. APPLE SSD AP0512Z (fw 591.40.3, Btrfs over LUKS, flush_interval=0, fua=0): fio nocow 3,376 MB/s seqread, 2,930 MB/s seqwrite, 210k 4K randread IOPS (284k 4-job); online TRIM confirmed (+5.0 GiB drive discards after deleting 4 GiB file); 12/12 deep sleeps with zero storage errors.",
      "matches_pin": false
     },
     "video": {
@@ -7474,6 +7474,18 @@
      "kernel": "461837dc6091",
      "aura": "1.0.0b23.1-1-g839d6986",
      "note": "Fedora 45 -86, OS fw 27.2. Apple JPEG engines (/dev/video11-14): v4l2jpegenc -> v4l2jpegdec round-tripped 12 distinct 640x480 NV12 frames (SHA-256 verified).",
+     "matches_pin": false
+    },
+    "prores": {
+     "state": "broken",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#prores",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/4091",
+     "url": "https://github.com/aurora-silicon/linux/issues/4091",
+     "kernel": "7d329139b7c4",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS, OS fw 27.2. No ProRes V4L2 device: video-codec@311000000 (m2_apr0) is disabled in DT and apple-prores has no apple,t6020-prores match entry (linux#4091). Power domains (ps_prores, ps_scodec, ps_afr) and DART bind cleanly.",
      "matches_pin": false
     },
     "scaler": {
@@ -7564,6 +7576,17 @@
      "note": "Fedora 45 -86, OS fw 27.2. /proc/crypto self-tests passed for ctr-aes-apple-sio, cbc-aes-apple-sio, and ecb-aes-apple-sio (apple_aes).",
      "matches_pin": false
     },
+    "nfc": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#nfc",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "kernel": "7d329139b7c4",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS, OS fw 27.2. apple-stockholm 6-08 bound on aop_spmi1 (apple,t6020-stockholm-spmi, USID 8): NCI 1.0 controller, manufacturer 0x04 (NXP), firmware 950102d2, 5 RF interfaces, 2 data-ready IRQs / 0 error IRQs, parked suspended cleanly across 9 boots and 12 deep sleeps (probe level).",
+     "matches_pin": false
+    },
     "cpu-info": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#cpu-info",
@@ -7573,6 +7596,40 @@
      "kernel": "461837dc6091",
      "aura": "1.0.0b23.1-1-g839d6986",
      "note": "Fedora 45 -86, OS fw 27.2. lscpu and cpufreq policies report all 10 cores across 3 clusters: 4x Blizzard-M2-Pro (912-2424 MHz) and 6x Avalanche-M2-Pro (702-3504 MHz), 36 MiB L2.",
+     "matches_pin": false
+    },
+    "bench-cpu": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#bench-cpu",
+     "date": "2026-12-26",
+     "evidence": "https://browser.geekbench.com/v6/cpu/19643026",
+     "url": "https://browser.geekbench.com/v6/cpu/19643026",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4), AC power, balanced profile (apple-clpc). Geekbench 6.7.2 Preview Linux/AArch64 CPU PASS (32/32 workloads, 10-core Apple M2 Pro): SC 2420 (Int 2396, FP 2466) / MC 9964 (Int 9622, FP 10631). 0 new kernel log lines, 0 failed systemd units.",
+     "matches_pin": false
+    },
+    "bench-gpu": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#bench-gpu",
+     "date": "2026-12-26",
+     "evidence": "https://browser.geekbench.com/v6/compute/7028820",
+     "url": "https://browser.geekbench.com/v6/compute/7028820",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4), Borealis Vulkan (mesa-aurora 27.0.0-devel 2ab6c2b129, Apple M2 Pro G14S B1), AC power, balanced profile. Geekbench 6.7.2 Preview Linux/AArch64 GPU Vulkan PASS (8/8 workloads): Vulkan 62334. 0 new kernel log lines, 0 failed systemd units. OpenCL not run (rusticl not shipped in mesa-aurora).",
+     "matches_pin": false
+    },
+    "desktop-smooth": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#desktop-smooth",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/7914",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-nixos-7.4.0-7d32913.md",
+     "kernel": "7d329139b7c4",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS, OS fw 27.2, KWin 6.8.4 on eDP-1 3024x1890@120Hz (VRR never): EGL animation 119.5-120.0 Hz incl. pointer motion, 0 kernel errors, post-deep-sleep. 0 DRM cursor planes (software cursor): T6020 fw 27.2 refuses A352 0x4f (enableGPAlphaDiv not found, 0x4). Overview open starts with 25-58 ms gap; GNOME not tested.",
      "matches_pin": false
     }
    }

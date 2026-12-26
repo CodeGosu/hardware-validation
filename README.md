@@ -9,7 +9,7 @@ Features that work on at least one Mac with that chip. Macs with the same chip s
 | Chip | Support | Works | Partly | Features |
 |---|---|---|---|---|
 | [M1](Series/M1.md) | `█████████░` 86% | 60 | 4 | 70 |
-| [M2](Series/M2.md) | `█████████░` 85% | 63 | 3 | 74 |
+| [M2](Series/M2.md) | `█████████░` 86% | 64 | 2 | 74 |
 | [M3](Series/M3.md) | `████████░░` 83% | 62 | 5 | 75 |
 | [M4](Series/M4.md) | `█████████░` 88% | 68 | 5 | 77 |
 | [M5](Series/M5.md) | `█████████░` 90% | 74 | 3 | 82 |
@@ -39,21 +39,21 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | Series | Macs | Progress | On pin | ✅ | ⚠️ | ❌ | ⬜ | ➖ |
 |---|---|---|---|---|---|---|---|---|
 | [M1](Series/M1.md) | 11 | `███░░░░░░░` 30% | 0/636 | 191 | 30 | 1 | 414 | 6 |
-| [M2](Series/M2.md) | 12 | `██░░░░░░░░` 18% | 0/725 | 131 | 14 | 3 | 577 | 1 |
+| [M2](Series/M2.md) | 12 | `██░░░░░░░░` 19% | 0/725 | 139 | 10 | 4 | 572 | 1 |
 | [M3](Series/M3.md) | 12 | `██░░░░░░░░` 25% | 0/804 | 201 | 57 | 13 | 533 | 0 |
 | [M4](Series/M4.md) | 12 | `████░░░░░░` 38% | 0/797 | 301 | 48 | 4 | 444 | 1 |
 | [M5](Series/M5.md) | 14 | `███░░░░░░░` 32% | 0/1039 | 334 | 48 | 8 | 649 | 0 |
 | [M6](Series/M6.md) | 3 | `███░░░░░░░` 34% | 0/201 | 69 | 11 | 9 | 112 | 1 |
 | [A18 Pro](Series/A18-Pro.md) | 1 | `████████░░` 82% | 0/57 | 47 | 8 | 0 | 2 | 0 |
 | [DTK](Series/DTK.md) | 1 | `░░░░░░░░░░` 0% | 0/0 | 0 | 0 | 0 | 0 | 0 |
-| **All** | 66 | `███░░░░░░░` 30% | 0/4259 | 1274 | 216 | 38 | 2731 | 9 |
+| **All** | 66 | `███░░░░░░░` 30% | 0/4259 | 1282 | 212 | 39 | 2726 | 9 |
 
 ### By product
 
 | Platform | Macs | Progress | On pin | ✅ | ⚠️ | ❌ | ⬜ | ➖ |
 |---|---|---|---|---|---|---|---|---|
 | [MacBook Air](Platform/MacBook-Air.md) | 9 | `██████░░░░` 65% | 0/579 | 375 | 35 | 4 | 165 | 0 |
-| [MacBook Pro](Platform/MacBook-Pro.md) | 32 | `███░░░░░░░` 27% | 0/2323 | 616 | 155 | 30 | 1522 | 5 |
+| [MacBook Pro](Platform/MacBook-Pro.md) | 32 | `███░░░░░░░` 27% | 0/2323 | 624 | 151 | 31 | 1517 | 5 |
 | [MacBook Neo](Platform/MacBook-Neo.md) | 1 | `████████░░` 82% | 0/57 | 47 | 8 | 0 | 2 | 0 |
 | [iMac](Platform/iMac.md) | 7 | `░░░░░░░░░░` 0% | 0/406 | 0 | 0 | 0 | 406 | 0 |
 | [Mac mini](Platform/Mac-mini.md) | 7 | `████░░░░░░` 45% | 0/384 | 171 | 12 | 4 | 197 | 4 |
