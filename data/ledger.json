@@ -1570,7 +1570,11 @@
      "bandwidth_gbs": [100],
      "source": "https://support.apple.com/en-us/111867",
      "start": {
-      "state": "untested"
+      "state": "working",
+      "who": "team",
+      "kernel": "1ce5def3908e",
+      "src": "evidence/j413/20261226-1ce5def3-hands-on.md",
+      "note": "10 GPU cores in the core mask (0x3ff, G14G B0 @ 1398 MHz)"
      }
     }
    ],
@@ -1614,6 +1618,15 @@
         "read": "December 2026"
        }
       ]
+     },
+     "ssd-ap2048z": {
+      "seen": [
+       {
+        "who": "team",
+        "read": "December 2026",
+        "src": "evidence/j413/20261226-1ce5def3-hands-on.md"
+       }
+      ]
      }
     },
     "nand_flash": {
@@ -1638,6 +1651,15 @@
         "who": "teardown",
         "note": "iFixit, one 256 GB storage chip",
         "src": "https://www.ifixit.com/Guide/Macbook+Air+(M2+2022)+Logic+Board+and+Chip+Identification/151816"
+       }
+      ]
+     },
+     "memory-micron": {
+      "seen": [
+       {
+        "who": "team",
+        "read": "December 2026",
+        "src": "evidence/j413/20261226-1ce5def3-hands-on.md"
        }
       ]
      }
