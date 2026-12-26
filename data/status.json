@@ -7102,14 +7102,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 40,
-    "partial": 5,
+    "working": 41,
+    "partial": 6,
     "broken": 2,
-    "untested": 22,
+    "untested": 20,
     "na": 0,
     "applicable": 69,
     "working_on_pin": 0,
-    "stale_working": 40
+    "stale_working": 41
    },
    "features": {
     "boot": {
@@ -7200,15 +7200,26 @@
      "note": "Fedora 45 -86, OS fw 27.2. Apple Studio Display 5K (DP-3, 5120x2880@60Hz, 10-bit) worked through full-day desktop use with USB hub and USB audio.",
      "matches_pin": false
     },
-    "gpu": {
+    "hdcp": {
      "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#hdcp",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92-sweep2.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92-sweep2.md",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). CONFIG_DRM_APPLE_HDCP=y and CONFIG_APPLE_SEP_HDCP_INTERFACE=y active with SEP hdcp endpoint; external HDMI-A-1 and DP-1..3 (including connected DP-3 3840x2160@143.99Hz over TB4 dock) expose Content Protection and HDCP Content Type (Type0/Type1) while eDP-1 omits them. Active KMS Desired -> Enabled authentication not exercised while compositor holds DRM master.",
+     "matches_pin": false
+    },
+    "gpu": {
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#gpu",
-     "date": "2026-12-22",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "kernel": "461837dc6091",
-     "aura": "1.0.0b23.1-1-g839d6986",
-     "note": "Fedora 45 -86, OS fw 27.2. Direct OpenGL 4.6 / GLES 3.2 and Borealis Vulkan 1.4.370 accelerated on Apple M2 Pro (G14S B1, Mesa 27.0.0-devel ede6b1ff5d); peak GPU clocks not directly measured.",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92-sweep2.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92-sweep2.md",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). G14S B1 (rev 0x11, 16 active cores, core_masks 0x1ef/0x1ef, 1398 MHz max via DRM_IOCTL_ASAHI_GET_PARAMS and DT opp-table-gpu); OpenGL 4.6 / GLES 3.2 and Borealis Vulkan 1.4.370 (Mesa 27.0.0-devel git-2ab6c2b129) accelerated, Geekbench 6.7.2 Vulkan 62334 (8/8 workloads), 0 GPU faults.",
      "matches_pin": false
     },
     "speakers": {
@@ -7308,6 +7319,18 @@
      "kernel": "ecade607cd56",
      "aura": "1.0.0b23.1",
      "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). apple_sep ready in 619 ms, 12 endpoints (cntl sbio scrd sse hdcp xars sks xarm hibe pnon skdl stac), trusted key type registered, xART APFS-resolved writes enabled (13 macOS records protected), Touch ID restored 2 enrolled identities across reboot; standalone /dev/hwrng (apple-sep) 256 KiB read passed (Shannon entropy 7.9993 bits/byte, zlib compression ratio 1.0003).",
+     "matches_pin": false
+    },
+    "boot-attestation": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#boot-attestation",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92-sweep2.md",
+     "issue": "https://github.com/aurora-silicon/aurora-platform/issues/57",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261226-omarchy-92-sweep2.md",
+     "kernel": "ecade607cd56",
+     "aura": "1.0.0b23.1",
+     "note": "Omarchy -92, OS fw 27.2 (mBoot-20457.61.4). Read-only live /dev/sep-attest + /dev/sep-pnon challenges (32 B 0.937 s, 16 B 0.936 s) verified with sep_stage1/verifier.py: chip 0x6020, AONSecurity 0x2f, nonce/TBPM match, self-SPKI and outer OSK ECDSA PASS, 5-event sealed AURMBL01 (728 B, slot_flags 0x6, locked, replay match + independent SHA-384 witness match on t6020-j414s.dtb and u-boot-nodtb.bin); Touch ID stayed healthy (aurora-sep status PASS 23/0/0). Remains partial because default boot is advisory with lockdown=none and no /dev/tpmrm0 (aurora-platform#57).",
      "matches_pin": false
     },
     "smc": {
