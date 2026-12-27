@@ -55,6 +55,18 @@ features:
     note: Debian Testing boots to Sway Wayland in 12.393 s with 0 failed units; sys
       fw 27.2, mBoot-20457.41.3.
     state: working
+  boot-attestation:
+    aura: 1.0.0b23-130-g41789925
+    by: sithglan
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j873s/20261227-j873s-validation.md
+    issue: https://github.com/aurora-silicon/aurora-platform/issues/57
+    kernel: 31bdeb4573cd
+    note: Read-only live /dev/sep-attest challenges (32B 0.435 s, 16B 0.420 s) PASS
+      (chip 0x6050, AONSecurity 0x0800002f, nonce/TBPM/ECDSA/5-event locked AURMBL01
+      and dtb/U-Boot SHA-384 witnesses match); partial fleet-wide until default-enforcing
+      Secure Boot + Apple dcrt + CoRIM (aurora-platform#57).
+    state: partial
   boot-kbd-usb:
     aura: 1.0.0b23-130-g41789925 / U-Boot 0a3f6ab86666
     by: sithglan
