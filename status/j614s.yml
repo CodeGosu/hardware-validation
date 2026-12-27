@@ -203,15 +203,18 @@ features:
     state: partial
   nvme:
     aura: 1.0.0b23.2
-    by: ulaas
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-nvme.md
-    kernel: 1ce5def3908e21552866975449f133e45f7e7183
-    note: 'Stub 27.2. APPLE SSD AP2048Z fw 241.60.3, Btrfs over dm-crypt: 256 MiB
-      direct write/read SHA-256 match; 4 GiB sequential dd (3 runs) write 2.6-2.9
-      GB/s, read 4.7-4.9 GB/s; TRIM reaches the SSD through dm-crypt; no errors logged.
-      Flush across sleep not tested.'
-    state: partial
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#nvme-storage
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. 512 GB SSD (AP0512Z): O_DIRECT fio 4 GiB QD32 write 3810
+      MiB/s, read 5713 MiB/s; 4 KiB randread QD64 232k IOPS; fstrim trimmed 16.9 GiB;
+      256 MiB file intact (page cache dropped) after 7 deep + 3 s2idle cycles, which
+      closes the flush-across-sleep gap. Cmdline has nvme_apple.flush_interval=0 from
+      the NixOS config. Earlier receipt by ulaas on the same kernel (2 TB AP2048Z,
+      Btrfs over dm-crypt, SHA-256 match, dd write 2.6-2.9 GB/s, read 4.7-4.9 GB/s,
+      TRIM through dm-crypt): https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-nvme.md'
+    state: working
   nvram:
     aura: 1.0.0b17
     by: e-fu
