@@ -262,13 +262,14 @@ features:
       not exercised.'
     state: partial
   perf-pmu:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#cpu-performance-counters
-    kernel: 84734bd09c79
-    note: stub 26.6.2. apple_t6040_pmu registered; perf stat counted cycles/instructions/branches/branch-misses
-      on P (cpu0) and E (cpu1) cores for the same workload (user-space only, perf_event_paranoid=2).
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#cpu-performance-counters
+    kernel: 1ce5def3908e
+    note: Stub 27.2, NixOS. apple_t6040_pmu registered; perf stat counted cycles,
+      instructions, branches and branch-misses on cpu0 (P) and cpu1 (E) for the same
+      workload (user space only, perf_event_paranoid=2).
     state: working
   power-profiles:
     aura: 1.0.0b23.2
