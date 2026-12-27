@@ -87,14 +87,14 @@ features:
       (12 CPU / 16 GPU unit).'
     state: working
   cpufreq:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md
-    kernel: 84734bd09c79
-    note: 'stub 26.6.2. apple-cpufreq schedutil 3 policies: 8P max 4512 MHz + 4E max
-      2592 MHz; single-core 4512 MHz, all-core burst 4512 then sustained ~2616/2592
-      MHz for 90 s.'
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#cpu-frequency-scaling
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. apple-cpufreq schedutil, 3 policies: with 12 busy loops
+      P cores held 4512 MHz and E cores 2592 MHz for 35 s; back to 1260 MHz (P) /
+      1788 MHz (E) 5 s after.'
     state: working
   cpuidle:
     aura: 1.0.0b20-gfaaeed17
