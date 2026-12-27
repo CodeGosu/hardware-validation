@@ -245,7 +245,21 @@ KDE power management was set to sleep on lid close, also with an external monito
 The two `USB-C_plug` wakes are possibly, according to the person, the MagSafe cable being pulled out by accident and plugged back in (the journal has no AC event to confirm it).
 After the lid was opened the internal panel, the internal keyboard and the internal trackpad worked and the monitor showed the correct desktop (primary display, panel, windows).
 The failure seen earlier on this Mac (internal keyboard and trackpad dead after a closed-lid sleep with a monitor attached, kernel not recorded) did not reproduce.
-Clamshell mode (lid closed and awake, with "even when an external monitor is connected" unticked) was not tested; that is the case in linux#6159.
+
+### Clamshell and dock
+
+Clamshell: KDE set not to sleep on lid close when a monitor is connected, monitor on the Mac's own HDMI port, MagSafe charger in, Bluetooth keyboard and trackpad connected.
+The lid was closed at 10:22:09 and opened at 10:25:48.
+The Mac stayed awake (no suspend in the journal), the monitor kept its picture with all windows moved over from the internal panel, the Bluetooth keyboard and trackpad worked while the lid was closed, and nothing was logged by the display driver except one `opaque X property 0x4f set` line when the lid opened.
+After opening the lid the internal panel came back with the windows restored, and the internal keyboard and trackpad worked.
+
+Dock: the same monitor on the HDMI output of the USB-C dock, with the Mac's own HDMI cable unplugged.
+The picture came up at 2560x1440 at 60 Hz through DisplayPort alt mode (log: `DP PHY pin D: two lanes, USB3 retained`).
+The first attempt logged `DPTXPort: firmware reports link fault 22` and `24` and `dcp_dptx_connect: timed out waiting for port 0 link configuration`; a second attempt connected within about 4 s.
+The mode set line `mode 2560x1440@60: 241500 kHz against one engine's 1438000000 Hz: one engine` was logged about 40 times within one second.
+The dock's hub, SD card reader and Ethernet adapter enumerated; no SD card and no network cable were attached.
+KDE needed the monitor set as primary again after the move.
+linux#6159 (hard hang on an external modeset while the lid is closed) is closed; it describes booting or logging in with the lid closed, which was not tested here.
 
 Not tested here: HDMI audio (the monitor has a headphone jack but no cable was at hand yet), 4K/8K or high refresh modes (this display cannot), VRR, HDR, HDCP, multiple displays.
 
@@ -267,9 +281,9 @@ Power off was not tested.
 
 ## Observations that are not rows
 
-- Dock on USB-C: an 8K 30 Hz USB-C dock enumerated a USB 3 hub, an SD card reader, a gigabit Ethernet adapter and a `Billboard` device. The Billboard device means DisplayPort alt mode was not entered; the DRM DP connectors stayed disconnected. No display was attached to it.
+- Dock on USB-C: an 8K 30 Hz USB-C dock enumerated a USB 3 hub, an SD card reader, a gigabit Ethernet adapter and a `Billboard` device. It is a USB 3 dock, not a USB4 or Thunderbolt device. Its display output is described in the next section.
 - `/sys/bus/thunderbolt/devices` showed only the three domains and root switches with the dock and a USB-C Magic Trackpad attached. Neither is a USB4 or Thunderbolt device, so the "with a USB4 partner" sleep cycles were not run.
 
 ## Not tested
 
-Sleep with a USB4/Thunderbolt partner, clamshell mode with an external display, SD card removal and reinsertion, keyboard and trackpad function after resume beyond typing the next command, macOS Geekbench scores, GPU clocks, Wi-Fi 6 GHz, Wi-Fi WoWLAN.
+Sleep with a USB4/Thunderbolt partner, boot or login with the lid closed and a monitor attached, HDMI audio, SD card removal and reinsertion, macOS Geekbench scores, GPU clocks, Wi-Fi 6 GHz, Wi-Fi WoWLAN.
