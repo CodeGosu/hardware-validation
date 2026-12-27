@@ -298,6 +298,45 @@ It never worked here, including on the original install before the user's own Ni
 `t6040-j614s.dts` at this kernel commit defines an `&isp` node with `isp_j614_*` memory regions that the loader is meant to reserve before enabling the camera.
 Tracked in linux#8785.
 
+## Rows re-run on this kernel
+
+### AOP sensors
+
+All six IIO devices are present: `aop-sensors-als`, `aop-sensors-las`, `aop-sensors-devmotion6`, `aop-sensors-als-temp`, `aop-sensors-accel` and `aop-sensors-gyro`.
+Values read from sysfs (raw times scale), laptop open on a desk:
+
+| Sensor | Value |
+| --- | --- |
+| ambient light | 34.6 lux, colour temperature 4007 K |
+| lid angle (`las`) | 128 deg (raw 128, scale 0.017453293 rad) |
+| accelerometer | x -0.09, y -6.18, z -7.65 m/s^2, magnitude 9.83 m/s^2 (gravity) |
+| gyroscope at rest | x 0.0085, y -0.0021, z -0.0011 rad/s, 50 Hz |
+| ambient light sensor temperature | 22.2 C |
+
+The `devmotion6` quaternion raw values are present, its scale reads 0.
+
+### CPU performance counters
+
+`/sys/bus/event_source/devices` lists `apple_t6040_pmu`.
+`perf stat` (user space only, `perf_event_paranoid` is 2) counted the same Python loop pinned to one core of each type:
+
+| Core | Cycles | Instructions | Branches | Branch misses |
+| --- | --- | --- | --- | --- |
+| cpu0 (P) | 932,949,749 | 6,480,475,461 | 1,042,614,097 | 1,887,665 |
+| cpu1 (E) | 1,582,895,644 | 6,675,434,422 | 1,087,603,227 | 3,740,093 |
+
+### Arm SME
+
+SME is off by default on this kernel.
+`/proc/cpuinfo` lists no `sme` or `sve` feature, `AT_HWCAP2` is `0x3a6181` with the SME and SME2 bits clear, and the kernel log has `CPU features: SYS_ID_AA64PFR1_EL1[27:24]: forced to 0` and four `SYS_ID_AA64SMFR0_EL1[...]: forced to 0` lines.
+The older receipt on this board (kernel `84734bd09c79`) had SME and SME2 enabled, so the default changed.
+The opt-in with `id_aa64pfr1.sme=2` on the kernel command line was not tried here (linux#6775 tracks exposing SME).
+
+### Hardware AES engine
+
+`/proc/crypto` lists `ctr-aes-apple-sio`, `cbc-aes-apple-sio` and `ecb-aes-apple-sio` (module `apple_aes`, priority 150, selftest passed).
+The engine was not exercised: the userspace crypto interface (`AF_ALG`) is not available on this system, `bind` returns `ENOENT` even for `cbc(aes)`.
+
 ## Input (observation by the person at the machine)
 
 `/proc/bus/input/devices` lists `Apple MTP keyboard`, `Apple MTP multi-touch` and `Apple MTP multi-touch Force Click`.
