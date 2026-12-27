@@ -2155,7 +2155,18 @@
    ],
    "parts": {
     "nvram_flash": {},
-    "internal_storage": {},
+    "internal_storage": {
+     "ssd-ap0512z": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
+     }
+    },
     "nand_flash": {
      "nand-256-unnamed": {
       "seen": [
@@ -2188,6 +2199,42 @@
       "count": 1
      }
     },
+    "camera_sensor": {
+     "imx558-1921_01": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
+     }
+    },
+    "ambient_light_sensor": {
+     "vd6286": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
+     }
+    },
+    "wifi_bluetooth": {
+     "bcm4388": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
+     }
+    },
     "speaker_amplifier": {
      "sn012776": {
       "count": 6
@@ -2195,7 +2242,15 @@
     },
     "audio_codec": {
      "cs42l84": {
-      "count": 1
+      "count": 1,
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
      }
     },
     "usb_c_controller": {
@@ -2208,9 +2263,29 @@
       "count": 3
      }
     },
+    "sd_card_reader": {
+     "gl9755": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
+     }
+    },
     "nfc": {
      "stockholm": {
-      "count": 2
+      "count": 2,
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
      }
     }
    }

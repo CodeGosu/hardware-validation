@@ -7101,14 +7101,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 41,
-    "partial": 8,
+    "working": 45,
+    "partial": 7,
     "broken": 2,
-    "untested": 18,
+    "untested": 15,
     "na": 0,
     "applicable": 69,
     "working_on_pin": 0,
-    "stale_working": 41
+    "stale_working": 45
    },
    "features": {
     "boot": {
@@ -7169,12 +7169,12 @@
     "hdr": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#hdr",
-     "date": "2026-12-22",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "kernel": "461837dc6091",
-     "aura": "1.0.0b23.1-1-g839d6986",
-     "note": "Fedora 45 -86, OS fw 27.2. KDE HDR toggle works on eDP-1 (HDR and Wide Color Gamut enabled, Allow EDR unsupported); mini-LED dimming and luminance were not metered.",
+     "date": "2026-12-27",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "kernel": "4cee64dedb0d",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS test build (main + open changes), OS fw 27.2. KWin offers HDR on the built-in panel with the default command line (linux#8786, merged). By eye, ten PQ bars from 1 to 1600 nits can all be told apart. Luminance and local dimming not measured.",
      "matches_pin": false
     },
     "notch": {
@@ -7232,6 +7232,28 @@
      "note": "Fedora 45 -86, OS fw 27.2. Manual aurora-speaker-upgrade switched AID14 to speakerguardd-v2 (macOS 26B123 tuning, 6 tas2764 amps); 5/5 silent pilots passed with 0 xruns and +0.018/-0.102 dB voicing parity; owner heard playback with external/BT audio excluded.",
      "matches_pin": false
     },
+    "headphones": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#headphones",
+     "date": "2026-12-27",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "kernel": "4cee64dedb0d",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS test build (main + open changes), OS fw 27.2. Wired headphones: sound switches to the Headphones output by itself, left and right heard on the correct side, back to the speakers after unplugging. cs42l84 rev 36.",
+     "matches_pin": false
+    },
+    "headphones-hiz": {
+     "state": "untested",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#headphones-hiz",
+     "date": "2026-12-27",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "kernel": "4cee64dedb0d",
+     "aura": "1.0.0b23.2",
+     "note": "Headphones used here read Jack Impedance 63 ohm, below the 150 ohm where the 3 V RMS mode starts; needs headphones above 150 ohm.",
+     "matches_pin": false
+    },
     "mics": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#mics",
@@ -7241,6 +7263,17 @@
      "kernel": "461837dc6091",
      "aura": "1.0.0b23.1-1-g839d6986",
      "note": "Fedora 45 -86, OS fw 27.2. speakerguardd-v2 provisioned 3-mic array sgv2.mic.j414 (48 kHz, blob v2, health 0) as default PipeWire source with raw array internal; owner confirmed live capture.",
+     "matches_pin": false
+    },
+    "mic-lid-disconnect": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#mic-lid-disconnect",
+     "date": "2026-12-27",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "kernel": "4cee64dedb0d",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS test build (main + open changes), OS fw 27.2. Real lid close with sleep held off: the sgv2.mic.j414 source goes away and is back in the first reading after opening; a recording after opening has speech (peak -25.6 dB).",
      "matches_pin": false
     },
     "camera": {
@@ -7318,6 +7351,17 @@
      "kernel": "461837dc6091",
      "aura": "1.0.0b23.1-1-g839d6986",
      "note": "Fedora 45 -86, OS fw 27.2. Built-in Touch ID (fprintd, libfprint-1.94.100, /dev/sep-bio) worked for enrolment, unlock, sudo, and Polkit.",
+     "matches_pin": false
+    },
+    "touchid-lid-disable": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#touchid-lid-disable",
+     "date": "2026-12-27",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "kernel": "4cee64dedb0d",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS test build (main + open changes), OS fw 27.2. Real lid close with sleep held off: fprintd lists 0 readers with the lid closed and 1 in the first reading after opening.",
      "matches_pin": false
     },
     "sep": {
@@ -7445,12 +7489,12 @@
     "deep-sleep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#deep-sleep",
-     "date": "2026-12-25",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261225-nixos-deep-sleep.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261225-nixos-deep-sleep.md",
-     "kernel": "1ce5def3908e",
+     "date": "2026-12-27",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "kernel": "4cee64dedb0d",
      "aura": "1.0.0b23.2",
-     "note": "Aurora NixOS, OS fw 27.2. Four deep sleeps of 4 to 49 minutes in normal use all woke on the same boot; boot object resumes 0 to 3 in one boot, GPU back in 3.2 ms. Sleep power and external displays not tested.",
+     "note": "Aurora NixOS test build (main + open changes), OS fw 27.2. 11 deep sleeps of 20 s to 21 min in two starts, 0 failed; USB 3 stick back at 5 Gbit/s on all three ports. A night of 12.6 h on 7.3.0-1ce5def took 3.6% of the battery. External displays not tested.",
      "matches_pin": false
     },
     "reboot": {
@@ -7577,14 +7621,14 @@
      "matches_pin": false
     },
     "sensors-aop": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j414s.md#sensors-aop",
-     "date": "2026-12-22",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261222-fedora45-86.md",
-     "kernel": "461837dc6091",
-     "aura": "1.0.0b23.1-1-g839d6986",
-     "note": "Fedora 45 -86, OS fw 27.2. Six AOP IIO devices registered; ALS (lux + color temp), ALS temp, and lid angle returned live values, while accel, devmotion6, and gyro returned ENODATA on direct sysfs reads.",
+     "date": "2026-12-27",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j414s/20261227-nixos-7.4.0-4cee64d.md",
+     "kernel": "4cee64dedb0d",
+     "aura": "1.0.0b23.2",
+     "note": "Aurora NixOS test build (main + open changes), OS fw 27.2. Accelerometer, gyro, lid angle, ambient light and colour temperature all return live values, 0 failed reads (accel, gyro and devmotion6 were ENODATA before linux#8649). The orientation scale reads 0 without linux#8748 (open).",
      "matches_pin": false
     },
     "kbd-backlight": {
