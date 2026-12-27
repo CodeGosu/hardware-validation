@@ -381,14 +381,15 @@ features:
       earlier receipt on 84734bd09c79 had SME on. Opt-in (id_aa64pfr1.sme=2) not tried.'
     state: partial
   speakers:
-    aura: 1.0.0b18.r20261203-1
-    by: maralcbr
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261211-speakerguardd386-protected-playback.md
-    kernel: 7.3.0-labe2b8d904-e63b
-    note: 'Receipt 2026-12-11: speakerguardd v2 AID34 gate row (speakerguardd#386):
-      420 s protected-playback ladder plus supervisor kill failover PASS, 0 amp/TDM/DART
-      errors.'
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#speakers
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. 3 s 440 Hz tone to the MacBook Pro Speakers sink (sgv2.voicing.j614):
+      speakerguardd granted protection (report=ok), kernel logged Speaker protection
+      granted and withdrawn, the tester heard it clearly with no pops, cracks or distortion.
+      No ladder or long-run protection test.'
     state: working
   stub-272:
     aura: 1.0.0b23.2
