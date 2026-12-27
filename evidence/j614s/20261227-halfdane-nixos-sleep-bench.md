@@ -259,7 +259,19 @@ The first attempt logged `DPTXPort: firmware reports link fault 22` and `24` and
 The mode set line `mode 2560x1440@60: 241500 kHz against one engine's 1438000000 Hz: one engine` was logged about 40 times within one second.
 The dock's hub, SD card reader and Ethernet adapter enumerated; no SD card and no network cable were attached.
 KDE needed the monitor set as primary again after the move.
-linux#6159 (hard hang on an external modeset while the lid is closed) is closed; it describes booting or logging in with the lid closed, which was not tested here.
+linux#6159 (hard hang on an external modeset while the lid is closed) is closed.
+It describes booting or logging in with the lid closed and a monitor attached, in some runs but not all.
+
+### Boot and login with the lid closed
+
+`systemctl reboot` with the monitor on the Mac's own HDMI port, a USB keyboard and trackpad plugged in, Bluetooth devices connected and the charger in.
+The disk password was typed with the lid open and the lid was closed right after it.
+The graphical splash did not show on the monitor and it stayed black for a few seconds, then the login screen appeared on it (greeter session at 10:33:13, user session at 10:33:25).
+The USB keyboard and trackpad worked at the login screen and the login completed.
+Afterwards `eDP-1` was `connected disabled` and `HDMI-A-1` was `connected enabled`, with no DCP or DPTX fault, timeout or error in the kernel log of that boot.
+This was one run, so it does not rule out the race described in linux#6159.
+The journal has no lid event for it because the lid was closed before logind started.
+The kernel was the same `7.3.0-1ce5def3908e`.
 
 Not tested here: HDMI audio (the monitor has a headphone jack but no cable was at hand yet), 4K/8K or high refresh modes (this display cannot), VRR, HDR, HDCP, multiple displays.
 
@@ -286,4 +298,4 @@ Power off was not tested.
 
 ## Not tested
 
-Sleep with a USB4/Thunderbolt partner, boot or login with the lid closed and a monitor attached, HDMI audio, SD card removal and reinsertion, macOS Geekbench scores, GPU clocks, Wi-Fi 6 GHz, Wi-Fi WoWLAN.
+Sleep with a USB4/Thunderbolt partner, more than one boot with the lid closed, HDMI audio, SD card removal and reinsertion, macOS Geekbench scores, GPU clocks, Wi-Fi 6 GHz, Wi-Fi WoWLAN.
