@@ -71,15 +71,17 @@ features:
       guarantee.
     state: working
   camera:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md
-    kernel: 84734bd09c79
-    note: stub 26.6.2. /dev/video0 NV12 1920x1080 capture OK; after 1.5 s warm-up
-      frame non-blank (YAVG 132.7, YMIN 3, YMAX 255, 78 KB JPEG); dmesg notes no ispane
-      afpp ANE endpoint/MLVNR.
-    state: working
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#camera
+    issue: https://github.com/aurora-silicon/linux/issues/8785
+    kernel: 1ce5def3908e
+    note: Stub 27.2, NixOS. No /dev/video0, no video source in PipeWire, apple-isp
+      not bound and no isp node in the live device tree (only the ISP firmware reserved-memory
+      regions); never worked on this install, works in macOS on this unit. Another
+      J614s worked on the Fedora kernel 84734bd09c79 with aura 1.0.0b20 and stub 26.6.2.
+    state: broken
   cpu-info:
     aura: 1.0.0b23.2
     by: halfdane
