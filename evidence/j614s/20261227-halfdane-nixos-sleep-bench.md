@@ -330,7 +330,11 @@ The `devmotion6` quaternion raw values are present, its scale reads 0.
 SME is off by default on this kernel.
 `/proc/cpuinfo` lists no `sme` or `sve` feature, `AT_HWCAP2` is `0x3a6181` with the SME and SME2 bits clear, and the kernel log has `CPU features: SYS_ID_AA64PFR1_EL1[27:24]: forced to 0` and four `SYS_ID_AA64SMFR0_EL1[...]: forced to 0` lines.
 The older receipt on this board (kernel `84734bd09c79`) had SME and SME2 enabled, so the default changed.
-The opt-in with `id_aa64pfr1.sme=2` on the kernel command line was not tried here (linux#6775 tracks exposing SME).
+Opt-in: after adding `id_aa64pfr1.sme=2` to the kernel command line and rebooting, the same kernel reports `SYS_ID_AA64PFR1_EL1[27:24]: already set to 2`, `CPU features: detected: SME2` and `SME: minimum / maximum / default available vector length 64 bytes per vector`.
+`/proc/cpuinfo` then lists `sme`, `sme2` and the sub-features `smei16i64 smef64f64 smei8i32 smef16f32 smeb16f32 smef32f32 smei16i32 smebi32i32`, and `AT_HWCAP2` is `0x1a03fba6181` with SME and SME2 set.
+A small C program executing `smstart`, `rdsvl`, `zero {za}` and `smstop` exited 0 and reported a streaming vector length of 64 bytes (512 bits).
+No SIGILL or crash was logged in the first minutes of that boot, which only had the desktop session running.
+linux#6775 (merged) removes the implicit mask, but this kernel build still has it.
 
 ### Hardware AES engine
 
