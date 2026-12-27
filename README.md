@@ -12,7 +12,7 @@ Features that work on at least one Mac with that chip. Macs with the same chip s
 | [M2](Series/M2.md) | `█████████░` 86% | 64 | 2 | 74 |
 | [M3](Series/M3.md) | `████████░░` 83% | 62 | 5 | 75 |
 | [M4](Series/M4.md) | `█████████░` 88% | 68 | 5 | 77 |
-| [M5](Series/M5.md) | `█████████░` 90% | 74 | 3 | 82 |
+| [M5](Series/M5.md) | `█████████░` 93% | 76 | 2 | 82 |
 | [M6](Series/M6.md) | `██████░░░░` 62% | 49 | 5 | 79 |
 | [A18 Pro](Series/A18-Pro.md) | `████████░░` 82% | 47 | 8 | 57 |
 
@@ -42,11 +42,11 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | [M2](Series/M2.md) | 12 | `██░░░░░░░░` 19% | 0/725 | 141 | 12 | 4 | 568 | 1 |
 | [M3](Series/M3.md) | 12 | `██░░░░░░░░` 25% | 0/804 | 201 | 57 | 13 | 533 | 0 |
 | [M4](Series/M4.md) | 12 | `████░░░░░░` 38% | 0/797 | 305 | 49 | 4 | 439 | 1 |
-| [M5](Series/M5.md) | 14 | `████░░░░░░` 36% | 0/1039 | 372 | 62 | 9 | 596 | 0 |
+| [M5](Series/M5.md) | 14 | `████░░░░░░` 40% | 0/1038 | 419 | 64 | 9 | 546 | 1 |
 | [M6](Series/M6.md) | 3 | `███░░░░░░░` 34% | 0/201 | 69 | 11 | 9 | 112 | 1 |
 | [A18 Pro](Series/A18-Pro.md) | 1 | `████████░░` 82% | 0/57 | 47 | 8 | 0 | 2 | 0 |
 | [DTK](Series/DTK.md) | 1 | `░░░░░░░░░░` 0% | 0/0 | 0 | 0 | 0 | 0 | 0 |
-| **All** | 66 | `███░░░░░░░` 31% | 0/4259 | 1326 | 229 | 40 | 2664 | 9 |
+| **All** | 66 | `███░░░░░░░` 32% | 0/4258 | 1373 | 231 | 40 | 2614 | 10 |
 
 ### By product
 
@@ -56,7 +56,7 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | [MacBook Pro](Platform/MacBook-Pro.md) | 32 | `███░░░░░░░` 29% | 0/2323 | 664 | 165 | 32 | 1462 | 5 |
 | [MacBook Neo](Platform/MacBook-Neo.md) | 1 | `████████░░` 82% | 0/57 | 47 | 8 | 0 | 2 | 0 |
 | [iMac](Platform/iMac.md) | 7 | `░░░░░░░░░░` 0% | 0/406 | 0 | 0 | 0 | 406 | 0 |
-| [Mac mini](Platform/Mac-mini.md) | 7 | `████░░░░░░` 45% | 0/384 | 171 | 12 | 4 | 197 | 4 |
+| [Mac mini](Platform/Mac-mini.md) | 7 | `██████░░░░` 57% | 0/383 | 218 | 14 | 4 | 147 | 5 |
 | [Mac Studio](Platform/Mac-Studio.md) | 8 | `█░░░░░░░░░` 14% | 0/455 | 65 | 6 | 0 | 384 | 0 |
 | [Mac Pro](Platform/Mac-Pro.md) | 1 | `░░░░░░░░░░` 0% | 0/55 | 0 | 0 | 0 | 55 | 0 |
 | [Other](Platform/Other.md) | 1 | `░░░░░░░░░░` 0% | 0/0 | 0 | 0 | 0 | 0 | 0 |
