@@ -315,16 +315,18 @@ features:
       exercised via Touch ID enrol/match; secure storage not tested.
     state: partial
   smc:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#smc-fans-and-thermals
-    kernel: 84734bd09c79
-    note: 'stub 26.6.2. Fans on SMC auto policy: off below ~98 C die, minimum at 98.5
-      C, leave minimum at ~104 C, rising at 108 C (matches macOS curve, linux#579/#670);
-      sensors, AC online/offline on MagSafe replug and power key work; lid switch
-      and RTC wake not tested.'
-    state: partial
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#wake-sources-second-boot-2026-12-27-0841-to-0847
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. Lid close suspends and lid open wakes (3 of 3 plus a
+      7 h 47 min sleep); wake from deep sleep by power button (24 s of a 120 s alarm,
+      SMC wake record pwrbtn), by a key press and by the rtc1 alarm (macsmc-rtc rtc0
+      has no wake alarm). Sensors, fans on the SMC auto policy, AC adapter and power
+      key events from the earlier receipt by obonhector (kernel 84734bd09c79, linux#579/#670
+      curve): https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#smc-fans-and-thermals'
+    state: working
   sme:
     aura: 1.0.0b20-gfaaeed17
     by: obonhector
