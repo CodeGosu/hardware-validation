@@ -58,13 +58,14 @@ features:
       afpp ANE endpoint/MLVNR.
     state: working
   cpu-info:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md
-    kernel: 84734bd09c79
-    note: 'stub 26.6.2. cpu-x --dump + lscpu: 12/12 CPUs online (8P 1260-4512 MHz,
-      4E 1020-2592 MHz), Apple M4 Pro J614s, 24 GiB.'
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#cpu-identification-cpu-info
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. lscpu + cpufreq policies (CPU-X is not packaged for aarch64):
+      12/12 CPUs online (8P 1260-4512 MHz, 4E 1020-2592 MHz), Apple M4 Pro, 48 GB
+      (12 CPU / 16 GPU unit).'
     state: working
   cpufreq:
     aura: 1.0.0b20-gfaaeed17
