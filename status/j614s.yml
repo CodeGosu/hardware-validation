@@ -365,11 +365,12 @@ features:
       frames, visually correct vs source); MCTF pre-filter not exercised.
     state: partial
   wifi:
-    aura: 1.0.0b17-g5a244b5b
-    by: e-fu
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/aurora-installer/issues/286
-    kernel: 844781f1
-    note: 'Receipt 2026-11-30: BCM4388 at 5 GHz / 80 MHz on the Nightly install. kernel-aurora
-      7.3.0-47 = 844781f1 per linux#3619.'
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#wi-fi
+    kernel: 1ce5def3908e
+    note: Stub 27.2, NixOS. BCM4388 on 5 GHz (5260 MHz, 80 MHz, VHT-MCS 9, 2 streams,
+      780 Mbit/s, -47 dBm); reassociates within 7 s after every deep sleep resume.
+      6 GHz not tested.
     state: working
