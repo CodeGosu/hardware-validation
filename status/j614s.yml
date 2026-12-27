@@ -334,14 +334,14 @@ features:
       . I/O after reinsert not tested.'
     state: working
   sensors-aop:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#aop-sensors
-    kernel: 84734bd09c79
-    note: 'stub 26.6.2. All 6 AOP IIO devices present: ALS ~458 lux, colour temp ~5370
-      K, lid angle 113 deg (~1.97 rad), accel Z ~-9.70 m/s^2 at rest (gravity), gyro
-      near zero at 50 Hz; als-temp ~26.8 C and devmotion6 quaternion present.'
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#aop-sensors
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. All 6 AOP IIO devices present: ALS 34.6 lux / 4007 K,
+      lid angle 128 deg, accelerometer magnitude 9.83 m/s^2 at rest, gyro near zero
+      at 50 Hz, als-temp 22.2 C; devmotion6 quaternion present (scale reads 0).'
     state: working
   sep:
     aura: 1.0.0b20-gfaaeed17
