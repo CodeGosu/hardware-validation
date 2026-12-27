@@ -176,6 +176,16 @@ features:
     note: stub 26.6.2. 3.5 mm jack detect switches on plug, PipeWire default sink
       -> Headphones, tone audible, clean route back to speakers on unplug.
     state: working
+  input:
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#input-observation-by-the-person-at-the-machine
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. Internal keyboard and trackpad work, also after deep
+      sleep and lid close/open. Force Touch: click sound plus a second click on a
+      harder press; multi-finger gestures work (observed by the tester, nothing measured).'
+    state: working
   kbd-backlight:
     aura: 1.0.0b20-gfaaeed17
     by: obonhector
