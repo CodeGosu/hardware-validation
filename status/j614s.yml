@@ -400,16 +400,16 @@ features:
       (27.3 per adt-collection#20).
     state: working
   touchid-internal:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#touch-id
-    kernel: 84734bd09c79
-    note: 'stub 26.6.2. Built-in Touch ID: right index enrolled (5 stages) and fprintd-verify
-      matched; sudo authorised via pam_fprintd without a password; KDE lock screen
-      rejected a non-enrolled finger via the SEP and unlocked with the enrolled finger;
-      polkit prompts also via pam_fprintd.'
-    state: working
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#touch-id
+    kernel: 1ce5def3908e
+    note: Stub 27.2, NixOS. Two fingers enrolled on the SEP sensor, fprintd-verify
+      returned verify-match; pam_fprintd is in the sudo stack but the journal does
+      not show whether sudo used it, lock screen not tried, no new enrolment on this
+      kernel.
+    state: partial
   video:
     aura: 1.0.0b20-gfaaeed17
     by: obonhector
