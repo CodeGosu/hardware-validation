@@ -255,6 +255,16 @@ features:
       each time, no DCP crash/DRM error; other ProMotion rates advertised but not
       switched.'
     state: working
+  s2idle:
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#s2idle-results
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. rtcwake -m freeze -s 20: 3 cycles slept the full 20.6-21.1
+      s, Wi-Fi and NVMe intact. One earlier cycle returned in under 1 s with no logged
+      wake source (1 of 4). Display, SD card and USB4 partner after resume not tested.'
+    state: partial
   scaler:
     aura: 1.0.0b20-gfaaeed17
     by: obonhector
