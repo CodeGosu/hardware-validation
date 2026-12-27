@@ -132,16 +132,15 @@ features:
     aura: 1.0.0b23.2
     by: halfdane
     date: '2026-12-27'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#closed-lid-with-the-monitor-attached
-    issue: https://github.com/aurora-silicon/linux/issues/6159
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#clamshell-and-dock
     kernel: 1ce5def3908e
-    note: 'Stub 27.2, NixOS. HDMI port with a Lenovo P27q-20 (2560x1440): connect,
-      3 hot-plugs, mode switches, 3 deep sleeps with the picture back each time, and
-      lid close/open with the monitor attached (KDE sleeps on lid close with a monitor)
-      all worked, internal panel, keyboard and trackpad fine after opening the lid.
-      Gap: clamshell mode (awake, lid closed) is the hang in linux#6159 and was not
-      tested. Earlier USB-C DP alt receipt: https://github.com/aurora-silicon/linux/issues/3314#issuecomment-7294746150'
-    state: partial
+    note: 'Stub 27.2, NixOS. HDMI port (Lenovo P27q-20, 2560x1440): connect, 3 hot-plugs,
+      mode switches, 3 deep sleeps, lid close/open, clamshell (lid closed, awake,
+      3 min 39 s) and one reboot with a login while the lid was closed all worked
+      without a hang (linux#6159 is closed; that report was a race, so one pass is
+      not proof). The same monitor through a USB-C dock (DP alt mode to HDMI) worked
+      after one retry with DPTX link faults. Earlier USB-C DP alt receipt: https://github.com/aurora-silicon/linux/issues/3314#issuecomment-7294746150'
+    state: working
   gpu:
     aura: 1.0.0b23.2
     by: halfdane
