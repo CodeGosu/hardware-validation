@@ -318,6 +318,19 @@ features:
     note: 'Dual MSR23 scalers (/dev/video18 & /dev/video19): 640x480 AR24->320x240
       NV12 PASS (0 faults).'
     state: working
+  secure-boot:
+    aura: 1.0.0b23-130-g41789925
+    by: sithglan
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j873s/20261227-272-secure-boot-enforce.md
+    kernel: 31bdeb4573cd
+    note: Full 8-stage Secure Boot enforce matrix PASS on 7.4.0-j873s-audio-usb+ (31bdeb4573cd)
+      + Aura v1.0.0b23-130-g41789925 (SecureBoot=1, SetupMode=0, lockdown=integrity,
+      uefi_secure_boot=enforcing, aurora.vendorfw bound, 36/36 DMA IOMMU, signed addon
+      verified, unsigned/stranger addons rejected, 7/7 runtime refusals + signed dummy.ko
+      PASS, e2/e3/e4/e5 self-reverted, e5c-tamperctl PASS, final-prod restored). Production
+      Stage 1/release keys remain tracked in aurora-platform#57.
+    state: working
   sep:
     aura: 1.0.0b23-130-g41789925
     by: sithglan
