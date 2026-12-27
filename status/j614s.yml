@@ -106,12 +106,19 @@ features:
       1 us; only clock-gated idle states.'
     state: partial
   deep-sleep:
-    by: DjDeveloperr
-    date: '2026-12-03'
-    issue: https://github.com/aurora-silicon/linux/pull/4158
-    note: 'node disabled; 26.6.2 test of the bare node reset the Mac, #4158 carries
-      the rest of the J616s wiring'
-    state: broken
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#deep-sleep-results
+    issue: https://github.com/aurora-silicon/linux/issues/8782
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. rtcwake -d rtc1 -m mem -s 20 sleeps and wakes cleanly
+      (NVMe, SD, Wi-Fi, display back); lid close suspends and lid open wakes, one
+      sleep of 7 h 47 min. Gap: with a Bluetooth device connected, deep suspends wake
+      at once with wifibt (2 of 4 and 8 of 8 in the logged runs, plus a 15-cycle PowerDevil
+      loop overnight), 0 of 15 cycles with no device connected; linux#8782. No USB4
+      partner tested.'
+    state: partial
   display:
     aura: 1.0.0b17
     by: e-fu
