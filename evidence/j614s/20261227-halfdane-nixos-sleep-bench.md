@@ -62,8 +62,16 @@ Geekbench 6.7.1 (Linux AArch64 preview), run after 2.5 minutes idle, Firefox clo
 | GPU Vulkan | 130567 | https://browser.geekbench.com/v6/compute/7028916 |
 | GPU OpenCL (rusticl) | 43730 | https://browser.geekbench.com/v6/compute/7028918 |
 
+The same Mac booted into macOS 27.3.1 (build 26C91), Geekbench 6 for macOS, same conditions (charger in, nothing else open):
+
+| Test | macOS score | macOS result | Linux compared with macOS |
+| --- | --- | --- | --- |
+| CPU single-core | 3876 | https://browser.geekbench.com/v6/cpu/19645036 | 95 % (3686) |
+| CPU multi-core | 21258 | same | 90 % (19194) |
+| GPU Metal | 102424 | https://browser.geekbench.com/v6/compute/7029374 | not comparable with the Linux Vulkan score (130567) |
+| GPU OpenCL | 62095 | https://browser.geekbench.com/v6/compute/7029377 | 70 % (43730, rusticl) |
+
 An earlier run with a video playing in the background scored lower on the CPU multi-core and GPU tests (CPU 3611 / 18999, Vulkan 126142) and is not used.
-No macOS score for this Mac was recorded.
 
 ## GPU
 
@@ -289,7 +297,8 @@ No numbers were measured.
 `sudo reboot` from the desktop at 08:23.
 The previous boot's journal ends with `Finished System Reboot` and `Reached target System Reboot`, the kernel logs `watchdog0: watchdog did not stop!` while systemd hands the hardware watchdog over, and the next boot started 17 s later on the same kernel.
 There was no reset and no recovery boot.
-Power off was not tested.
+`systemctl poweroff` later the same day: the journal of that boot ends with `Finished System Power Off`, `Reached target System Power Off` and `Journal stopped`, with no watchdog message and no reset on the next boot (which went to macOS and back).
+The hardware watchdog resetting a hung machine was not exercised.
 
 ## Observations that are not rows
 
@@ -298,4 +307,4 @@ Power off was not tested.
 
 ## Not tested
 
-Sleep with a USB4/Thunderbolt partner, more than one boot with the lid closed, HDMI audio, SD card removal and reinsertion, macOS Geekbench scores, GPU clocks, Wi-Fi 6 GHz, Wi-Fi WoWLAN.
+Sleep with a USB4/Thunderbolt partner, more than one boot with the lid closed, HDMI audio, SD card removal and reinsertion, GPU clocks, Wi-Fi 6 GHz, Wi-Fi WoWLAN.
