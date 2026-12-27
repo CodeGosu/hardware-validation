@@ -229,14 +229,15 @@ features:
       not exposed in PipeWire (raw ALSA still lists lpai).'
     state: working
   notch:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md
-    kernel: 84734bd09c79
-    note: stub 26.6.2. 74 px notch shown on 3024x1964 panel (kscreen geometry 1779x1156
-      at scale 1.7, full panel); desktop safe area below camera housing not visually
-      verified.
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#internal-display
+    kernel: 1ce5def3908e
+    note: Stub 27.2, NixOS. Default mode is 3024x1890 so the desktop ends below the
+      notch; the 3024x1964 mode of the older receipt is not offered. Per the tester,
+      fullscreen and moved windows use the top of the desktop; the strip beside the
+      notch is not used.
     state: partial
   nvme:
     aura: 1.0.0b23.2
