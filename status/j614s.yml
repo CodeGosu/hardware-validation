@@ -134,14 +134,14 @@ features:
       open.'
     state: partial
   gpu:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md
-    kernel: 84734bd09c79
-    note: 'stub 26.6.2. Apple M4 Pro (G16S B1), Mesa 26.3.0-devel git-73256d5c5e:
-      GL 4.6 + GLES 3.2 accelerated, Vulkan 1.4.363 Borealis enumerates rayQuery/meshShader;
-      glmark2 800x600 score 5746.'
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#gpu
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. G16S B1 16 cores, Mesa 27.0.0-devel git-6e98bc6c87: GL
+      4.6 + GLES 3.2 accelerated, Vulkan 1.4.370 Borealis, OpenCL via rusticl; Geekbench
+      GPU Vulkan 130567 and OpenCL 43730 ran on it. GPU clocks not measured.'
     state: working
   gpu-rt-mesh:
     aura: 1.0.0b23.2
