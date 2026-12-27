@@ -368,14 +368,16 @@ features:
       curve): https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#smc-fans-and-thermals'
     state: working
   sme:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#sme
-    kernel: 84734bd09c79
-    note: stub 26.6.2. HWCAP2 SME and SME2 set; smstart/rdsvl/zero {za}/smstop executed
-      in a test program, streaming vector length 512 bits.
-    state: working
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#arm-sme
+    issue: https://github.com/aurora-silicon/linux/pull/6775
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. Off by default on this kernel: no sme/sve in /proc/cpuinfo,
+      AT_HWCAP2 SME and SME2 bits clear, SYS_ID_AA64PFR1_EL1[27:24] forced to 0. The
+      earlier receipt on 84734bd09c79 had SME on. Opt-in (id_aa64pfr1.sme=2) not tried.'
+    state: partial
   speakers:
     aura: 1.0.0b18.r20261203-1
     by: maralcbr
