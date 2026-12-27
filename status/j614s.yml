@@ -153,6 +153,18 @@ features:
       matches a CPU calculation for 1.3M rays, task+mesh shader output exact for 1.3M
       pixels, 0 wrong. Ray tracing pipeline exposed but not tested; no CTS.'
     state: working
+  hdmi-out:
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#hdmi-output
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. Lenovo P27q-20 on the HDMI port: native 2560x1440@59.95
+      on connect; switched to 1920x1080, 1280x720 and back; 3 unplug/replug cycles
+      at the monitor end, picture back each time. Logs audiosrv close failed -110
+      on each unplug and DCP firmware EDT/pmu read messages on each mode switch, no
+      hang. 4K/high refresh not testable on this display.'
+    state: working
   headphones:
     aura: 1.0.0b20-gfaaeed17
     by: obonhector
