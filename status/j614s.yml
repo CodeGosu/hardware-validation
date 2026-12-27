@@ -126,13 +126,14 @@ features:
       partner tested.'
     state: partial
   display:
-    aura: 1.0.0b17
-    by: e-fu
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/linux/issues/3314#issuecomment-7294746150
-    kernel: 844781f1
-    note: 'Receipt 2026-11-30: internal panel at 120 Hz under Plasma Wayland, unaffected
-      by a USB-C display unplug/replug. kernel-aurora 7.3.0-47 = 844781f1.'
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#internal-display
+    kernel: 1ce5def3908e
+    note: Stub 27.2, NixOS. Internal panel at 3024x1890@120 under Plasma Wayland as
+      a secondary display; backlight apple-panel-bl 116 -> 300 -> 116 of 600 through
+      logind, readback matched and the tester saw the panel get brighter.
     state: working
   ext-display:
     aura: 1.0.0b23.2
