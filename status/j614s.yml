@@ -122,16 +122,18 @@ features:
       by a USB-C display unplug/replug. kernel-aurora 7.3.0-47 = 844781f1.'
     state: working
   ext-display:
-    aura: 1.0.0b17
-    by: e-fu
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/linux/issues/3314#issuecomment-7294746150
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#closed-lid-with-the-monitor-attached
     issue: https://github.com/aurora-silicon/linux/issues/6159
-    kernel: 844781f1
-    note: 'Receipt 2026-11-30: USB-C DP alt mode 3840x2160@60, unplug and replug restores
-      4K60, no LogicalQueue refusals or GPU errors in that cycle. Partial: J614s external-display
-      bugs linux#6159 (hard hang on modeset with lid closed) and linux#3314 are still
-      open.'
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. HDMI port with a Lenovo P27q-20 (2560x1440): connect,
+      3 hot-plugs, mode switches, 3 deep sleeps with the picture back each time, and
+      lid close/open with the monitor attached (KDE sleeps on lid close with a monitor)
+      all worked, internal panel, keyboard and trackpad fine after opening the lid.
+      Gap: clamshell mode (awake, lid closed) is the hang in linux#6159 and was not
+      tested. Earlier USB-C DP alt receipt: https://github.com/aurora-silicon/linux/issues/3314#issuecomment-7294746150'
     state: partial
   gpu:
     aura: 1.0.0b23.2
