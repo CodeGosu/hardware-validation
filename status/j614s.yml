@@ -220,14 +220,13 @@ features:
       observed.'
     state: partial
   mics:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md
-    kernel: 84734bd09c79
-    note: 'stub 26.6.2. Default source sgv2.mic.j614 (AppleJ614HPAI v2 graph) captures:
-      near-field 440 Hz tone peaks jump ~-40 to -33.7/-34.6/-16.4 dB at sec 6-8; LP
-      not exposed in PipeWire (raw ALSA still lists lpai).'
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#microphones
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. Default source sgv2.mic.j614 records: room -60.9 dBFS
+      rms, voice -26 to -34 dBFS rms over 7 s. Low-power mic not checked.'
     state: working
   notch:
     aura: 1.0.0b23.2
