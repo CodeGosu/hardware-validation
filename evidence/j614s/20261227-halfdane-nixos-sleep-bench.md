@@ -283,6 +283,21 @@ The kernel was the same `7.3.0-1ce5def3908e`.
 
 Not tested here: HDMI audio (the monitor has a headphone jack but no cable was at hand yet), 4K/8K or high refresh modes (this display cannot), VRR, HDR, HDCP, multiple displays.
 
+## Camera
+
+There is no camera on this installation.
+It never worked here, including on the original install before the user's own NixOS configuration (libcamera `cam` listed nothing and Cheese did not work), while the camera works in macOS on this Mac.
+
+| Check | Result |
+| --- | --- |
+| V4L2 devices | only `/dev/video10` to `/dev/video19` (AVD, AVE, MCTF, JPEG, ProRes, scaler), no `/dev/video0` |
+| PipeWire | no video source |
+| `apple-isp` driver | module present (`modinfo` shows a `t6041-isp` alias), no platform device, not bound, no `isp` or camera line in the kernel log |
+| Live device tree | `reserved-memory/isp-firmware-text`, `isp-firmware-data` and `isp-heap` exist, no `isp` node and no `isp_j614_*` regions |
+
+`t6040-j614s.dts` at this kernel commit defines an `&isp` node with `isp_j614_*` memory regions that the loader is meant to reserve before enabling the camera.
+Tracked in linux#8785.
+
 ## Input (observation by the person at the machine)
 
 `/proc/bus/input/devices` lists `Apple MTP keyboard`, `Apple MTP multi-touch` and `Apple MTP multi-touch Force Click`.
