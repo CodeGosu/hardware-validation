@@ -27,6 +27,16 @@ features:
     note: 'Stub 27.2, NixOS. Geekbench 6.7.1: SC 3686 / MC 19194. Idle desktop after
       2.5 min, 65 W USB-C charger, balanced profile. No macOS score for this Mac.'
     state: working
+  bench-gpu:
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://browser.geekbench.com/v6/compute/7028916
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. Vulkan 130567 (evidence). OpenCL (rusticl, 16 compute
+      units) 43730: https://browser.geekbench.com/v6/compute/7028918. Idle desktop,
+      65 W USB-C charger.'
+    state: working
   bluetooth:
     aura: 1.0.0b20-gfaaeed17
     by: obonhector
