@@ -337,6 +337,45 @@ The opt-in with `id_aa64pfr1.sme=2` on the kernel command line was not tried her
 `/proc/crypto` lists `ctr-aes-apple-sio`, `cbc-aes-apple-sio` and `ecb-aes-apple-sio` (module `apple_aes`, priority 150, selftest passed).
 The engine was not exercised: the userspace crypto interface (`AF_ALG`) is not available on this system, `bind` returns `ENOENT` even for `cbc(aes)`.
 
+### Internal display
+
+The internal panel is a secondary display here (the monitor is primary).
+Default mode 3024x1890 at 120 Hz; the 3024x1964 mode that the older receipt listed is not offered, so the desktop ends below the notch.
+`kscreen-doctor` switched it 120 Hz -> 60 Hz -> 120 Hz, the connector stayed `connected` and `enabled`, there was a short flicker on the internal panel at the switch (the person only saw the end of it) and no error in the kernel log.
+Backlight `apple-panel-bl` (maximum 600): set from 116 to 300 through logind, read back 300, restored to 116, and the person saw the panel get brighter.
+According to the person, fullscreen and moved windows use the top of the desktop where there would be a panel, and with a larger resolution the notch would show and cover part of the window decorations.
+
+### Keyboard backlight
+
+`apple::kbd_backlight` (maximum 255, at 44): set to 255 through logind for 5 s, read back 255, restored to 44.
+The person did not notice that 5 s change, but saw the effect when adjusting the brightness with the desktop controls right afterwards.
+
+### Touch ID
+
+`fprintd-list` shows two enrolled fingers (right thumb and right index finger) on the `Apple secure enclave fingerprint sensor (press)`.
+`fprintd-verify` returned `verify-match` for the right thumb.
+`sudo` is configured with `pam_fprintd` (`auth sufficient`).
+A `sudo -k; sudo true` showed no prompt text; the journal does not say whether the fingerprint or the password authorised it, so sudo and the lock screen were not confirmed here.
+No new enrolment was run on this kernel.
+
+### Microphones
+
+`pw-record --target sgv2.mic.j614` (the default `MacBook Pro Microphone` source) for 8 s at 48 kHz mono, per second:
+
+| Second | RMS | Peak | Content |
+| --- | --- | --- | --- |
+| 0 | -60.9 dBFS | -36.5 dBFS | quiet room |
+| 1 to 7 | -25.9 to -34.3 dBFS | -11.4 to -19.7 dBFS | the person counting aloud |
+
+So the voice sits about 25 to 35 dB above the room.
+The low-power microphone was not looked at.
+
+### Speakers
+
+A 3 s 440 Hz tone (amplitude 0.15, volume 0.5) was played to the `MacBook Pro Speakers` sink (`sgv2.voicing.j614`).
+The kernel logged `Speaker protection granted` at the start and `withdrawn: released by the owner` 8 s later, and `speakerguardd` logged `protection granted` with `report=ok`.
+No error was logged.
+
 ## Input (observation by the person at the machine)
 
 `/proc/bus/input/devices` lists `Apple MTP keyboard`, `Apple MTP multi-touch` and `Apple MTP multi-touch Force Click`.
