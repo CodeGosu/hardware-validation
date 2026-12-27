@@ -18,6 +18,15 @@ features:
     note: stub 26.6.2. macsmc-battery telemetry live and AC online; end threshold
       80 stopped charging at 97% (Not charging), restore 100 resumed Charging.
     state: working
+  bench-cpu:
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://browser.geekbench.com/v6/cpu/19643406
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. Geekbench 6.7.1: SC 3686 / MC 19194. Idle desktop after
+      2.5 min, 65 W USB-C charger, balanced profile. No macOS score for this Mac.'
+    state: working
   bluetooth:
     aura: 1.0.0b20-gfaaeed17
     by: obonhector
