@@ -21369,14 +21369,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 34,
-    "partial": 10,
-    "broken": 0,
-    "untested": 35,
+    "working": 36,
+    "partial": 11,
+    "broken": 1,
+    "untested": 31,
     "na": 0,
     "applicable": 79,
     "working_on_pin": 0,
-    "stale_working": 34
+    "stale_working": 36
    },
    "features": {
     "boot": {
@@ -21399,6 +21399,17 @@
      "kernel": "ecd83d78d58a",
      "aura": "1.0.0b23.2-1-g831207e2",
      "note": "OS firmware 27.2, Fedora 45 kernel 7.3.0-94. Brightness control works, 3024x1964.",
+     "matches_pin": false
+    },
+    "refresh": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714c.md#refresh",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714c/20261226-arch-100.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714c/20261226-arch-100.md",
+     "kernel": "1ce5def3908e",
+     "aura": "1.0.0b23.2",
+     "note": "OS firmware 27.2, Arch kernel 7.3.0-1-100. 120 to 60 Hz and back in Plasma, no kernel warnings. Other rates not tried.",
      "matches_pin": false
     },
     "vrr": {
@@ -21455,6 +21466,18 @@
      "kernel": "ecd83d78d58a",
      "aura": "1.0.0b23.2-1-g831207e2",
      "note": "OS firmware 27.2, Fedora 45 kernel 7.3.0-94. 3840x2160 at 240.02 Hz, active mode read from the DRM device. VRR on in GNOME, as reported by the owner. 8K not tested.",
+     "matches_pin": false
+    },
+    "display-audio": {
+     "state": "broken",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714c.md#display-audio",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714c/20261226-arch-100.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/8618",
+     "url": "https://github.com/aurora-silicon/linux/issues/8618",
+     "kernel": "1ce5def3908e",
+     "aura": "1.0.0b23.2",
+     "note": "OS firmware 27.2, Arch kernel 7.3.0-1-100. HDMI picture works, no sound device: display audio is not described in the device tree.",
      "matches_pin": false
     },
     "gpu": {
@@ -21532,6 +21555,18 @@
      "kernel": "ecd83d78d58a",
      "aura": "1.0.0b23.2-1-g831207e2",
      "note": "OS firmware 27.2, Fedora 45 kernel 7.3.0-94. 5 GHz, 80 MHz, -32 dBm. 6 GHz not tested.",
+     "matches_pin": false
+    },
+    "wifi-6ghz": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714c.md#wifi-6ghz",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714c/20261226-arch-100.md",
+     "issue": "https://github.com/aurora-silicon/alarm-aurora/issues/1070",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714c/20261226-arch-100.md",
+     "kernel": "1ce5def3908e",
+     "aura": "1.0.0b23.2",
+     "note": "OS firmware 27.2, Arch kernel 7.3.0-1-100, country set to US by hand. 160 MHz, WPA3, up to 1591 Mbit/s up and 648 down. Without a country the network is not found.",
      "matches_pin": false
     },
     "bluetooth": {
@@ -21688,15 +21723,27 @@
      "note": "OS firmware 27.2, Fedora 45 kernel 7.3.0-94. Tagged access works, mismatch raises SEGV_MTESERR (synchronous mode).",
      "matches_pin": false
     },
+    "s2idle": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714c.md#s2idle",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714c/20261226-arch-100.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714c/20261226-arch-100.md",
+     "kernel": "1ce5def3908e",
+     "aura": "1.0.0b23.2",
+     "note": "OS firmware 27.2, Arch kernel 7.3.0-1-100. 2 of 2 resumed (2 h and 2 min 50 s), chosen by the kernel because a USB disk was in use.",
+     "matches_pin": false
+    },
     "deep-sleep": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714c.md#deep-sleep",
-     "date": "2026-12-25",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714c/20261225-fedora45-94.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714c/20261225-fedora45-94.md",
-     "kernel": "ecd83d78d58a",
-     "aura": "1.0.0b23.2-1-g831207e2",
-     "note": "OS firmware 27.2, Fedora 45 kernel 7.3.0-94. 10 h 28 min sleep resumed. The five sleeps before it ended by themselves after about 2 s, cause not established.",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714c/20261226-arch-100.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/8644",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714c/20261226-arch-100.md",
+     "kernel": "1ce5def3908e",
+     "aura": "1.0.0b23.2",
+     "note": "OS firmware 27.2, Arch kernel 7.3.0-1-100. 7 of 7 resumed; 10 h 53 min on battery used 3.5%, no early wake. With a monitor on HDMI it wakes by itself after 20 s. The short wakes of the Fedora -94 report were not seen.",
      "matches_pin": false
     },
     "reboot": {

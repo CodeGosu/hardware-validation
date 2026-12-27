@@ -6,7 +6,7 @@ Every version of every Apple silicon Mac: 43 chip variants in 65 models, 101 ver
 
 ✅ started · ⚠️ ran, start only partly shown · ❔ the model has started, but nobody recorded which version · ⬜ no start recorded, which doesn't mean it can't work.
 
-So far: 39 ✅, 16 ⚠️, 19 ❔, 27 ⬜. **Do you have one of the ❔ or ⬜?** [Tell us](CONTRIBUTING.md), one start is enough.
+So far: 40 ✅, 16 ⚠️, 18 ❔, 27 ⬜. **Do you have one of the ❔ or ⬜?** [Tell us](CONTRIBUTING.md), one start is enough.
 
 Search it: `tools/ledger find A3404`, `tools/ledger variants j700`, `tools/ledger filter --soc T6050 --never-run` ([how to](CONTRIBUTING.md#chips-variants-and-parts)). For scripts: [`data/ledger.json`](data/ledger.json).
 
@@ -237,7 +237,7 @@ T6050 · 3 nm, third generation · G17C GPU · 2 video encode and 2 ProRes engin
 
 | CPU cores | GPU cores | Mac | Memory | Bandwidth | Storage | Options | Start |
 |---|---|---|---|---|---|---|---|
-| 18 (6 super + 12 performance) | 32 | [MacBook Pro (14-inch, M5 Max, 2026)](Boards/j714c.md#versions-of-this-mac) `j714c` | 36 GB | 460 GB/s | 2, 4, 8 TB | nano-texture glass | ❔ the model has started, this version wasn't recorded |
+| 18 (6 super + 12 performance) | 32 | [MacBook Pro (14-inch, M5 Max, 2026)](Boards/j714c.md#versions-of-this-mac) `j714c` | 36 GB | 460 GB/s | 2, 4, 8 TB | nano-texture glass | ✅ [started (outside tester, kernel `1ce5def3908e`)](evidence/j714c/20261226-arch-100.md) |
 | 18 (6 super + 12 performance) | 32 | [MacBook Pro (16-inch, M5 Max, 2026)](Boards/j716c.md#versions-of-this-mac) `j716c` | 36 GB | 460 GB/s | 2, 4, 8 TB | nano-texture glass | ⬜ no start recorded |
 | 18 (6 super + 12 performance) | 32 | [Mac Studio (M5 Max, 2026)](Boards/j775c.md#versions-of-this-mac) `j775c` | 36 GB | 460 GB/s | 512 GB, 1, 2, 4, 8 TB |  | ❔ the model has started, this version wasn't recorded |
 | 18 (6 super + 12 performance) | 32 | [MacBook Pro (14-inch PROLED XDR, M5 Max, 2026)](Boards/k114c.md#versions-of-this-mac) `k114c` | 36 GB | 460 GB/s | 2, 4, 8, 16 TB | nano-texture glass | ❔ the model has started, this version wasn't recorded |

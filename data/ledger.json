@@ -6583,7 +6583,11 @@
      "nano_texture": true,
      "source": "https://support.apple.com/en-us/126318",
      "start": {
-      "state": "unknown"
+      "state": "working",
+      "who": "outside tester",
+      "kernel": "1ce5def3908e",
+      "src": "evidence/j714c/20261226-arch-100.md",
+      "note": "32 of 40 GPU cores"
      }
     },
     {
