@@ -245,6 +245,16 @@ features:
       and performance 4512 MHz, 28-29 W. Restored to balanced. Battery and GPU load
       not tested.'
     state: working
+  reboot:
+    aura: 1.0.0b23.2
+    by: halfdane
+    date: '2026-12-27'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#reboot
+    kernel: 1ce5def3908e
+    note: 'Stub 27.2, NixOS. Reboot from the desktop: clean shutdown, hardware watchdog
+      handed over (kernel logs watchdog did not stop), back on the same kernel 17
+      s later, no reset. Power off not tested.'
+    state: partial
   refresh:
     aura: 1.0.0b20-gfaaeed17
     by: obonhector
