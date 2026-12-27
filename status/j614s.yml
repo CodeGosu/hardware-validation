@@ -37,7 +37,9 @@ features:
     kernel: 1ce5def3908e
     note: 'Stub 27.2, NixOS. Vulkan 130567 (evidence). OpenCL (rusticl, 16 compute
       units) 43730: https://browser.geekbench.com/v6/compute/7028918. Idle desktop,
-      65 W USB-C charger.'
+      65 W USB-C charger. macOS 27.3.1 on the same Mac, Geekbench 6: Metal 102424
+      (https://browser.geekbench.com/v6/compute/7029374) and OpenCL 62095 (https://browser.geekbench.com/v6/compute/7029377),
+      so Linux OpenCL is 70 %; Vulkan and Metal are not comparable.'
     state: working
   bluetooth:
     aura: 1.0.0b20-gfaaeed17
