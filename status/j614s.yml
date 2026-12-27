@@ -376,9 +376,11 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#arm-sme
     issue: https://github.com/aurora-silicon/linux/pull/6775
     kernel: 1ce5def3908e
-    note: 'Stub 27.2, NixOS. Off by default on this kernel: no sme/sve in /proc/cpuinfo,
-      AT_HWCAP2 SME and SME2 bits clear, SYS_ID_AA64PFR1_EL1[27:24] forced to 0. The
-      earlier receipt on 84734bd09c79 had SME on. Opt-in (id_aa64pfr1.sme=2) not tried.'
+    note: 'Stub 27.2, NixOS. Off by default on this kernel (no sme in /proc/cpuinfo,
+      AT_HWCAP2 SME/SME2 clear, SYS_ID_AA64PFR1_EL1[27:24] forced to 0; the older
+      receipt on 84734bd09c79 had it on). With id_aa64pfr1.sme=2 on the command line:
+      sme and sme2 in cpuinfo and HWCAP2, SVL 64 bytes, smstart/rdsvl/zero za/smstop
+      test program exit 0, no crash in a desktop session.'
     state: partial
   speakers:
     aura: 1.0.0b23.2
