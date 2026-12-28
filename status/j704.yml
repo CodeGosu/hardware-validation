@@ -51,6 +51,19 @@ features:
       plasmalogin active and the KDE greeter visible, with no manual ESP edits. The
       old installer protocol linux entry was the 1-CPU path (#551).
     state: working
+  boot-attestation:
+    aura: 1.0.0b23.2
+    by: Claudius762
+    date: '2026-12-26'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261226-boot-attestation.md
+    issue: https://github.com/aurora-silicon/aurora-platform/issues/57
+    kernel: 7.3.0-1-100-ARCH
+    note: Saved-default (7.3.0-1-100-ARCH + 1.0.0b23.2) zero-reboot live SEP attestation
+      collected — sealed AURMBL01 MBL parses clean (DTB+U-Boot witnesses MATCH,
+      secboot-policy == advisory policy string), sep_csr/sep_syskeys/sep_pnon all
+      OK, DAK anchored to live device; remains partial pending enforcing-boot attestation,
+      /dev/tpm0, release keys/CoRIM, and dcrt.
+    state: partial
   camera:
     aura: 1.0.0b23
     by: rjianwei
