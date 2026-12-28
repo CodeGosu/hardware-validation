@@ -20741,14 +20741,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 53,
-    "partial": 8,
+    "working": 56,
+    "partial": 7,
     "broken": 3,
-    "untested": 15,
+    "untested": 13,
     "na": 0,
     "applicable": 79,
     "working_on_pin": 0,
-    "stale_working": 53
+    "stale_working": 56
    },
    "features": {
     "boot": {
@@ -20879,6 +20879,28 @@
      "kernel": "8537edfad77b4630dee9668293cc67d10619ee74",
      "aura": "1.0.0b21",
      "note": "OS FW 27.2 / Aura 1.0.0b21: VK_KHR_cooperative_matrix live-verified on G17S B1: cooperative_matrix.khr_a.subgroupscope.length 30/30 supported PASS + add.float16_float16 6/6 PASS (0 faults).",
+     "matches_pin": false
+    },
+    "speakers": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714s.md#speakers",
+     "date": "2026-12-19",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-speakers.txt",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-speakers.txt",
+     "kernel": "e5ad5200035c3c17ee2f90e7a7be6af5b41b91c0",
+     "aura": "1.0.0b21.3",
+     "note": "OS FW 27.2 / stub 27.2: sink 'MacBook Pro Speakers' (sgv2.voicing.j714) via speakerguardd v2; left-only/right-only tones heard on correct sides at 15%; protection granted while playing, 0 frames over capacity. Sense binding not bound (no LSID companion).",
+     "matches_pin": false
+    },
+    "headphones": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714s.md#headphones",
+     "date": "2026-12-19",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-headphones.txt",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-headphones.txt",
+     "kernel": "e5ad5200035c3c17ee2f90e7a7be6af5b41b91c0",
+     "aura": "1.0.0b21.3",
+     "note": "OS FW 27.2 / stub 27.2: 3.5mm headset detected (Headphone + Headset Mic jack); L/R correct, music clean on battery; replug auto-switches. First plug after boot: card profile stayed off ('Failed to set verb HiFi'); manual set-card-profile HiFi crashed wireplumber (SEGV in libspa-alsa, backtrace in evidence), worked after restart. Hum on AC only (PSU ground loop).",
      "matches_pin": false
     },
     "mics": {
@@ -21348,14 +21370,14 @@
      "matches_pin": false
     },
     "sdcard": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714s.md#sdcard",
-     "date": "2026-12-15",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261216-8537edfa-validation.log",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261216-8537edfa-validation.log",
-     "kernel": "8537edfad77b4630dee9668293cc67d10619ee74",
-     "aura": "1.0.0b21",
-     "note": "OS FW 27.2 / Aura 1.0.0b21: sdhci-pci 0000:02:00.0 (Genesys Logic GL9755 [17a0:9755] rev 2, mmc0, ADMA 64-bit) bound cleanly; no SDXC card inserted for read/write test.",
+     "date": "2026-12-19",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-sdcard.txt",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-sdcard.txt",
+     "kernel": "e5ad5200035c3c17ee2f90e7a7be6af5b41b91c0",
+     "aura": "1.0.0b21.3",
+     "note": "OS FW 27.2 / stub 27.2, Aura stage2 1.0.0b21.3: GL9755 [17a0:9755] sdhci-pci; two Samsung SDXC 119G cards detected as UHS-I SDR104, automount OK, hotplug x3 clean; O_DIRECT read ~83-93 MB/s, write ~20-27 MB/s (card-limited), read-back OK.",
      "matches_pin": false
     },
     "wake-on-lan": {
@@ -21383,12 +21405,12 @@
     "kbd-backlight": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714s.md#kbd-backlight",
-     "date": "2026-12-15",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261216-8537edfa-validation.log",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261216-8537edfa-validation.log",
-     "kernel": "8537edfad77b4630dee9668293cc67d10619ee74",
-     "aura": "1.0.0b21",
-     "note": "OS FW 27.2 / Aura 1.0.0b21: /sys/class/leds/kbd_backlight (max=255) live write/readback verified (128 -> 64 -> 128).",
+     "date": "2026-12-19",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-kbd-backlight.txt",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-kbd-backlight.txt",
+     "kernel": "e5ad5200035c3c17ee2f90e7a7be6af5b41b91c0",
+     "aura": "1.0.0b21.3",
+     "note": "OS FW 27.2 / stub 27.2: kbd_backlight (max 255) set via UPower 0 -> 255 -> 128 without root; sysfs tracked each step and the backlight visibly went off, full and back.",
      "matches_pin": false
     },
     "crypto-aes": {
