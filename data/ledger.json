@@ -1570,7 +1570,11 @@
      "bandwidth_gbs": [100],
      "source": "https://support.apple.com/en-us/111867",
      "start": {
-      "state": "untested"
+      "state": "working",
+      "who": "team",
+      "kernel": "1ce5def3908e",
+      "src": "evidence/j413/20261226-1ce5def3-hands-on.md",
+      "note": "10 GPU cores in the core mask (0x3ff, G14G B0 @ 1398 MHz)"
      }
     }
    ],
@@ -1614,6 +1618,15 @@
         "read": "December 2026"
        }
       ]
+     },
+     "ssd-ap2048z": {
+      "seen": [
+       {
+        "who": "team",
+        "read": "December 2026",
+        "src": "evidence/j413/20261226-1ce5def3-hands-on.md"
+       }
+      ]
      }
     },
     "nand_flash": {
@@ -1638,6 +1651,15 @@
         "who": "teardown",
         "note": "iFixit, one 256 GB storage chip",
         "src": "https://www.ifixit.com/Guide/Macbook+Air+(M2+2022)+Logic+Board+and+Chip+Identification/151816"
+       }
+      ]
+     },
+     "memory-micron": {
+      "seen": [
+       {
+        "who": "team",
+        "read": "December 2026",
+        "src": "evidence/j413/20261226-1ce5def3-hands-on.md"
        }
       ]
      }
@@ -2106,10 +2128,11 @@
      "bandwidth_gbs": [200],
      "source": "https://support.apple.com/en-us/111340",
      "start": {
-      "state": "partial",
-      "who": "team",
-      "src": "evidence/j414s/20261207-linux-3384-rtkit-oslog.md",
-      "note": "10 CPUs in its device tree, adt-collection live/27.2/t6020-j414s.txt"
+      "state": "working",
+      "who": "outside tester",
+      "kernel": "de3d42b76e4f",
+      "src": "evidence/j414s/20261226-omarchy-beta4-7.4.0-aurora22.md",
+      "note": "10 CPU / 16 GPU cores (G14S B1), Omarchy Beta 4 (7.4.0-aurora22, aura 1.0.0b23.2-1, OS fw 27.2), 0 failed units, 2-min deep sleep verified"
      }
     },
     {
@@ -2132,8 +2155,42 @@
     }
    ],
    "parts": {
-    "nvram_flash": {},
-    "internal_storage": {},
+    "nvram_flash": {
+     "nor-macronix-8m": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261226-omarchy-beta4-7.4.0-aurora22.md",
+        "note": "spi0.0, SFDP rev 1.6, mtd3 nvram 1 MiB + mtd4 firmware 7 MiB"
+       }
+      ]
+     }
+    },
+    "internal_storage": {
+     "ssd-ap0512z": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
+     },
+     "ssd-ap1024z": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261226-omarchy-beta4-7.4.0-aurora22.md",
+        "note": "1 TB variant, fw 591.40.3, 3 namespaces"
+       }
+      ]
+     }
+    },
     "nand_flash": {
      "nand-256-unnamed": {
       "seen": [
@@ -2166,6 +2223,42 @@
       "count": 1
      }
     },
+    "camera_sensor": {
+     "imx558-1921_01": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
+     }
+    },
+    "ambient_light_sensor": {
+     "vd6286": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
+     }
+    },
+    "wifi_bluetooth": {
+     "bcm4388": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
+     }
+    },
     "speaker_amplifier": {
      "sn012776": {
       "count": 6
@@ -2173,7 +2266,15 @@
     },
     "audio_codec": {
      "cs42l84": {
-      "count": 1
+      "count": 1,
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
      }
     },
     "usb_c_controller": {
@@ -2186,9 +2287,29 @@
       "count": 3
      }
     },
+    "sd_card_reader": {
+     "gl9755": {
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
+     }
+    },
     "nfc": {
      "stockholm": {
-      "count": 2
+      "count": 2,
+      "seen": [
+       {
+        "version": "m2-pro-10c16g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j414s/20261227-nixos-7.4.0-4cee64d.md"
+       }
+      ]
      }
     }
    }
@@ -5249,7 +5370,11 @@
      "nano_texture": true,
      "source": "https://support.apple.com/en-us/121553",
      "start": {
-      "state": "unknown"
+      "state": "working",
+      "who": "outside tester",
+      "kernel": "1ce5def3908e",
+      "src": "evidence/j614s/20261225-power-gpu-stub.md",
+      "note": "14 CPU cores; GPU core count not read"
      }
     }
    ],
@@ -6206,7 +6331,7 @@
      "start": {
       "state": "working",
       "src": "Boards/j815.md#validation",
-      "kernel": "5c54ae5ad223"
+      "kernel": "2da6454c36e9"
      }
     }
    ],
@@ -6557,7 +6682,11 @@
      "nano_texture": true,
      "source": "https://support.apple.com/en-us/126318",
      "start": {
-      "state": "unknown"
+      "state": "working",
+      "who": "outside tester",
+      "kernel": "1ce5def3908e",
+      "src": "evidence/j714c/20261226-arch-100.md",
+      "note": "32 of 40 GPU cores"
      }
     },
     {
@@ -6576,13 +6705,26 @@
      "nano_texture": true,
      "source": "https://support.apple.com/en-us/126318",
      "start": {
-      "state": "unknown"
+      "state": "working",
+      "who": "outside tester",
+      "kernel": "ecd83d78d58a",
+      "src": "evidence/j714c/20261225-fedora45-94.md",
+      "note": "40 of 40 GPU cores"
      }
     }
    ],
    "parts": {
     "nvram_flash": {},
-    "internal_storage": {},
+    "internal_storage": {
+     "ssd-ap2048z": {
+      "seen": [
+       {
+        "who": "outside tester",
+        "src": "evidence/j714c/20261225-fedora45-94.md"
+       }
+      ]
+     }
+    },
     "memory_maker": {},
     "panel_controller": {
      "dp855": {
@@ -6901,17 +7043,48 @@
      "note": "Apple's page doesn't tie the 48 and 64 GB options to a core count.",
      "source": "https://support.apple.com/en-us/128108",
      "start": {
-      "state": "partial",
+      "state": "working",
       "who": "outside tester",
-      "src": "https://github.com/aurora-silicon/linux/pull/5733",
-      "note": "18 CPU cores"
+      "kernel": "31bdeb4573cd",
+      "src": "evidence/j873s/20261227-j873s-validation.md",
+      "note": "18 CPU and 20 GPU cores (G17S B1), 64 GB RAM"
      }
     }
    ],
    "parts": {
-    "nvram_flash": {},
-    "internal_storage": {},
-    "memory_maker": {},
+    "nvram_flash": {
+     "nor-c88317": {
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "src": "evidence/j873s/20261227-j873s-validation.md"
+       }
+      ]
+     }
+    },
+    "internal_storage": {
+     "ssd-ap1024z": {
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "src": "evidence/j873s/20261227-j873s-validation.md"
+       }
+      ]
+     }
+    },
+    "memory_maker": {
+     "memory-samsung": {
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "src": "evidence/j873s/20261227-j873s-validation.md"
+       }
+      ]
+     }
+    },
     "wifi_bluetooth": {
      "n1": {
       "count": 1
@@ -6945,6 +7118,15 @@
     "ethernet": {
      "aqc-family": {
       "count": 1
+     },
+     "rtl8127a": {
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "src": "evidence/j873s/20261227-j873s-validation.md"
+       }
+      ]
      }
     },
     "nfc": {
@@ -8405,6 +8587,17 @@
    "erase_block_bytes": 4096,
    "driver": "read and write",
    "driver_where": "drivers/spi/spi-apple-qspi-policy.h; drivers/mtd/spi-nor (Macs with spi-apple)"
+  },
+  "nor-macronix-8m": {
+   "kind": "nvram_flash",
+   "maker": "Macronix",
+   "name": "SPI NOR flash (SFDP rev 1.6, 1-byte manufacturer id only)",
+   "jedec_id": "c2",
+   "size_bytes": 8388608,
+   "erase_block_bytes": 4096,
+   "driver": "read and write",
+   "driver_where": "drivers/mtd/spi-nor (Macs with spi-apple)",
+   "note": "spi-nor sysfs exposes manufacturer=macronix and jedec_id=c2 with SFDP rev 1.6 (8 MiB, 4 KiB erase block); full 3-byte JEDEC id not read"
   },
   "nor-ef6514": {
    "kind": "nvram_flash",
