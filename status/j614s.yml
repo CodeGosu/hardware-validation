@@ -440,16 +440,18 @@ features:
       (27.3 per adt-collection#20).
     state: working
   touchid-internal:
-    aura: 1.0.0b23.2
-    by: halfdane
-    date: '2026-12-27'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#touch-id
-    kernel: 1ce5def3908e
-    note: Stub 27.2, NixOS. Two fingers enrolled on the SEP sensor, fprintd-verify
-      returned verify-match; pam_fprintd is in the sudo stack but the journal does
-      not show whether sudo used it, lock screen not tried, no new enrolment on this
-      kernel.
-    state: partial
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261228-omarchy-touchid-camera.md#touch-id-built-in-sensor
+    kernel: 06e433eff824
+    note: 'Arch Linux ARM with Omarchy Mac. OS FW 26.6.2. right-index-finger enrolled
+      on the SEP sensor on this kernel; fprintd-list shows it and /run/omarchy-mac/touchid
+      is ready. Lock screen unlocked by finger through omarchy-lock-fingerprint (apple_sep
+      match, scrd unlock policy satisfied). sudo -k true prompted for the finger,
+      passed with no password (exit 0, journal apple_sep match). Not tested: polkit
+      by finger, suspend/resume, enrolment across reboot.'
+    state: working
   usb-pd:
     aura: 1.0.0b23.2
     by: halfdane
