@@ -139,6 +139,15 @@ features:
     note: mem_sleep s2idle [deep]; 25 s unplugged lid-close cycle passed (suspend_stats
       success=1, fail=0); SEP/BT FLR/Wi-Fi/NVMe/GPU/DCP recovered with 0 faults
     state: working
+  device-security:
+    aura: 1.0.0b23.2
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-device-security.md
+    kernel: 7.3.0-1-100-ARCH
+    note: fwupd 2.1.10-2.5 fwupdmgr security --force --json reported 17 HSI attrs incl.
+      Apple.Sep=found, Apple.Stage1Manifest=found, Iommu=enabled, BootserviceVars=locked;
+      BootChain/FullSecurity/Uefi.SecureBoot not-enabled = advisory default (expected)
+    state: working
   display:
     aura: 1.0.0b23
     by: tony-nexartis
