@@ -73,6 +73,16 @@ features:
     note: apple-isp 4a0000000.isp (/dev/video0) captured 5/5 1280x720 JPEG frames
       via PipeWire pipewiresrc in 1.08 s (mean luma 129.9)
     state: working
+  capture-privacy-overlay:
+    aura: 1.0.0b23.2
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-capture-privacy-overlay.md
+    kernel: 7.3.0-1-100-ARCH
+    note: kernel capture_privacy matrix on tty session; mode=1 camera=on -> eDP-1/
+      video0/pcmC0D0c =kernel; mic/camera/both indicator transitions verified
+      (style=auto dot), ratchets refuse downgrade; DPMS-off leg untested (no
+      compositor this boot)
+    state: working
   center-stage:
     aura: 1.0.0b19
     by: wyr1028
