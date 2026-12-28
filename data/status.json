@@ -20029,14 +20029,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 45,
-    "partial": 14,
+    "working": 46,
+    "partial": 15,
     "broken": 0,
-    "untested": 17,
+    "untested": 15,
     "na": 0,
     "applicable": 76,
     "working_on_pin": 0,
-    "stale_working": 45
+    "stale_working": 46
    },
    "features": {
     "boot": {
@@ -20347,6 +20347,28 @@
      "kernel": "b06c27f1b913f0993baccfb5a29d00a80d2e64f1",
      "aura": "1.0.0b23",
      "note": "apple_sep 30a600000.sep ready with 12 endpoints; survived lid-reopen and deep sleep (the enclave is back from its sleep request)",
+     "matches_pin": false
+    },
+    "secure-boot": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#secure-boot",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261226-272-secure-boot-enforce.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261226-272-secure-boot-enforce.md",
+     "kernel": "7.3.0-1-100-ARCH",
+     "aura": "1.0.0b23.2",
+     "note": "T8142/ALARM; enforce chain verified on a custom-built stage2 (Aura v1.0.0b23 + SECBOOT=enforce) — stock stage2 1.0.0b23.2 stays advisory; trial UKIs needed the aurora-platform#215 cmdline workaround; e5c re-signed control inconclusive (tamper corrupts gzipped U-Boot); stage2-commit masked during trials",
+     "matches_pin": false
+    },
+    "device-security": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#device-security",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-device-security.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-device-security.md",
+     "kernel": "7.3.0-1-100-ARCH",
+     "aura": "1.0.0b23.2",
+     "note": "fwupd 2.1.10-2.5 fwupdmgr security --force --json reported 17 HSI attrs incl. Apple.Sep=found, Apple.Stage1Manifest=found, Iommu=enabled, BootserviceVars=locked; BootChain/FullSecurity/Uefi.SecureBoot not-enabled = advisory default (expected)",
      "matches_pin": false
     },
     "boot-attestation": {
@@ -20786,14 +20808,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 56,
+    "working": 58,
     "partial": 7,
     "broken": 3,
-    "untested": 13,
+    "untested": 11,
     "na": 0,
     "applicable": 79,
     "working_on_pin": 0,
-    "stale_working": 56
+    "stale_working": 58
    },
    "features": {
     "boot": {
@@ -21150,6 +21172,17 @@
      "note": "RTB-1 9017509234a5: macsmc-battery 100% (Full, 83 cycles), aurora-diag PASS.",
      "matches_pin": false
     },
+    "magsafe": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714s.md#magsafe",
+     "date": "2026-12-19",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-magsafe.txt",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-magsafe.txt",
+     "kernel": "e5ad5200035c3c17ee2f90e7a7be6af5b41b91c0",
+     "aura": "1.0.0b21.3",
+     "note": "OS FW 27.2 / stub 27.2: Apple 96W on MagSafe 3: PD 20V x 4.69A on port0 (sink-only), AC online; charging from 93% ramps 1.2 -> 2.2A+, status Charging, steady amber LED.",
+     "matches_pin": false
+    },
     "usb-pd": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714s.md#usb-pd",
@@ -21456,6 +21489,17 @@
      "kernel": "e5ad5200035c3c17ee2f90e7a7be6af5b41b91c0",
      "aura": "1.0.0b21.3",
      "note": "OS FW 27.2 / stub 27.2: kbd_backlight (max 255) set via UPower 0 -> 255 -> 128 without root; sysfs tracked each step and the backlight visibly went off, full and back.",
+     "matches_pin": false
+    },
+    "cam-privacy-led": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714s.md#cam-privacy-led",
+     "date": "2026-12-19",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-cam-privacy-led.txt",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-cam-privacy-led.txt",
+     "kernel": "e5ad5200035c3c17ee2f90e7a7be6af5b41b91c0",
+     "aura": "1.0.0b21.3",
+     "note": "OS FW 27.2 / stub 27.2: apple-isp /dev/video0 1080p NV12 streamed 5 s; green LED on while streaming, off after stop.",
      "matches_pin": false
     },
     "crypto-aes": {
