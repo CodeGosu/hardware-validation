@@ -224,14 +224,14 @@ features:
       no J704 tracker yet, so left untested
     state: untested
   hdmi-out:
-    aura: 1.0.0b23
-    by: rjianwei
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261218-b06c27f1-live-sweep.md
-    kernel: b06c27f1b913f0993baccfb5a29d00a80d2e64f1
-    note: Native HDMI-A-1 (3aae00000.dcp) 3840x2160@60 (8-bit+dither, HDMI 2.0 18
-      Gbps link) + clamshell lid-close (DPMS deferred) and reopen; USB-C DP-2 4K60
-      10-bit also passed
+    aura: 1.0.0b23.2
+    by: Claudius762
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-hdmi-monitor.md
+    kernel: 7.3.0-1-100-ARCH
+    note: re-verified current build — HDMI-A-1 connected, 31 modes incl.
+      1080p@100 preferred on a 1080p monitor (EDID max TMDS 230 MHz); DP-1/2/3
+      idle. Earlier 4K60 + clamshell evidence stands
     state: working
   hdr:
     aura: 1.0.0b19
