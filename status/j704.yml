@@ -243,12 +243,14 @@ features:
       check against reference content yet
     state: partial
   headphones:
-    aura: 1.0.0b23
-    by: o1Vega
-    date: '2026-12-20'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261220-o1vega-87d21ba7.md
-    kernel: 87d21ba70286a32ecef3ab0d64bebcfa9a997ac1
-    note: Stub 27.2. PipeWire auto-switch and 3.5 mm playback passed.
+    aura: 1.0.0b23.2
+    by: Claudius762
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-headphones-jack.md
+    kernel: 7.3.0-1-100-ARCH
+    note: re-verified on current build — TRRS plug sets Headphone/Headset Mic Jack
+      + Switch on, PipeWire auto-routes to HiFi__Headphones__sink, unplug returns
+      default to sgv2.voicing.j704; Jack Impedance reads 0 (see evidence)
     state: working
   input:
     aura: 1.0.0b19
