@@ -290,6 +290,15 @@ features:
       apple,stockholm-nci): NCI 1.0 controller, manufacturer 0x04, firmware 41010160,
       0 RF interfaces; parked off. No /sys/class/nfc/ exposed.'
     state: partial
+  nvram:
+    aura: 1.0.0b23.2
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-nvram-read.md
+    kernel: 7.3.0-1-100-ARCH
+    note: mtd3=nvram (1 MiB); aurora-nvram 0.2.5-aurora.1 read rc=0, 44 vars incl.
+      boot-volume/boot-command/boot-breadcrumbs; read-only pass (write path
+      covered on j274/j313/j813)
+    state: working
   notch:
     aura: 1.0.0b23
     by: tony-nexartis
