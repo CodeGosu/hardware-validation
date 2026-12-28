@@ -484,6 +484,15 @@ features:
     note: Enrolled Touch ID matched on unlock, lid-reopen, and post-deep-sleep with
       SAVE_LOCKOUT + TemplatesUpdated persisted (562-572 ms)
     state: working
+  touchid-lid-disable:
+    aura: 1.0.0b23.2
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-touchid-lid-disable.md
+    kernel: 7.3.0-1-100-ARCH
+    note: real lid close under systemd-inhibit handle-lid-switch; fprintd-list device
+      count 1->0 while closed (~30 s), back to 1 on reopen; libfprint lid-switch drop-in
+      active
+    state: working
   usb:
     aura: 1.0.0b19
     by: wyr1028
