@@ -57,7 +57,7 @@ Every feature the board tracks, and which series it applies to. A series only sh
 | <a id="s2idle"></a>Sleep (s2idle) + wake | `s2idle` | 5/11 | 3/12 | 5/12 | 5/12 | 10/14 | 2/3 | 1/1 |  |
 | <a id="deep-sleep"></a>Deep sleep (SoC off) + wake | `deep-sleep` | 4/11 | 3/12 | 3/12 | 4/12 | 4/14 | 1/3 | 1/1 |  |
 | <a id="reboot"></a>Reboot, power off, watchdog | `reboot` | 4/11 | 3/12 | 3/12 | 6/12 | 8/14 | 1/3 | 1/1 |  |
-| <a id="nvram"></a>Boot NVRAM: set startup disk, reboot to macOS / recovery | `nvram` | 4/11 | 2/12 | 2/12 | 5/12 | 7/14 | 1/3 | 1/1 |  |
+| <a id="nvram"></a>Boot NVRAM: set startup disk, reboot to macOS / recovery | `nvram` | 4/11 | 2/12 | 2/12 | 5/12 | 8/14 | 1/3 | 1/1 |  |
 | <a id="nvme"></a>Internal NVMe storage (ANS): throughput, TRIM, flush across sleep | `nvme` | 4/11 | 3/12 | 4/12 | 6/12 | 9/14 | 2/3 | 1/1 |  |
 | <a id="ane"></a>Neural Engine | `ane` | 5/11 | 2/12 | 4/12 | 6/12 | 8/14 | 1/3 | 1/1 |  |
 | <a id="video"></a>Video decode (AVD: H.264/HEVC/VP9; AV1 on its own row) | `video` | 5/11 | 3/12 | 4/12 | 7/12 | 10/14 | 2/3 | 1/1 |  |

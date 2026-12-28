@@ -20029,14 +20029,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 41,
+    "working": 42,
     "partial": 13,
     "broken": 0,
-    "untested": 22,
+    "untested": 21,
     "na": 0,
     "applicable": 76,
     "working_on_pin": 0,
-    "stale_working": 41
+    "stale_working": 42
    },
    "features": {
     "boot": {
@@ -20455,6 +20455,17 @@
      "url": "https://github.com/aurora-silicon/linux/discussions/142#discussioncomment-20289901",
      "kernel": "14e63160a54a",
      "note": "5 consecutive warm reboots back to the desktop (prs85 = prs84 + two debug patches); non-default cmdline, stub 27.2",
+     "matches_pin": false
+    },
+    "nvram": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#nvram",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-nvram-read.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-nvram-read.md",
+     "kernel": "7.3.0-1-100-ARCH",
+     "aura": "1.0.0b23.2",
+     "note": "mtd3=nvram (1 MiB); aurora-nvram 0.2.5-aurora.1 read rc=0, 44 vars incl. boot-volume/boot-command/boot-breadcrumbs; read-only pass (write path covered on j274/j313/j813)",
      "matches_pin": false
     },
     "nvme": {
