@@ -277,6 +277,15 @@ features:
       20 December (o1Vega), charging and amber LED passed, see
       20261220-o1vega-87d21ba7.md
     state: partial
+  mic-lid-disconnect:
+    aura: 1.0.0b23.2
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-mic-lid-disconnect.md
+    kernel: 7.3.0-1-100-ARCH
+    note: real lid close under systemd-inhibit handle-lid-switch; Internal Mic Jack
+      on->off, sgv2.mic.j704 source removed, capture bit-exact silence (-99 dBFS)
+      for the ~25 s closed window, full recovery on reopen
+    state: working
   mics:
     aura: 1.0.0b23
     by: rjianwei
