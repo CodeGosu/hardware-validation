@@ -20029,14 +20029,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 42,
-    "partial": 13,
+    "working": 45,
+    "partial": 14,
     "broken": 0,
-    "untested": 21,
+    "untested": 17,
     "na": 0,
     "applicable": 76,
     "working_on_pin": 0,
-    "stale_working": 42
+    "stale_working": 45
    },
    "features": {
     "boot": {
@@ -20228,6 +20228,17 @@
      "note": "pw-record on sgv2.mic.j704 captured 1.94 s 48 kHz mono (peak 294/32767, rms 73.6)",
      "matches_pin": false
     },
+    "mic-lid-disconnect": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#mic-lid-disconnect",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-mic-lid-disconnect.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-mic-lid-disconnect.md",
+     "kernel": "7.3.0-1-100-ARCH",
+     "aura": "1.0.0b23.2",
+     "note": "real lid close under systemd-inhibit handle-lid-switch; Internal Mic Jack on->off, sgv2.mic.j704 source removed, capture bit-exact silence (-99 dBFS) for the ~25 s closed window, full recovery on reopen",
+     "matches_pin": false
+    },
     "camera": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#camera",
@@ -20237,6 +20248,17 @@
      "kernel": "b06c27f1b913f0993baccfb5a29d00a80d2e64f1",
      "aura": "1.0.0b23",
      "note": "apple-isp 4a0000000.isp (/dev/video0) captured 5/5 1280x720 JPEG frames via PipeWire pipewiresrc in 1.08 s (mean luma 129.9)",
+     "matches_pin": false
+    },
+    "capture-privacy-overlay": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#capture-privacy-overlay",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-capture-privacy-overlay.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-capture-privacy-overlay.md",
+     "kernel": "7.3.0-1-100-ARCH",
+     "aura": "1.0.0b23.2",
+     "note": "kernel capture_privacy matrix on tty session; mode=1 camera=on -> eDP-1/ video0/pcmC0D0c =kernel; mic/camera/both indicator transitions verified (style=auto dot), ratchets refuse downgrade; DPMS-off leg untested (no compositor this boot)",
      "matches_pin": false
     },
     "center-stage": {
@@ -20305,6 +20327,17 @@
      "note": "Enrolled Touch ID matched on unlock, lid-reopen, and post-deep-sleep with SAVE_LOCKOUT + TemplatesUpdated persisted (562-572 ms)",
      "matches_pin": false
     },
+    "touchid-lid-disable": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#touchid-lid-disable",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-touchid-lid-disable.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-touchid-lid-disable.md",
+     "kernel": "7.3.0-1-100-ARCH",
+     "aura": "1.0.0b23.2",
+     "note": "real lid close under systemd-inhibit handle-lid-switch; fprintd-list device count 1->0 while closed (~30 s), back to 1 on reopen; libfprint lid-switch drop-in active",
+     "matches_pin": false
+    },
     "sep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#sep",
@@ -20314,6 +20347,18 @@
      "kernel": "b06c27f1b913f0993baccfb5a29d00a80d2e64f1",
      "aura": "1.0.0b23",
      "note": "apple_sep 30a600000.sep ready with 12 endpoints; survived lid-reopen and deep sleep (the enclave is back from its sleep request)",
+     "matches_pin": false
+    },
+    "boot-attestation": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#boot-attestation",
+     "date": "2026-12-26",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261226-boot-attestation.md",
+     "issue": "https://github.com/aurora-silicon/aurora-platform/issues/57",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261226-boot-attestation.md",
+     "kernel": "7.3.0-1-100-ARCH",
+     "aura": "1.0.0b23.2",
+     "note": "Saved-default (7.3.0-1-100-ARCH + 1.0.0b23.2) zero-reboot live SEP attestation collected — sealed AURMBL01 MBL parses clean (DTB+U-Boot witnesses MATCH, secboot-policy == advisory policy string), sep_csr/sep_syskeys/sep_pnon all OK, DAK anchored to live device; remains partial pending enforcing-boot attestation, /dev/tpm0, release keys/CoRIM, and dcrt.",
      "matches_pin": false
     },
     "smc": {
