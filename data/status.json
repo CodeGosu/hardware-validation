@@ -20131,12 +20131,12 @@
     "hdmi-out": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#hdmi-out",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261218-b06c27f1-live-sweep.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261218-b06c27f1-live-sweep.md",
-     "kernel": "b06c27f1b913f0993baccfb5a29d00a80d2e64f1",
-     "aura": "1.0.0b23",
-     "note": "Native HDMI-A-1 (3aae00000.dcp) 3840x2160@60 (8-bit+dither, HDMI 2.0 18 Gbps link) + clamshell lid-close (DPMS deferred) and reopen; USB-C DP-2 4K60 10-bit also passed",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-hdmi-monitor.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-hdmi-monitor.md",
+     "kernel": "7.3.0-1-100-ARCH",
+     "aura": "1.0.0b23.2",
+     "note": "re-verified current build — HDMI-A-1 connected, 31 modes incl. 1080p@100 preferred on a 1080p monitor (EDID max TMDS 230 MHz); DP-1/2/3 idle. Earlier 4K60 + clamshell evidence stands",
      "matches_pin": false
     },
     "display-audio": {
@@ -20209,12 +20209,12 @@
     "headphones": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#headphones",
-     "date": "2026-12-20",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261220-o1vega-87d21ba7.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261220-o1vega-87d21ba7.md",
-     "kernel": "87d21ba70286a32ecef3ab0d64bebcfa9a997ac1",
-     "aura": "1.0.0b23",
-     "note": "Stub 27.2. PipeWire auto-switch and 3.5 mm playback passed.",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-headphones-jack.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-headphones-jack.md",
+     "kernel": "7.3.0-1-100-ARCH",
+     "aura": "1.0.0b23.2",
+     "note": "re-verified on current build — TRRS plug sets Headphone/Headset Mic Jack + Switch on, PipeWire auto-routes to HiFi__Headphones__sink, unplug returns default to sgv2.voicing.j704; Jack Impedance reads 0 (see evidence)",
      "matches_pin": false
     },
     "mics": {
