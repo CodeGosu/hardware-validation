@@ -15982,14 +15982,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 54,
+    "working": 55,
     "partial": 4,
     "broken": 0,
-    "untested": 17,
+    "untested": 16,
     "na": 0,
     "applicable": 75,
     "working_on_pin": 0,
-    "stale_working": 54
+    "stale_working": 55
    },
    "features": {
     "boot": {
@@ -16542,6 +16542,17 @@
      "kernel": "1ce5def3908e",
      "aura": "1.0.0b23.2",
      "note": "Stub 27.2, NixOS. 15 GB SD card: 64 MiB file written, intact after each of 3 deep sleeps (page cache dropped), still mounted, no mmc errors. Earlier receipt by ulaas on the same kernel (GL9755, 239 GiB SDXC at SDR104, 256 MiB read/write SHA-256 match, remove/reinsert at SDR104): https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-sdcard.md . I/O after reinsert not tested.",
+     "matches_pin": false
+    },
+    "wake-on-lan": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#wake-on-lan",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-wowlan.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-wowlan.md",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. Wi-Fi WoWLAN enabled at runtime (iw phy0 wowlan enable magic-packet); 2/2 magic-packet wakes from an iPhone 16 Pro on the same WLAN, after ~13 s and 9.2 s (102-byte UDP port 9 packets), with no input wake; 1/1 20 s RTC control without packets woke on RTC; suspend_stats success 4 fail 0; Wi-Fi reassociated in 1-2 s. UFW active; no persistent network, firewall or kernel change.",
      "matches_pin": false
     },
     "sensors-aop": {
