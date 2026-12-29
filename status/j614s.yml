@@ -428,15 +428,19 @@ features:
       switch, no kernel error.'
     state: working
   s2idle:
-    aura: 1.0.0b23.2
-    by: halfdane
-    date: '2026-12-27'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#s2idle-results
-    kernel: 1ce5def3908e
-    note: 'Stub 27.2, NixOS. rtcwake -m freeze -s 20: 3 cycles slept the full 20.6-21.1
-      s, Wi-Fi and NVMe intact. One earlier cycle returned in under 1 s with no logged
-      wake source (1 of 4). Display, SD card and USB4 partner after resume not tested.'
-    state: partial
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-s2idle.md#s2idle-results
+    kernel: 06e433eff824
+    note: 'Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. rtcwake -d rtc1 -m freeze
+      -s 20: 8/8 cycles slept 20.0-20.7 s, suspend_stats success 9->17 fail 0. eDP-1
+      + HDMI-A-1 (Dell U3421WE) connected/enabled/DPMS on after every resume; SATECHI
+      USB4 enclosure and NVMe 64 MiB direct-read SHA-256 identical; 64 GB SD card
+      32 MiB file SHA-256 intact after every resume (page cache dropped); Wi-Fi reassociated.
+      0 failed units, no mmc/NVMe/TB/USB4 errors. Earlier NixOS run on 1ce5def3908e
+      had 1/4 immediate wake, not reproduced here.'
+    state: working
   scaler:
     aura: 1.0.0b23.2
     by: halfdane
