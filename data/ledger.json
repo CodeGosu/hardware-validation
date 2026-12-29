@@ -6964,8 +6964,11 @@
      "nano_texture": true,
      "source": "https://support.apple.com/en-us/126319",
      "start": {
-      "state": "partial",
-      "src": "Boards/j716s.md#validation"
+      "state": "working",
+      "who": "outside tester",
+      "kernel": "de3d42b76e4f",
+      "src": "evidence/j716s/20261229-nixos-aurora-m5pro.md",
+      "note": "18 CPU cores, 20 of 20 G17S GPU cores, 48 GB; NixOS 26.11 (7.4.0-aurora22, Aura 1.0.0b23.2-2-gf9939cd4, OS FW 27.2)"
      }
     }
    ],

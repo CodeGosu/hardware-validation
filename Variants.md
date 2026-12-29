@@ -6,7 +6,7 @@ Every version of every Apple silicon Mac: 43 chip variants in 65 models, 101 ver
 
 ✅ started · ⚠️ ran, start only partly shown · ❔ the model has started, but nobody recorded which version · ⬜ no start recorded, which doesn't mean it can't work.
 
-So far: 43 ✅, 13 ⚠️, 18 ❔, 27 ⬜. **Do you have one of the ❔ or ⬜?** [Tell us](CONTRIBUTING.md), one start is enough.
+So far: 44 ✅, 12 ⚠️, 18 ❔, 27 ⬜. **Do you have one of the ❔ or ⬜?** [Tell us](CONTRIBUTING.md), one start is enough.
 
 Search it: `tools/ledger find A3404`, `tools/ledger variants j700`, `tools/ledger filter --soc T6050 --never-run` ([how to](CONTRIBUTING.md#chips-variants-and-parts)). For scripts: [`data/ledger.json`](data/ledger.json).
 
@@ -227,7 +227,7 @@ T6050 · 3 nm, third generation · G17S GPU · 1 video encode and 1 ProRes engin
 | 15 (5 super + 10 performance) | 16 | [Mac mini (M5 Pro, 2026)](Boards/j873s.md#versions-of-this-mac) `j873s` | 24, 48, 64 GB | 307 GB/s | 512 GB, 1, 2, 4, 8 TB | Ethernet 2.5 Gb or 10 Gb | ⬜ no start recorded |
 | 18 (6 super + 12 performance) | 20 | [MacBook Pro (14-inch PROLED XDR, M5 Pro, 2026)](Boards/k114s.md#versions-of-this-mac) `k114s` | 24, 48, 64 GB | 307 GB/s | 1, 2, 4 TB | nano-texture glass | ✅ [started (ours, kernel `dae46dda`)](evidence/k114s/20261223-linux-7.4-aurora6-aurora9.md) |
 | 18 (6 super + 12 performance) | 20 | [MacBook Pro (14-inch, M5 Pro, 2026)](Boards/j714s.md#versions-of-this-mac) `j714s` | 24, 48, 64 GB | 307 GB/s | 1, 2, 4 TB | nano-texture glass | ✅ [started (team, kernel `9017509234a5`)](evidence/j714s/rtb1-90175092.txt) |
-| 18 (6 super + 12 performance) | 20 | [MacBook Pro (16-inch, M5 Pro, 2026)](Boards/j716s.md#versions-of-this-mac) `j716s` | 24, 48, 64 GB | 307 GB/s | 1, 2, 4 TB | nano-texture glass | ⚠️ [ran, start only partly shown](Boards/j716s.md#validation) |
+| 18 (6 super + 12 performance) | 20 | [MacBook Pro (16-inch, M5 Pro, 2026)](Boards/j716s.md#versions-of-this-mac) `j716s` | 24, 48, 64 GB | 307 GB/s | 1, 2, 4 TB | nano-texture glass | ✅ [started (outside tester, kernel `de3d42b76e4f`)](evidence/j716s/20261229-nixos-aurora-m5pro.md) |
 | 18 (6 super + 12 performance) | 20 | [Mac mini (M5 Pro, 2026)](Boards/j873s.md#versions-of-this-mac) `j873s` | 24, 48, 64 GB | 307 GB/s | 512 GB, 1, 2, 4, 8 TB | Ethernet 2.5 Gb or 10 Gb | ✅ [started (outside tester, kernel `31bdeb4573cd`)](evidence/j873s/20261227-j873s-validation.md) |
 | 18 (6 super + 12 performance) | 20 | [MacBook Pro (16-inch PROLED XDR, M5 Pro, 2026)](Boards/k116s.md#versions-of-this-mac) `k116s` | 24, 48, 64 GB | 307 GB/s | 1, 2, 4 TB | nano-texture glass | ✅ [started (kernel `ec75a78e4884`)](Boards/k116s.md#validation) |
 
