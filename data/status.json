@@ -15982,14 +15982,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 53,
+    "working": 54,
     "partial": 4,
     "broken": 0,
-    "untested": 18,
+    "untested": 17,
     "na": 0,
     "applicable": 75,
     "working_on_pin": 0,
-    "stale_working": 53
+    "stale_working": 54
    },
    "features": {
     "boot": {
@@ -16498,6 +16498,17 @@
      "kernel": "06e433eff824",
      "aura": "1.0.0b21-gb31fa7f6",
      "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. USB-C data path enumerated 10 Gb/s xHCI root hub, 5 Gb/s Microchip hub, Realtek RTL8153 at 5000 M (no carrier) and 4-port USB 3 hub; USB 2 companion hub carries BRIO, Jabra Link 370, receiver and keyboard. All authorized.",
+     "matches_pin": false
+    },
+    "tb-p2p": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#tb-p2p",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-tb-p2p-macos.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-tb-p2p-macos.md",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. Direct Thunderbolt cable to stock MacBook Pro 14-inch M5 Pro (Mac17,9, j714s) on macOS with firewall active and unmodified. thunderbolt0 at 20 Gb/s (2 lanes x 10 Gb/s each way); IPv4+IPv6 link-local ping 5/5 both ways; stock nc/Python TCP (4 GiB) 2.84 Gbit/s macOS->Linux and 6.92 Gbit/s Linux->macOS. Peer macOS not running Aurora; its j714s row not tested.",
      "matches_pin": false
     },
     "usb4-pcie": {
