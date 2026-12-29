@@ -247,3 +247,6 @@ seen:
   - {board: j313, part: memory-hynix, version: m1-8c7g, who: outside tester, read: December 2026, src: evidence/j313/20261229-omarchy-attest-pacing-media-parts.md}
   - {board: j313, part: dp855, version: m1-8c7g, who: outside tester, read: December 2026, src: evidence/j313/20261229-omarchy-attest-pacing-media-parts.md}
   - {board: j313, part: touch-id-13138, version: m1-8c7g, who: outside tester, read: December 2026, src: evidence/j313/20261229-omarchy-attest-pacing-media-parts.md}
+  - {board: j716s, part: nor-ef6517, version: m5-pro-18c20g, who: outside tester, read: December 2026, src: evidence/j716s/20261229-ubuntu-parts.md}
+  - {board: j716s, part: ssd-ap1024z, version: m5-pro-18c20g, who: outside tester, read: December 2026, src: evidence/j716s/20261229-ubuntu-parts.md}
+  - {board: j716s, part: memory-samsung, version: m5-pro-18c20g, who: outside tester, read: December 2026, src: evidence/j716s/20261229-ubuntu-parts.md}
