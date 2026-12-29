@@ -315,7 +315,7 @@ The small flash chip that holds the NVRAM, and with it the choice of the default
 |---|---|---|---|---|
 | Winbond W25Q16 family | ef6515 | 2 MB | read and write | [`j700`](Boards/j700.md#parts) |
 | GigaDevice GD25UF16E | c88315 | 2 MB | read and write | [`j700`](Boards/j700.md#parts) |
-| Winbond W25Q64 family | ef6517 | 8 MB | read and write | [`j615`](Boards/j615.md#parts), [`j614s`](Boards/j614s.md#parts), [`j813`](Boards/j813.md#parts), [`j714s`](Boards/j714s.md#parts) |
+| Winbond W25Q64 family | ef6517 | 8 MB | read and write | [`j615`](Boards/j615.md#parts), [`j614s`](Boards/j614s.md#parts), [`j813`](Boards/j813.md#parts), [`j714s`](Boards/j714s.md#parts), [`j716s`](Boards/j716s.md#parts) |
 | GigaDevice GD25UF64E | c88317 | 8 MB | read and write | [`j713`](Boards/j713.md#parts), [`j773g`](Boards/j773g.md#parts), [`j614s`](Boards/j614s.md#parts), [`k114s`](Boards/k114s.md#parts), [`j873s`](Boards/j873s.md#parts), [`j775d`](Boards/j775d.md#parts) |
 | Macronix 8 MB flash, type name not known | c22b27 | 8 MB | read and write | [`j473`](Boards/j473.md#parts), [`j616s`](Boards/j616s.md#parts) |
 | Macronix SPI NOR flash (SFDP rev 1.6, 1-byte manufacturer id only) | c2 | 8 MB | read and write | [`j415`](Boards/j415.md#parts), [`j414s`](Boards/j414s.md#parts) |

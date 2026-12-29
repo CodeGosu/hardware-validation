@@ -6970,9 +6970,42 @@
     }
    ],
    "parts": {
-    "nvram_flash": {},
-    "internal_storage": {},
-    "memory_maker": {},
+    "nvram_flash": {
+     "nor-ef6517": {
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j716s/20261229-ubuntu-parts.md"
+       }
+      ]
+     }
+    },
+    "internal_storage": {
+     "ssd-ap1024z": {
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j716s/20261229-ubuntu-parts.md"
+       }
+      ]
+     }
+    },
+    "memory_maker": {
+     "memory-samsung": {
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j716s/20261229-ubuntu-parts.md"
+       }
+      ]
+     }
+    },
     "panel_controller": {
      "dp855": {
       "count": 1
