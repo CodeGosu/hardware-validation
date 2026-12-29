@@ -255,6 +255,17 @@ features:
     note: 'Stub 27.2, NixOS. Default source sgv2.mic.j614 records: room -60.9 dBFS
       rms, voice -26 to -34 dBFS rms over 7 s. Low-power mic not checked.'
     state: working
+  nfc:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-magsafe-nfc-sep-aes.md#nfc
+    kernel: 06e433eff824
+    note: Arch Linux ARM with Omarchy Mac. OS FW 26.6.2. apple-stockholm bound on
+      SPMI device 7-09 (NCI 1.0 controller, manufacturer 0x04, firmware 45010160,
+      0 RF interfaces; parked off). Controller enumerated and bound; no contactless
+      tag read.
+    state: working
   notch:
     aura: 1.0.0b23.2
     by: halfdane
