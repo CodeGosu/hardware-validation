@@ -15982,14 +15982,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 52,
+    "working": 53,
     "partial": 4,
     "broken": 0,
-    "untested": 19,
+    "untested": 18,
     "na": 0,
     "applicable": 75,
     "working_on_pin": 0,
-    "stale_working": 52
+    "stale_working": 53
    },
    "features": {
     "boot": {
@@ -16243,6 +16243,17 @@
      "kernel": "06e433eff824",
      "aura": "1.0.0b21-gb31fa7f6",
      "note": "Arch Linux ARM with Omarchy Mac. OS FW 26.6.2. right-index-finger enrolled on the SEP sensor on this kernel; fprintd-list shows it and /run/omarchy-mac/touchid is ready. Lock screen unlocked by finger through omarchy-lock-fingerprint (apple_sep match, scrd unlock policy satisfied). sudo -k true prompted for the finger, passed with no password (exit 0, journal apple_sep match). Not tested: polkit by finger, suspend/resume, enrolment across reboot.",
+     "matches_pin": false
+    },
+    "touchid-lid-disable": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#touchid-lid-disable",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-touchid-lid.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-touchid-lid.md",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. Real lid close with external display on DP-1 and handle-lid-switch:sleep block inhibitor (no suspend): fprintd Manager.GetDevices 1 -> 0 while closed (~43 s) -> 1 on open; fprintd-verify verify-match after open.",
      "matches_pin": false
     },
     "sep": {
