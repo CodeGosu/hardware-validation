@@ -2895,9 +2895,9 @@
    ],
    "counts": {
     "working": 46,
-    "partial": 1,
+    "partial": 3,
     "broken": 0,
-    "untested": 10,
+    "untested": 8,
     "na": 0,
     "applicable": 57,
     "working_on_pin": 0,
@@ -3113,6 +3113,17 @@
      "note": "Debian Aurora Testing fwupd 2.1.10-1+aurora2 + gnome-control-center 1:51.1-2+aurora6 (no reboot): 18 HSI attrs including all 6 Apple Silicon IDs (Apple.Sep and Apple.Stage1Manifest found); Settings Device Security panel verified offscreen on Xvfb.",
      "matches_pin": false
     },
+    "boot-attestation": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j313.md#boot-attestation",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-attest-pacing-media-parts.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-attest-pacing-media-parts.md",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Sys fw 27.2 / OS fw 13.5 stub; Omarchy 7.3.0-22-1-ARCH + Aura 1.0.0b21: read-only /dev/sep-attest (ABI 1, sks/pnon/refkey ready) + PNON (0x26/0x36/0x3e hrPB) + fresh 32 B (0.555 s) and 16 B (0.550 s) DAK challenges PASS (chip 0x8103, board 0x26, AONSecurity 0x2f, outer+inner nonce and illb/tbpm match, P-384 ECDSA Verified OK). Open: sealed Stage 2 AURMBL01 handoff (handoff=0 on Aura 1.0.0b21), /dev/tpm0, and enforcing verification.",
+     "matches_pin": false
+    },
     "smc": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j313.md#smc",
@@ -3281,23 +3292,23 @@
     "jpeg": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j313.md#jpeg",
-     "date": "2026-12-08",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261208-board-rows.log",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261208-board-rows.log",
-     "kernel": "f5f6446c",
-     "aura": "1.0.0b20",
-     "note": "apple-jpeg (/dev/video11-14): GStreamer v4l2jpegenc (1920x1080 NV12 -> 115758 B baseline JPEG) and v4l2jpegdec hardware round-trip passed (41.78 dB vs source)",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-attest-pacing-media-parts.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-attest-pacing-media-parts.md",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Both apple-jpeg hardware engines (/dev/video10->11 and /dev/video14->15, HWREV 0xd2013): V4L2 M2M 1920x1080 NV12 -> 52793 B baseline JPEG -> 1920x1088 NV12 round-trip PASS on both engines (Y-PSNR 51.61 dB vs source, 0 JPEG/DART faults).",
      "matches_pin": false
     },
     "scaler": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j313.md#scaler",
-     "date": "2026-12-09",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261209-wave6-scaler-ave.log",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261209-wave6-scaler-ave.log",
-     "kernel": "828e7479833a",
-     "aura": "1.0.0b19-gb226aae1",
-     "note": "apple-scaler 263000000.scaler (MSR10, id 0xb001c) passes V4L2 M2M NV12->AB24 1:1 (640x480), 2x downscale (320x240), and NV12->BA24 upscale (1280x720) with exact output pixels and zero DART faults.",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-attest-pacing-media-parts.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-attest-pacing-media-parts.md",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "apple-scaler (/dev/video13): V4L2 M2M 640x480 NV12 -> BA24 1:1 (640x480), 2x downscale (320x240), and upscale (1280x720) PASS with exact output pixels ([197,139,80,255]) across all 3 geometries and 0 scaler/DART faults.",
      "matches_pin": false
     },
     "usb": {
@@ -3419,6 +3430,17 @@
      "kernel": "7.3.0-10-aurora",
      "aura": "1.0.0b21-g500e5111",
      "note": "FW 27.2; Aura Stage 1 1.0.0b20-gfaaeed17 / Stage 2 1.0.0b21-g500e5111 / U-Boot 2026.07: built-in SPI keyboard physically verified navigating the GRUB menu (Up/Down arrow keys + Enter) and booting cleanly into 7.3.0-10-aurora.",
+     "matches_pin": false
+    },
+    "desktop-smooth": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j313.md#desktop-smooth",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-attest-pacing-media-parts.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-attest-pacing-media-parts.md",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Omarchy Hyprland 0.57.2 / Aquamarine 0.16.0 on eDP-1 2560x1600 at 60.00 Hz (dcp:iomfb_swap_complete): control 60 Hz animation 359 intervals 60.00 Hz (p50 16.668 ms, p99 17.949 ms, max 19.332 ms, 0 gaps >25 ms) and pointer motion (233 cursor moves) 360 intervals 60.00 Hz (p50 16.667 ms, p99 16.765 ms, max 17.224 ms, 0 gaps >25 ms), 0 DCP/GPU warnings. Open: 0 DRM hardware cursor planes on 7.3.0-22-1-ARCH (software cursor); native GNOME and KDE Wayland not tested.",
      "matches_pin": false
     }
    }
@@ -15960,14 +15982,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 43,
+    "working": 45,
     "partial": 5,
     "broken": 0,
-    "untested": 27,
+    "untested": 25,
     "na": 0,
     "applicable": 75,
     "working_on_pin": 0,
-    "stale_working": 43
+    "stale_working": 45
    },
    "features": {
     "boot": {
@@ -16012,6 +16034,28 @@
      "kernel": "1ce5def3908e",
      "aura": "1.0.0b23.2",
      "note": "Stub 27.2, NixOS. Internal panel 3024x1890: 120 -> 60 -> 120 Hz switched with kscreen-doctor, connector stayed connected/enabled, brief flicker at the switch, no kernel error.",
+     "matches_pin": false
+    },
+    "vrr": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#vrr",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-vrr-hdr.md#vrr",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-vrr-hdr.md#vrr",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2, Hyprland 0.57.2. eDP-1 3024x1964@120: vrr_capable=1; fullscreen 48 fps ffplay with misc:vrr=2 switched VRR_ENABLED 0->1->0, DCP minRR 120->24->120 Hz and Hyprland vrr true->false with no mode switch or DCP errors. Frame cadence not measured.",
+     "matches_pin": false
+    },
+    "hdr": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#hdr",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-vrr-hdr.md#hdr",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-vrr-hdr.md#hdr",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2, Hyprland 0.57.2. EDID 10 bpc, BT2020, PQ, 1600 cd/m^2; runtime cm=hdr + bitdepth=10 gave XRGB2101010, Colorspace BT2020_RGB and ST2084 HDR metadata. Fullscreen 10-bit mpv PQ 100/203/600/1600 power tracked PQ (11.9/12.4/13.9/17.0 W vs SDR white 11.5 W at backlight 108/600, two runs), no DCP errors. Luminance/local dimming not measured.",
      "matches_pin": false
     },
     "notch": {
