@@ -547,6 +547,17 @@ features:
       passed with no password (exit 0, journal apple_sep match). Not tested: polkit
       by finger, suspend/resume, enrolment across reboot.'
     state: working
+  touchid-lid-disable:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-touchid-lid.md
+    kernel: 06e433eff824
+    note: 'Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. Real lid close with external
+      display on DP-1 and handle-lid-switch:sleep block inhibitor (no suspend): fprintd
+      Manager.GetDevices 1 -> 0 while closed (~43 s) -> 1 on open; fprintd-verify
+      verify-match after open.'
+    state: working
   usb:
     aura: 1.0.0b21-gb31fa7f6
     by: CodeGosu
