@@ -31,6 +31,17 @@ features:
       aurora-m5-sleep-policy, aurora-power-defaults and aurora-gpu-ready. Session
       stable for 2 h 43 min, 0 oops/panic/BUG.
     state: working
+  camera:
+    aura: 1.0.0b23.2
+    by: dejanr
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j716s/20261229-nixos-aurora-m5pro.md#camera
+    kernel: de3d42b76e4f
+    note: Stub 27.2, NixOS. apple-isp /dev/video0 NV12 1920x1080, 30/25/24/20/15 fps;
+      v4l2-ctl stream-mmap captured 3 frames (9,331,200 bytes). Luma plane frames
+      1-2 mean 67.4/67.1, std 13.5, range 0-231 (frame 0 startup dark). Privacy LED,
+      Center Stage and Desk View not tested.
+    state: working
   cpu-info:
     aura: 1.0.0b23.2
     by: dejanr
@@ -96,6 +107,17 @@ features:
       internal keyboard and trackpad active for the 2 h 43 min session. Force Click
       stages and multi-finger gestures not separately recorded.
     state: working
+  mics:
+    aura: 1.0.0b23.2
+    by: dejanr
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j716s/20261229-nixos-aurora-m5pro.md#audio
+    kernel: de3d42b76e4f
+    note: 'Stub 27.2, NixOS. Only HQ source sgv2.mic.j716 listed (1 ch 48 kHz). pw-record
+      captured 3.96 s / 189,952 frames: RMS -57.4 dBFS, peak -43.7 dBFS with the 440
+      Hz speaker tone playing during part of it. No spoken-word test made; low-power
+      source not exposed.'
+    state: partial
   notch:
     aura: 1.0.0b23.2
     by: dejanr
@@ -111,12 +133,13 @@ features:
     aura: 1.0.0b23.2
     by: dejanr
     date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j716s/20261229-nixos-aurora-m5pro.md#nvme-storage
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j716s/20261229-nixos-aurora-m5pro.md#sleep-s2idle
     kernel: de3d42b76e4f
     note: Stub 27.2, NixOS. APPLE SSD AP1024Z root on dm-crypt aes-xts-plain64 btrfs;
       fstrim -v / trimmed 223.2 GiB; 512 MiB random file write+fsync+direct read;
       raw nvme0n1 O_DIRECT 1 GiB read 2.5 GB/s (dd QD1); discard 4K..2T; nvme_apple.flush_interval=0
-      on cmdline; data across sleep not tested.
+      on cmdline. A 128 MiB random file kept its SHA-256 across 8 s2idle cycles after
+      dropping the page cache.
     state: working
   nvram:
     aura: 1.0.0b23.2
@@ -149,6 +172,20 @@ features:
       -> 120.00 Hz; connector stayed connected/enabled/DPMS On, no DCP crash or oops.
       Full 3456x2234@120 offered with notch=shown.'
     state: working
+  s2idle:
+    aura: 1.0.0b23.2
+    by: dejanr
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j716s/20261229-nixos-aurora-m5pro.md#sleep-s2idle
+    kernel: de3d42b76e4f
+    note: 'Stub 27.2, NixOS. mem_sleep=[s2idle] (no deep sleep). rtcwake -d rtc1 -m
+      freeze -s 8|10: 8 cycles, suspend_stats 0/0 -> 8/0; 6 slept to the alarm (8-9
+      s wall), first two of the first three cycles returned immediately (PM entry/exit
+      in same second, bluetoothd Controller resume wake event 0x0), not reproduced
+      in later 5/5. After cycles eDP-1 on, Wi-Fi ping 0% loss, vkcube 30 frames exit
+      0, 0 oops/failed units; 128 MiB file SHA-256 matched across cycles after dropping
+      page cache.'
+    state: partial
   sensors-aop:
     aura: 1.0.0b23.2
     by: dejanr
@@ -180,7 +217,8 @@ features:
     note: Stub 27.2, NixOS. 15 hwmon devices, 268 macsmc_hwmon temp inputs, 4 thermal
       zones (battery 31.7 C, soc-die 51.98 C), fan1/fan2 0 RPM idle (min 1350, max
       5349/5777), AC adapter online, lid/power input device and rtc1 wakealarm present.
-      Lid-close suspend, power-button wake and RTC wake not tested.
+      rtc1 alarm woke 6 of 8 s2idle cycles; lid-close suspend and power-button wake
+      not tested.
     state: partial
   sme:
     aura: 1.0.0b23.2
@@ -191,6 +229,17 @@ features:
     note: 'Stub 27.2, NixOS. Off by default on this kernel: no sme in /proc/cpuinfo;
       kernel log forces SYS_ID_AA64SMFR0_EL1 feature bits to 0. SME was not enabled
       or tested with an override.'
+    state: partial
+  speakers:
+    aura: 1.0.0b23.2
+    by: dejanr
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j716s/20261229-nixos-aurora-m5pro.md#audio
+    kernel: de3d42b76e4f
+    note: Stub 27.2, NixOS. 1.0 s 440 Hz stereo 48 kHz tone played to sgv2.voicing.j716
+      at ~30%; speakerguardd-v2 logged protection granted, 24000 frames (500 ms) held
+      until amps played, then protection released. Audibility was not confirmed by
+      the tester.
     state: partial
   stub-272:
     aura: 1.0.0b23.2

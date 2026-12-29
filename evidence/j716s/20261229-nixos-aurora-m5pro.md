@@ -184,6 +184,28 @@ All 6 IIO devices are present:
 - `nvme_apple.flush_interval=0` is on the kernel command line. Data integrity
   across sleep was not tested.
 
+## Sleep (s2idle)
+
+`mem_sleep` is `[s2idle]`; deep sleep is not offered. Cycles used
+`rtcwake -d rtc1 -m freeze -s 8|10`. `suspend_stats` went from 0/0 to 8
+successes and 0 failures.
+
+| Cycles | Bluetooth | Alarm | Wall time | Result |
+| --- | --- | --- | --- | --- |
+| 3 | powered on, 0 paired/connected | 10 s | 0 s, 0 s, 8 s | first two returned immediately (`PM: suspend entry` and `exit` in the same second; `bluetoothd: Controller resume with wake event 0x0`); third slept to the alarm |
+| 2 | powered off | 8 s | 9 s, 9 s | both slept to the alarm |
+| 3 | powered on, 0 paired/connected | 8 s | 9 s, 9 s, 9 s | all slept to the alarm |
+
+So 6 of 8 cycles reached the alarm; the two immediate wakes happened in the
+first three cycles and were not reproduced afterwards (5 of 5 full cycles
+after them). The wake cause was not isolated.
+
+After the cycles: eDP-1 was connected/enabled/DPMS On, a public IPv4 ping had
+0% loss, Bluetooth was powered on, `vkcube --c 30` exited 0, `systemctl
+--failed` had 0 units and the kernel log had 0 oops/panic/BUG. A 128 MiB random
+file written before the cycles had the same SHA-256 after the cycles with the
+page cache dropped.
+
 ## Boot NVRAM
 
 - `aurora-bless --list-volumes` listed `Macintosh HD` and `Aurora NixOS`;
@@ -200,6 +222,33 @@ All 6 IIO devices are present:
 - Bluetooth: `hci0` UP RUNNING, Apple manufacturer `0x004c`, HCI version `0x11`
   (17), powered on. A 5 s scan discovered nearby devices (addresses and names
   omitted). Pairing, audio and after-sleep were not tested.
+
+## Audio
+
+- PipeWire/WirePlumber active. Default sink `sgv2.voicing.j716` (float32le 8ch
+  48 kHz); default source `sgv2.mic.j716` (float32le 1ch 48 kHz). Only the HQ
+  source is exposed; no low-power source was listed.
+- A 1.0 s 440 Hz stereo 48 kHz s16 tone (peak 0.15 FS) was played with `paplay
+  --volume=19660` (~30%) to the default sink. `speakerguardd-v2` logged
+  `protection granted`, `wake: the first 24000 frames (500.0 ms) held until
+  the amps played; 30614 frames over capacity since start`, and `nothing
+  plays: protection released` after the stream stopped. The tone's audibility
+  was not independently confirmed by the tester.
+- `pw-record --target sgv2.mic.j716 --rate 48000 --channels 1 --format s16`
+  recorded 3.96 s (189,952 frames): RMS -57.4 dBFS, peak -43.7 dBFS, with
+  part of the 440 Hz tone playing during the capture. No spoken-word test was
+  made.
+
+## Camera
+
+- `apple-isp` on `/dev/video0`: `VIDIOC_ENUM_FMT` Video Capture `NV12`
+  1920x1080, intervals 0.033 s (30 fps), 0.040 s (25), 0.042 s (24), 0.050 s
+  (20), 0.067 s (15).
+- `v4l2-ctl -d /dev/video0 --set-fmt-video=width=1920,height=1080,pixelformat=NV12
+  --stream-mmap --stream-count=3 --stream-to=...` wrote 9,331,200 bytes = 3
+  NV12 frames. Luma plane: frame 0 startup dark (mean 18.8, std 1.1); frames
+  1-2 mean 67.4 / 67.1, std 13.5, min 0, max 231. Camera privacy LED,
+  Center Stage and Desk View were not tested.
 
 ## Kernel log
 
@@ -219,8 +268,8 @@ All 6 IIO devices are present:
 
 External displays/HDMI/display audio/HDCP/CEC, SD card, USB data, Thunderbolt/
 USB4/eGPU, Wi-Fi 6 GHz/Wi-Fi 7/enterprise, Bluetooth pairing/audio/Thread,
-speakers/headphones/mics, camera/Center Stage/privacy overlay, Touch ID
-enrolment and verify, s2idle/deep sleep, reboot/power-off/watchdog, battery
-charge limit/charging and power-out, GPU ray tracing/mesh/OpenCL workloads and
-clocks, video/JPEG/ProRes/scaler/ANE, Secure Boot/boot attestation/device
-security, SME enablement, MTE and NFC.
+headphones, spoken-word mic test, Center Stage/privacy overlay, Touch ID
+enrolment and verify, deep sleep (`mem_sleep` is `s2idle` only), reboot/
+power-off/watchdog, battery charge limit/charging and power-out, GPU ray
+tracing/mesh/OpenCL workloads and clocks, video/JPEG/ProRes/scaler/ANE,
+Secure Boot/boot attestation/device security, SME enablement, MTE and NFC.
