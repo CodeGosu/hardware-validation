@@ -321,6 +321,7 @@ The small flash chip that holds the NVRAM, and with it the choice of the default
 | Macronix SPI NOR flash (SFDP rev 1.6, 1-byte manufacturer id only) | c2 | 8 MB | read and write | [`j415`](Boards/j415.md#parts), [`j414s`](Boards/j414s.md#parts) |
 | Winbond W25Q80 family | ef6514 | 1 MB | read and write | [`j873g`](Boards/j873g.md#parts) |
 | Winbond W25Q64DW | ef6017 | 8 MB | read and write | [`j316s`](Boards/j316s.md#parts) |
+| Macronix MX25U6435F | c22537 | 8 MB | read and write | [`j313`](Boards/j313.md#parts) |
 | Macronix MX25S6473F | not read | 8 MB | not checked | [`j413`](Boards/j413.md#parts) (teardown), [`j773g`](Boards/j773g.md#parts) (teardown) |
 | GigaDevice (likely) type not readable | not read | not known | not checked | [`j700`](Boards/j700.md#parts) (teardown) |
 | Macronix MX25U6472F, 8 MB | not read | 8 MB | not checked | [`j314s`](Boards/j314s.md#parts) (teardown), [`j456`](Boards/j456.md#parts) (teardown) |
