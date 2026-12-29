@@ -1,5 +1,16 @@
 # Status for j415. Edit with tools/hv set; history: git log -p status/j415.yml
 features:
+  ane:
+    aura: 1.0.0b21-gb31fa7f6
+    by: bgub
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#neural-engine-ane
+    kernel: 06e433eff824
+    note: Stub 13.5, system FW 27.3 beta, Omarchy. ane_t6021 (26a000000.ane, /dev/accel/accel0,
+      ABI 2, h14_ane_fw_bia_j4xx.macho) passed 3/3 omarchy-ane-smoke add-fixture runs
+      (60/60 bit-exact golden SHA-256, min 0.169 ms, median 0.199-0.327 ms, 0 errors)
+      plus 15,000-call burst (median 0.097 ms).
+    state: working
   battery:
     aura: 1.0.0b21-gb31fa7f6
     by: bgub
@@ -9,6 +20,15 @@ features:
     note: Stub 13.5, system FW 27.3 beta, Omarchy. macsmc-battery Charging (22%, 11.32
       V, 55.32/65.66 Wh, charge_control_end_threshold=100, charge_behaviour auto/inhibit/force/auto-discharge)
       and macsmc-ac online=1.
+    state: working
+  bluetooth:
+    aura: 1.0.0b21-gb31fa7f6
+    by: bgub
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#bluetooth-bluetooth
+    kernel: 06e433eff824
+    note: Stub 13.5, system FW 27.3 beta, Omarchy. hci_bcm4377 (BCM4387 14e4:5f71,
+      hci0) powers on cleanly and starts LE discovery with 0 kernel errors.
     state: working
   boot:
     aura: 1.0.0b21-gb31fa7f6
@@ -95,6 +115,15 @@ features:
     note: Stub 13.5, system FW 27.3 beta, Omarchy. apple-jpeg-enc and apple-jpeg-dec
       hardware roundtrip passes 3/3 runs (40.62 dB PSNR).
     state: working
+  kbd-backlight:
+    aura: 1.0.0b21-gb31fa7f6
+    by: bgub
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#keyboard-backlight-kbd-backlight
+    kernel: 06e433eff824
+    note: Stub 13.5, system FW 27.3 beta, Omarchy. /sys/class/leds/kbd_backlight (max_brightness
+      255) online with verified live write/read-back (0->1->0).
+    state: working
   nfc:
     aura: 1.0.0b21-gb31fa7f6
     by: bgub
@@ -104,6 +133,16 @@ features:
     note: Stub 13.5, system FW 27.3 beta, Omarchy. apple-stockholm 3-08 bound (NCI
       1.0 controller, manufacturer 0x04, firmware 950102d2, 5 RF interfaces; parked
       off).
+    state: working
+  nvme:
+    aura: 1.0.0b21-gb31fa7f6
+    by: bgub
+    date: '2026-12-28'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#internal-nvme-storage-nvme
+    kernel: 06e433eff824
+    note: Stub 13.5, system FW 27.3 beta, Omarchy. APPLE SSD AP0512Z (465.9G, 4K/2T
+      discard) passed 4 MiB dd conv=fsync write + sha256sum read-back match on btrfs
+      root; sleep flush not separately exercised.
     state: working
   perf-pmu:
     aura: 1.0.0b21-gb31fa7f6
