@@ -244,3 +244,6 @@ seen:
   - {board: j313, part: bcm4378, version: m1-8c7g, who: outside tester, read: December 2026, src: evidence/j313/20261229-omarchy-aurora22-sweep.md}
   - {board: j313, part: stockholm, version: m1-8c7g, who: outside tester, read: December 2026, src: evidence/j313/20261229-omarchy-aurora22-sweep.md}
   - {board: j313, part: cd3217, version: m1-8c7g, who: outside tester, read: December 2026, src: evidence/j313/20261229-omarchy-aurora22-sweep.md}
+  - {board: j313, part: memory-hynix, version: m1-8c7g, who: outside tester, read: December 2026, src: evidence/j313/20261229-omarchy-attest-pacing-media-parts.md}
+  - {board: j313, part: dp855, version: m1-8c7g, who: outside tester, read: December 2026, src: evidence/j313/20261229-omarchy-attest-pacing-media-parts.md}
+  - {board: j313, part: touch-id-13138, version: m1-8c7g, who: outside tester, read: December 2026, src: evidence/j313/20261229-omarchy-attest-pacing-media-parts.md}
