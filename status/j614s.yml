@@ -534,6 +534,19 @@ features:
     note: OS FW 27.2, iBoot2 mBoot-20457.41.3. System FW reads unknown, iBoot1 mBoot-20457.61.4
       (27.3 per adt-collection#20).
     state: working
+  tb-p2p:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-tb-p2p-macos.md
+    kernel: 06e433eff824
+    note: Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. Direct Thunderbolt cable
+      to stock MacBook Pro 14-inch M5 Pro (Mac17,9, j714s) on macOS with firewall
+      active and unmodified. thunderbolt0 at 20 Gb/s (2 lanes x 10 Gb/s each way);
+      IPv4+IPv6 link-local ping 5/5 both ways; stock nc/Python TCP (4 GiB) 2.84 Gbit/s
+      macOS->Linux and 6.92 Gbit/s Linux->macOS. Peer macOS not running Aurora; its
+      j714s row not tested.
+    state: working
   touchid-internal:
     aura: 1.0.0b21-gb31fa7f6
     by: CodeGosu
