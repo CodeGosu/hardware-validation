@@ -512,6 +512,17 @@ features:
       on its own: noisy clip through scaler -> AL8V -> MCTF -> scaler gives frames
       1-29 about 1.9 dB closer to the clean source; encoder using it inline not tried.'
     state: working
+  vrr:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-vrr-hdr.md#vrr
+    kernel: 06e433eff824
+    note: 'Arch Linux ARM with Omarchy Mac, OS FW 26.6.2, Hyprland 0.57.2. eDP-1 3024x1964@120:
+      vrr_capable=1; fullscreen 48 fps ffplay with misc:vrr=2 switched VRR_ENABLED
+      0->1->0, DCP minRR 120->24->120 Hz and Hyprland vrr true->false with no mode
+      switch or DCP errors. Frame cadence not measured.'
+    state: working
   wifi:
     aura: 1.0.0b23.2
     by: halfdane
