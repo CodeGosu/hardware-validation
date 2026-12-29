@@ -6923,16 +6923,38 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 9,
+    "working": 22,
     "partial": 0,
     "broken": 0,
-    "untested": 52,
+    "untested": 39,
     "na": 0,
     "applicable": 61,
     "working_on_pin": 0,
-    "stale_working": 9
+    "stale_working": 22
    },
    "features": {
+    "boot": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#boot",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#boot-to-desktop-boot",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#boot-to-desktop-boot",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy (linux-aurora 7.3.0.aurora22-1). Boots cleanly to Hyprland Wayland desktop on default cmdline with 0 failed systemd units.",
+     "matches_pin": false
+    },
+    "display": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#display",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#internal-display--backlight-display",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#internal-display--backlight-display",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. Internal eDP panel card*-eDP-1 connected at native 2880x1864@60 with apple-panel-bl backlight (0..500).",
+     "matches_pin": false
+    },
     "gpu": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#gpu",
@@ -6944,6 +6966,94 @@
      "note": "Stub 13.5, system FW 27.3 beta, Omarchy (Mesa d3ab9bb2a08). OpenGL ES 3.2 (Apple M2 G14G B0) and Borealis Vulkan 1.4.370 pass 3/3 runs with zero GPU faults.",
      "matches_pin": false
     },
+    "wifi": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#wifi",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#wi-fi-wifi",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#wi-fi-wifi",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. brcmfmac (BCM4387 14e4:4433, apple,snake) live on 5 GHz (5240 MHz, -53 dBm, 866.6 MBit/s RX / 650.0 MBit/s TX).",
+     "matches_pin": false
+    },
+    "input": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#input",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#keyboard-trackpad--force-touch-input",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#keyboard-trackpad--force-touch-input",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. Built-in Apple MTP keyboard, multi-touch trackpad, Force Touch haptic (hid_magicmouse + hid_apple_mtp_haptic), and kbd_backlight active in Wayland.",
+     "matches_pin": false
+    },
+    "touchid-internal": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#touchid-internal",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#secure-enclave-sep--built-in-touch-id-touchid-internal",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#secure-enclave-sep--built-in-touch-id-touchid-internal",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. apple_sep restored 1 enrolled Touch ID identity across reboot, passed unlock preflight, and verified live (match mode 0x88).",
+     "matches_pin": false
+    },
+    "sep": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#sep",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#secure-enclave-sep--built-in-touch-id-touchid-internal",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#secure-enclave-sep--built-in-touch-id-touchid-internal",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. apple_sep 25e400000.sep ready in 3118 ms (12 endpoints, key store open, xART writes ENABLED); /dev/sep-{attest,bio,bio-rearm,key,pnon}, apple-sep TRNG 32 B /dev/hwrng read OK.",
+     "matches_pin": false
+    },
+    "smc": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#smc",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#smc-smc-battery-battery-and-power-profiles-power-profiles",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#smc-smc-battery-battery-and-power-profiles-power-profiles",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. 14 hwmon devices (macsmc_hwmon, macsmc_soc_die, macsmc_battery, macsmc_ac, nvme, 6x tas2764, 3x tps6598x), Apple SMC power/lid events, macsmc-rtc (rtc0) and apple-pmu-rtc (rtc1); fanless Air, RTC wake not exercised.",
+     "matches_pin": false
+    },
+    "battery": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#battery",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#smc-smc-battery-battery-and-power-profiles-power-profiles",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#smc-smc-battery-battery-and-power-profiles-power-profiles",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. macsmc-battery Charging (22%, 11.32 V, 55.32/65.66 Wh, charge_control_end_threshold=100, charge_behaviour auto/inhibit/force/auto-discharge) and macsmc-ac online=1.",
+     "matches_pin": false
+    },
+    "power-profiles": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#power-profiles",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#smc-smc-battery-battery-and-power-profiles-power-profiles",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#smc-smc-battery-battery-and-power-profiles-power-profiles",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. power-profiles-daemon active with performance, balanced (active), and power-saver profiles (cpufreq driver).",
+     "matches_pin": false
+    },
+    "cpufreq": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#cpufreq",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#cpu-frequency-scaling-cpufreq",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#cpu-frequency-scaling-cpufreq",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. apple-cpufreq (schedutil) on policy0 (600-2424 MHz) and policy4 (660-3504 MHz); both clusters idle down and reach full hardware max under pinned load.",
+     "matches_pin": false
+    },
     "cpuidle": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#cpuidle",
@@ -6953,6 +7063,17 @@
      "kernel": "06e433eff824",
      "aura": "1.0.0b21-gb31fa7f6",
      "note": "Stub 13.5, system FW 27.3 beta, Omarchy. All 8 cores enter deep CPU PD state cleanly (>95% residency across normal uptime).",
+     "matches_pin": false
+    },
+    "perf-pmu": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#perf-pmu",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#cpu-performance-counters-perf-pmu",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#cpu-performance-counters-perf-pmu",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. apple_blizzard_pmu (type 10, cpu0-3) and apple_avalanche_pmu (type 11, cpu4-7) bound; perf_event_open HW cycles and instructions verified 8/8 cores (Blizzard IPC 0.67, Avalanche IPC 0.74).",
      "matches_pin": false
     },
     "video": {
@@ -7010,6 +7131,17 @@
      "note": "Stub 13.5, system FW 27.3 beta, Omarchy. apple-scaler M2M 1280x720 to 640x360 passes 3/3 runs with zero errors.",
      "matches_pin": false
     },
+    "sensors-aop": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#sensors-aop",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#aop-sensors-sensors-aop",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#aop-sensors-sensors-aop",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. All 6 AOP IIO sensor devices live with physical readings (ALS lux/colortemp, ALS temp, lid angle, accel, devmotion6, gyro).",
+     "matches_pin": false
+    },
     "crypto-aes": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#crypto-aes",
@@ -7019,6 +7151,17 @@
      "kernel": "06e433eff824",
      "aura": "1.0.0b21-gb31fa7f6",
      "note": "Stub 13.5, system FW 27.3 beta, Omarchy. apple-sio-aes-crypto bound; ecb/cbc/ctr(aes) selftest passed in /proc/crypto.",
+     "matches_pin": false
+    },
+    "nfc": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#nfc",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#nfc-nfc",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-platform-sensors-cpu.md#nfc-nfc",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. apple-stockholm 3-08 bound (NCI 1.0 controller, manufacturer 0x04, firmware 950102d2, 5 RF interfaces; parked off).",
      "matches_pin": false
     },
     "cpu-info": {
