@@ -3017,12 +3017,12 @@
     "capture-privacy-overlay": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j313.md#capture-privacy-overlay",
-     "date": "2026-12-17",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261217-capture-privacy-overlay.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261217-capture-privacy-overlay.md",
-     "kernel": "7.3.0-10-aurora",
-     "aura": "1.0.0b20-gfaaeed17",
-     "note": "Sys fw 27.2; Debian Aurora Testing linux-image-7.3.0-10-aurora (7.3.0-17): kernel capture_privacy (mode=1, camera=on, style=auto, panel_off=revoke) live on card1-eDP-1/video0/pcmC0D{0,1}c (=kernel); verified off -> mic (1120 0 320 32 bar) -> camera -> both -> idle off (uncovered=0), ratchets refuse downgrade (EPERM), DPMS-off revokes both mic and camera (-19), 0 faults.",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-ane-privacy-ave-factorydata.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-ane-privacy-ave-factorydata.md",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Sys fw 27.2 / OS fw 13.5 stub; Omarchy 7.3.0-22-1-ARCH (base 06e433eff824): kernel capture_privacy (mode=1, camera=on, style=auto, panel_off=revoke) live on card1-eDP-1/video0/pcmC0D{0,1}c (=kernel); verified off -> mic (1120 0 320 32 bar) -> camera -> both -> idle off (uncovered=0), root ratchets refuse downgrade (EPERM), DPMS-off revokes both mic and camera (-19), clean reboot restored mode=0, 0 faults.",
      "matches_pin": false
     },
     "wifi": {
@@ -3259,12 +3259,12 @@
     "ane": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j313.md#ane",
-     "date": "2026-12-09",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261209-wave7.log",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261209-wave7.log",
-     "kernel": "7.3.0-7-aurora",
-     "aura": "1.0.0b19-gb226aae1",
-     "note": "omarchy-ane-smoke add-fixture on t8103 (/dev/accel/accel0, H13): 20/20 calls bit-exact (golden_sha256 5ad7eccd..., min 0.228 ms, median 0.249 ms, 0 errors, 0 DART faults).",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-ane-privacy-ave-factorydata.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-ane-privacy-ave-factorydata.md",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "omarchy-ane-smoke add-fixture on t8103 (/dev/accel/accel0, H13, DART containment armed: 3): 20/20 calls bit-exact (golden_sha256 5ad7eccd..., min 0.046 ms, median 0.062 ms on stock 06e433eff824; also 20/20 bit-exact min 0.046 ms / median 0.049 ms on main cd8b238473c1), 0 errors, 0 DART faults.",
      "matches_pin": false
     },
     "video": {
@@ -3281,12 +3281,12 @@
     "video-enc": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j313.md#video-enc",
-     "date": "2026-12-09",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261209-wave6-scaler-ave.log",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261209-wave6-scaler-ave.log",
-     "kernel": "7.3.0-7-aurora",
-     "aura": "1.0.0b19-gb226aae1",
-     "note": "apple-ave (/dev/video12) ffmpeg V4L2 M2M encodes 30/30 640x480@30 (2 Mbps): H.264 h264_v4l2m2m (56.30 dB PSNR) and HEVC hevc_v4l2m2m (38619 B, 40.74 dB avg / 53.59 dB Y PSNR).",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-ane-privacy-ave-factorydata.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261229-omarchy-ane-privacy-ave-factorydata.md",
+     "kernel": "cd8b238473c1",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Sys fw 27.2 / OS fw 13.5 (22G74) stub; unmodified aurora-silicon/linux main cd8b238473c1 (7.4 one-shot boot): apple-ave 22G74 (TEXT 0xcc000 CRC a82dae1d, DATA 0x128000, runtime_status=suspended) PASS on H.264 (640x480 45.44 dB, 1600x1200 60 fps 300f x2 cold-restart byte-identical 41.64 dB, 2560x1600 60f 42.33 dB) and HEVC (640x480 45.90 dB, 1920x1080 150f x2 cold-restart byte-identical 41.17 dB, 1280x720 -bf 3 90f) plus post-s2idle 1080p H.264/HEVC, 0 faults. MCTF not exposed on 22G74 firmware.",
      "matches_pin": false
     },
     "jpeg": {
@@ -8692,14 +8692,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 38,
-    "partial": 9,
+    "working": 39,
+    "partial": 8,
     "broken": 0,
     "untested": 17,
     "na": 0,
     "applicable": 64,
     "working_on_pin": 0,
-    "stale_working": 38
+    "stale_working": 39
    },
    "features": {
     "boot": {
@@ -8779,14 +8779,14 @@
      "matches_pin": false
     },
     "headphones": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j613.md#headphones",
-     "date": "2026-12-03",
-     "evidence": "https://github.com/aurora-silicon/linux/issues/4021#issuecomment-7379843390",
-     "url": "https://github.com/aurora-silicon/linux/issues/4021#issuecomment-7379843390",
-     "kernel": "585ac4ae570e",
-     "aura": "1.0.0b19-gdfe97a4b",
-     "note": "CS42L84 rev 36 + MacBook Air J613 Headphone Jack (/dev/input/event5) probe cleanly, SW_HEADPHONE_INSERT=False (nothing plugged); physical headset not yet tested",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/linux/issues/4021#issuecomment-8190479954",
+     "url": "https://github.com/aurora-silicon/linux/issues/4021#issuecomment-8190479954",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "Apple EarPods (3.5 mm): playback, L/R, volume, headset mic, auto-switch on plug/unplug, and playback + mic after one short deep sleep PASS; default cmdline, 27.2 stub",
      "matches_pin": false
     },
     "mics": {
