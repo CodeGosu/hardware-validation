@@ -33,7 +33,7 @@ Every feature the board tracks, and which series it applies to. A series only sh
 | <a id="wifi"></a>Wi-Fi | `wifi` | 5/11 | 4/12 | 5/12 | 7/12 | 10/14 | 2/3 | 1/1 |  |
 | <a id="wifi-6ghz"></a>Wi-Fi 6 GHz band (Wi-Fi 6E / 7) (only j473, j414s, j414c, j416s, j416c, j474s, j475c, j475d, j180d, j613, j615, j504, j433, j434, j514s, j516s, j514c, j516c, j514m, j516m, j575d, j616s, j713, j604, j715, j773g, j623, j624, j614s, j773s, j614c, j616c, j575c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, j873s, j775c, j775d, k114c, k116s, k116c, j804, j873g, j833ct, j700) | `wifi-6ghz` |  | 1/9 | 1/12 | 2/12 | 4/14 | 0/3 | 1/1 |  |
 | <a id="wifi7"></a>Wi-Fi 7 (320 MHz, MLO) on Apple N1 (only k114s, j813, j815, j714s, j714c, j716s, j716c, j873s, j775c, j775d, k114c, k116s, k116c, j804, j873g, j833ct) | `wifi7` |  |  |  |  | 0/13 | 0/3 |  |  |
-| <a id="bluetooth"></a>Bluetooth | `bluetooth` | 4/11 | 3/12 | 5/12 | 7/12 | 10/14 | 2/3 | 1/1 |  |
+| <a id="bluetooth"></a>Bluetooth | `bluetooth` | 4/11 | 4/12 | 5/12 | 7/12 | 10/14 | 2/3 | 1/1 |  |
 | <a id="thread"></a>Thread radio (802.15.4) on Apple N1 (only k114s, j813, j815, j714s, j714c, j716s, j716c, j873s, j775c, j775d, k114c, k116s, k116c, j804, j873g, j833ct) | `thread` |  |  |  |  | 0/13 | 0/3 |  |  |
 | <a id="input"></a>Keyboard, trackpad, Force Touch | `input` | 3/11 | 3/12 | 2/12 | 6/12 | 4/14 | 1/3 | 1/1 |  |
 | <a id="touchbar"></a>Touch Bar (display + touch) (only j293, j493) | `touchbar` | 0/1 | 0/1 |  |  |  |  |  |  |
@@ -58,8 +58,8 @@ Every feature the board tracks, and which series it applies to. A series only sh
 | <a id="deep-sleep"></a>Deep sleep (SoC off) + wake | `deep-sleep` | 4/11 | 3/12 | 3/12 | 4/12 | 4/14 | 1/3 | 1/1 |  |
 | <a id="reboot"></a>Reboot, power off, watchdog | `reboot` | 4/11 | 3/12 | 3/12 | 6/12 | 8/14 | 1/3 | 1/1 |  |
 | <a id="nvram"></a>Boot NVRAM: set startup disk, reboot to macOS / recovery | `nvram` | 4/11 | 2/12 | 2/12 | 5/12 | 8/14 | 1/3 | 1/1 |  |
-| <a id="nvme"></a>Internal NVMe storage (ANS): throughput, TRIM, flush across sleep | `nvme` | 4/11 | 3/12 | 4/12 | 6/12 | 9/14 | 2/3 | 1/1 |  |
-| <a id="ane"></a>Neural Engine | `ane` | 5/11 | 2/12 | 4/12 | 6/12 | 8/14 | 1/3 | 1/1 |  |
+| <a id="nvme"></a>Internal NVMe storage (ANS): throughput, TRIM, flush across sleep | `nvme` | 4/11 | 4/12 | 4/12 | 6/12 | 9/14 | 2/3 | 1/1 |  |
+| <a id="ane"></a>Neural Engine | `ane` | 5/11 | 3/12 | 4/12 | 6/12 | 8/14 | 1/3 | 1/1 |  |
 | <a id="video"></a>Video decode (AVD: H.264/HEVC/VP9; AV1 on its own row) | `video` | 5/11 | 4/12 | 4/12 | 7/12 | 10/14 | 2/3 | 1/1 |  |
 | <a id="av1"></a>AV1 hardware decode (M3 / A18 Pro and later) (only j613, j615, j504, j433, j434, j514s, j516s, j514c, j516c, j514m, j516m, j575d, j616s, j713, j604, j715, j773g, j623, j624, j614s, j773s, j614c, j616c, j575c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, j873s, j775c, j775d, k114c, k116s, k116c, j804, j873g, j833ct, j700) | `av1` |  |  | 4/12 | 7/12 | 9/14 | 2/3 | 0/1 |  |
 | <a id="video-enc"></a>Video encode (AVE: H.264/HEVC) + MCTF pre-filter | `video-enc` | 3/11 | 3/12 | 3/12 | 7/12 | 9/14 | 2/3 | 1/1 |  |
@@ -80,7 +80,7 @@ Every feature the board tracks, and which series it applies to. A series only sh
 | <a id="pcie-slots"></a>Mac Pro PCIe Gen 4 slots (third-party cards) (only j180d) | `pcie-slots` |  | 0/1 |  |  |  |  |  |  |
 | <a id="sata"></a>Mac Pro internal SATA ports (only j180d) | `sata` |  | 0/1 |  |  |  |  |  |  |
 | <a id="sensors-aop"></a>AOP sensors (ambient light / TrueTone, lid angle, accel/gyro) (only j316s, j313, j293, j314s, j314c, j316c, j456, j457, j413, j415, j493, j414s, j414c, j416s, j416c, j613, j615, j504, j433, j434, j514s, j516s, j514c, j516c, j514m, j516m, j616s, j713, j604, j715, j623, j624, j614s, j614c, j616c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, k114c, k116s, k116c, j804, j833ct, j700) | `sensors-aop` | 3/8 | 3/7 | 5/11 | 6/9 | 6/11 | 0/2 | 1/1 |  |
-| <a id="kbd-backlight"></a>Keyboard backlight (only j316s, j313, j293, j314s, j314c, j316c, j413, j415, j493, j414s, j414c, j416s, j416c, j613, j615, j504, j514s, j516s, j514c, j516c, j514m, j516m, j616s, j713, j604, j715, j614s, j614c, j616c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, k114c, k116s, k116c, j804) | `kbd-backlight` | 3/6 | 2/7 | 3/9 | 6/7 | 7/11 | 1/1 |  |  |
+| <a id="kbd-backlight"></a>Keyboard backlight (only j316s, j313, j293, j314s, j314c, j316c, j413, j415, j493, j414s, j414c, j416s, j416c, j613, j615, j504, j514s, j516s, j514c, j516c, j514m, j516m, j616s, j713, j604, j715, j614s, j614c, j616c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, k114c, k116s, k116c, j804) | `kbd-backlight` | 3/6 | 3/7 | 3/9 | 6/7 | 7/11 | 1/1 |  |  |
 | <a id="cam-privacy-led"></a>Camera privacy indicator LED (only j316s, j313, j293, j314s, j314c, j316c, j456, j457, j413, j415, j493, j414s, j414c, j416s, j416c, j613, j615, j504, j433, j434, j514s, j516s, j514c, j516c, j514m, j516m, j616s, j713, j604, j715, j623, j624, j614s, j614c, j616c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, k114c, k116s, k116c, j804, j833ct, j700) | `cam-privacy-led` | 2/8 | 2/7 | 4/11 | 4/9 | 5/11 | 0/2 | 1/1 |  |
 | <a id="crypto-aes"></a>Hardware AES crypto engine (apple-aes) | `crypto-aes` | 5/11 | 4/12 | 5/12 | 5/12 | 8/14 | 2/3 | 1/1 |  |
 | <a id="nfc"></a>NFC (Stockholm, Apple Pay controller on SPMI) | `nfc` | 4/11 | 4/12 | 4/12 | 3/12 | 5/14 | 1/3 | 1/1 |  |

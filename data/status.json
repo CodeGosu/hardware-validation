@@ -6923,14 +6923,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 22,
+    "working": 26,
     "partial": 0,
     "broken": 0,
-    "untested": 39,
+    "untested": 35,
     "na": 0,
     "applicable": 61,
     "working_on_pin": 0,
-    "stale_working": 22
+    "stale_working": 26
    },
    "features": {
     "boot": {
@@ -6975,6 +6975,17 @@
      "kernel": "06e433eff824",
      "aura": "1.0.0b21-gb31fa7f6",
      "note": "Stub 13.5, system FW 27.3 beta, Omarchy. brcmfmac (BCM4387 14e4:4433, apple,snake) live on 5 GHz (5240 MHz, -53 dBm, 866.6 MBit/s RX / 650.0 MBit/s TX).",
+     "matches_pin": false
+    },
+    "bluetooth": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#bluetooth",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#bluetooth-bluetooth",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#bluetooth-bluetooth",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. hci_bcm4377 (BCM4387 14e4:5f71, hci0) powers on cleanly and starts LE discovery with 0 kernel errors.",
      "matches_pin": false
     },
     "input": {
@@ -7076,6 +7087,28 @@
      "note": "Stub 13.5, system FW 27.3 beta, Omarchy. apple_blizzard_pmu (type 10, cpu0-3) and apple_avalanche_pmu (type 11, cpu4-7) bound; perf_event_open HW cycles and instructions verified 8/8 cores (Blizzard IPC 0.67, Avalanche IPC 0.74).",
      "matches_pin": false
     },
+    "nvme": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#nvme",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#internal-nvme-storage-nvme",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#internal-nvme-storage-nvme",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. APPLE SSD AP0512Z (465.9G, 4K/2T discard) passed 4 MiB dd conv=fsync write + sha256sum read-back match on btrfs root; sleep flush not separately exercised.",
+     "matches_pin": false
+    },
+    "ane": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#ane",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#neural-engine-ane",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#neural-engine-ane",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. ane_t6021 (26a000000.ane, /dev/accel/accel0, ABI 2, h14_ane_fw_bia_j4xx.macho) passed 3/3 omarchy-ane-smoke add-fixture runs (60/60 bit-exact golden SHA-256, min 0.169 ms, median 0.199-0.327 ms, 0 errors) plus 15,000-call burst (median 0.097 ms).",
+     "matches_pin": false
+    },
     "video": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#video",
@@ -7140,6 +7173,17 @@
      "kernel": "06e433eff824",
      "aura": "1.0.0b21-gb31fa7f6",
      "note": "Stub 13.5, system FW 27.3 beta, Omarchy. All 6 AOP IIO sensor devices live with physical readings (ALS lux/colortemp, ALS temp, lid angle, accel, devmotion6, gyro).",
+     "matches_pin": false
+    },
+    "kbd-backlight": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md#kbd-backlight",
+     "date": "2026-12-28",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#keyboard-backlight-kbd-backlight",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j415/20261228-omarchy-ane-bt-nvme-kbd.md#keyboard-backlight-kbd-backlight",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Stub 13.5, system FW 27.3 beta, Omarchy. /sys/class/leds/kbd_backlight (max_brightness 255) online with verified live write/read-back (0->1->0).",
      "matches_pin": false
     },
     "crypto-aes": {
