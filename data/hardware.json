@@ -715,7 +715,7 @@
    "chip_name": "M2",
    "gpu_gen": "G14G",
    "validation": {
-    "working": 26,
+    "working": 28,
     "applicable": 61,
     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j415.md"
    }

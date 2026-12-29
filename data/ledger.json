@@ -1982,7 +1982,18 @@
       ]
      }
     },
-    "memory_maker": {},
+    "memory_maker": {
+     "memory-hynix": {
+      "seen": [
+       {
+        "version": "m2-8c10g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j415/20261229-omarchy-s2idle-usbpd-parts.md"
+       }
+      ]
+     }
+    },
     "panel_controller": {
      "dp855": {
       "count": 1
@@ -1990,7 +2001,15 @@
     },
     "touch_id_sensor": {
      "touch-id-13138": {
-      "count": 1
+      "count": 1,
+      "seen": [
+       {
+        "version": "m2-8c10g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j415/20261229-omarchy-s2idle-usbpd-parts.md"
+       }
+      ]
      }
     },
     "wifi_bluetooth": {
@@ -2007,17 +2026,41 @@
     },
     "speaker_amplifier": {
      "sn012776": {
-      "count": 6
+      "count": 6,
+      "seen": [
+       {
+        "version": "m2-8c10g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j415/20261229-omarchy-s2idle-usbpd-parts.md"
+       }
+      ]
      }
     },
     "audio_codec": {
      "cs42l84": {
-      "count": 1
+      "count": 1,
+      "seen": [
+       {
+        "version": "m2-8c10g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j415/20261229-omarchy-s2idle-usbpd-parts.md"
+       }
+      ]
      }
     },
     "usb_c_controller": {
      "cd3217": {
-      "count": 2
+      "count": 2,
+      "seen": [
+       {
+        "version": "m2-8c10g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j415/20261229-omarchy-s2idle-usbpd-parts.md"
+       }
+      ]
      }
     },
     "usb_c_retimer": {
@@ -2027,7 +2070,15 @@
     },
     "nfc": {
      "stockholm": {
-      "count": 1
+      "count": 1,
+      "seen": [
+       {
+        "version": "m2-8c10g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "src": "evidence/j415/20261229-omarchy-s2idle-usbpd-parts.md"
+       }
+      ]
      }
     }
    }
