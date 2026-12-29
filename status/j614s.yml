@@ -223,15 +223,17 @@ features:
       desktop controls.'
     state: working
   magsafe:
-    aura: 1.0.0b20-gfaaeed17
-    by: obonhector
-    date: '2026-12-14'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#magsafe
-    kernel: 84734bd09c79
-    note: 'stub 26.6.2. MagSafe 3: unplug -> macsmc-ac online 0 / battery Discharging,
-      replug -> online 1; LED green at 100% (user observed); amber charging LED not
-      observed.'
-    state: partial
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-magsafe-nfc-sep-aes.md#magsafe-and-charging
+    kernel: 06e433eff824
+    note: Arch Linux ARM with Omarchy Mac. OS FW 26.6.2. MagSafe connected at 47 %
+      discharging; owner saw the LED orange while charging. macsmc-ac online 1 (67.4
+      W, limit 67.8 W); macsmc-battery Charging, 51 %, 4.758 A at 12.184 V, 58.0 W.
+      Battery rose from 47 % to 51 % after connecting. Green LED at full charge not
+      re-tested.
+    state: working
   mic-lid-disconnect:
     aura: 1.0.0b23.2
     by: halfdane
