@@ -85,6 +85,20 @@ features:
       image observed by owner. Owner reports image quality is not great; no denoise
       filter, Center Stage/modes not tested.
     state: working
+  center-stage:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-center-stage.md
+    kernel: 06e433eff824
+    note: 'Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. Built public aurora-silicon/camera-denoise
+      07fa4a6 (0.1.0, OpenCV 5.1.0) with framing; 20/20 tests, user service active,
+      filter node publishes camera.framing.supported=true (zoom 1.0-3.0). Full-res
+      30/30 NV12 frames at 3040x2880 (4032x3024 request) and 1080p; auto-framing (framing=on,
+      zoom=0.0) visually confirmed with moving face; fixed zoom 2.0 accepted. Partial:
+      no /dev/video1 Desk View node on FW 26.6.2; T6040 Desk View fails OPCODE 0x0a42
+      (-62) on FW 27.2 (linux#4398). Missing isp_2224 setfile, image quality poor.'
+    state: partial
   cpu-info:
     aura: 1.0.0b23.2
     by: halfdane
