@@ -15982,14 +15982,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 45,
-    "partial": 5,
+    "working": 50,
+    "partial": 6,
     "broken": 0,
-    "untested": 25,
+    "untested": 19,
     "na": 0,
     "applicable": 75,
     "working_on_pin": 0,
-    "stale_working": 45
+    "stale_working": 50
    },
    "features": {
     "boot": {
@@ -16080,6 +16080,17 @@
      "note": "Stub 27.2, NixOS. HDMI port (Lenovo P27q-20, 2560x1440): connect, 3 hot-plugs, mode switches, 3 deep sleeps, lid close/open, clamshell (lid closed, awake, 3 min 39 s) and one reboot with a login while the lid was closed all worked without a hang (linux#6159 is closed; that report was a race, so one pass is not proof). The same monitor through a USB-C dock (DP alt mode to HDMI) worked after one retry with DPTX link faults. Earlier USB-C DP alt receipt: https://github.com/aurora-silicon/linux/issues/3314#issuecomment-7294746150",
      "matches_pin": false
     },
+    "ext-display-max": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#ext-display-max",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#multiple-external-displays",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#multiple-external-displays",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2, Hyprland 0.57.2. Two external displays active at once: Dell U3421WE on DP-1 (3440x1440@59.973) and RTK FHD on HDMI-A-1 (1920x1080@60), plus eDP-1; all connected/enabled/DPMS on with active workspaces. Apple's maximum for M4 Pro (2 external).",
+     "matches_pin": false
+    },
     "hdmi-out": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#hdmi-out",
@@ -16089,6 +16100,28 @@
      "kernel": "1ce5def3908e",
      "aura": "1.0.0b23.2",
      "note": "Stub 27.2, NixOS. Lenovo P27q-20 on the HDMI port: native 2560x1440@59.95 on connect; switched to 1920x1080, 1280x720 and back; 3 unplug/replug cycles at the monitor end, picture back each time. Logs audiosrv close failed -110 on each unplug and DCP firmware EDT/pmu read messages on each mode switch, no hang. 4K/high refresh not testable on this display.",
+     "matches_pin": false
+    },
+    "display-audio": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#display-audio",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#display-audio",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#display-audio",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. USB-C DisplayPort (Dell U3421WE, ALSA card 9 USBC) stereo 48 kHz PCM: 440 Hz tone via aplay and PipeWire (rc=0) heard by owner. HDMI (card 8) PCM present. Owner switched playback across internal speakers, Jabra Link 370, Dell USB-C DP and HDMI and heard all four; no DCP audio errors.",
+     "matches_pin": false
+    },
+    "hdcp": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#hdcp",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#hdcp",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#hdcp",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. DRM active auth on card1: DP-1 (Dell U3421WE over USB-C DP) Type 0 Enabled in 1.405 s and Type 1 Enabled in 0.953 s; HDMI-A-1 Type 0 Enabled on Dell U3421WE, Dell U2518D (6.319 s) and RTK FHD (5.624 s), and Type 1 Enabled on Dell U3421WE over HDMI. Type 1 stayed Desired on RTK FHD and Dell U2518D (sink Type 0-only). Properties restored to 0, DRM master dropped, 0 oops.",
      "matches_pin": false
     },
     "gpu": {
@@ -16443,6 +16476,39 @@
      "kernel": "1ce5def3908e",
      "aura": "1.0.0b23.2",
      "note": "Stub 27.2, NixOS. v4l2convert 1080p NV12 -> 720p NV12, 30 frames, 46.5 dB PSNR against ffmpeg bicubic scale.",
+     "matches_pin": false
+    },
+    "usb": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#usb",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#usb",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#usb",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. USB-C data path enumerated 10 Gb/s xHCI root hub, 5 Gb/s Microchip hub, Realtek RTL8153 at 5000 M (no carrier) and 4-port USB 3 hub; USB 2 companion hub carries BRIO, Jabra Link 370, receiver and keyboard. All authorized.",
+     "matches_pin": false
+    },
+    "usb4-pcie": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#usb4-pcie",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#usb4-nvme",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#usb4-nvme",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. SATECHI USB4 enclosure (ASM2464PD 1b21:2463): generation 4, 2x10 Gb/s, PCIe tunnel to WD_BLACK SN850X 2000GB (nvme1n1, 16.0 GT/s x2, 13 queues). Two 64 MiB direct reads matched SHA-256; no writes. APFS partition readable read-only via apfs-fuse-git and unmounted. Suspend/replug not tested.",
+     "matches_pin": false
+    },
+    "hdmi-cec": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#hdmi-cec",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#hdmi-cec",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#hdmi-cec",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "/dev/cec0 registers (apple-dcp 3a2e00000.dcp, card1 connector 92, CEC 2.0, physical address 1.0.0.0), transmits GIVE_DEVICE_VENDOR_ID from unregistered LA and --clear releases cleanly. No logical address allocated: polling LA 4/8/11/12/13 fails tx_status=0x00a0 and topology is empty on both an RTK FHD monitor and a 2013 Sony TV with BRAVIA Sync enabled; live ACK/RX needs a responding CEC sink.",
      "matches_pin": false
     },
     "sdcard": {
