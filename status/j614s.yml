@@ -194,6 +194,18 @@ features:
       on each unplug and DCP firmware EDT/pmu read messages on each mode switch, no
       hang. 4K/high refresh not testable on this display.'
     state: working
+  hdr:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-vrr-hdr.md#hdr
+    kernel: 06e433eff824
+    note: Arch Linux ARM with Omarchy Mac, OS FW 26.6.2, Hyprland 0.57.2. EDID 10
+      bpc, BT2020, PQ, 1600 cd/m^2; runtime cm=hdr + bitdepth=10 gave XRGB2101010,
+      Colorspace BT2020_RGB and ST2084 HDR metadata. Fullscreen 10-bit mpv PQ 100/203/600/1600
+      power tracked PQ (11.9/12.4/13.9/17.0 W vs SDR white 11.5 W at backlight 108/600,
+      two runs), no DCP errors. Luminance/local dimming not measured.
+    state: working
   headphones:
     aura: 1.0.0b20-gfaaeed17
     by: obonhector
