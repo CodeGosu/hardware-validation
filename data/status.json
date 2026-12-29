@@ -15931,14 +15931,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 39,
-    "partial": 7,
+    "working": 43,
+    "partial": 5,
     "broken": 0,
-    "untested": 29,
+    "untested": 27,
     "na": 0,
     "applicable": 75,
     "working_on_pin": 0,
-    "stale_working": 39
+    "stale_working": 43
    },
    "features": {
     "boot": {
@@ -16140,14 +16140,14 @@
      "matches_pin": false
     },
     "sep": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#sep",
-     "date": "2026-12-14",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#secure-enclave",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#secure-enclave",
-     "kernel": "84734bd09c79",
-     "aura": "1.0.0b20-gfaaeed17",
-     "note": "stub 26.6.2. apple-sep is current hwrng; 64 KiB /dev/hwrng read at 12.1 kB/s, entropy 7.9972 bits/byte, 256 distinct bytes, zlib ratio 1.0004; mailbox exercised via Touch ID enrol/match; secure storage not tested.",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-magsafe-nfc-sep-aes.md#secure-enclave",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-magsafe-nfc-sep-aes.md#secure-enclave",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac. OS FW 26.6.2. apple_sep ready in 3163 ms with 12 endpoints (cntl sbio scrd sse hdcp xars sks xarm hibe pnon skdl stac), key store open; xART 12 live records, 0 malformed, writes enabled; identity keybag provisioned; hwrng apple-sep. Touch ID enrol/verify works and a 32-byte SEP-backed trusted key was created, read back and unlinked.",
      "matches_pin": false
     },
     "smc": {
@@ -16173,14 +16173,14 @@
      "matches_pin": false
     },
     "magsafe": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#magsafe",
-     "date": "2026-12-14",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#magsafe",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#magsafe",
-     "kernel": "84734bd09c79",
-     "aura": "1.0.0b20-gfaaeed17",
-     "note": "stub 26.6.2. MagSafe 3: unplug -> macsmc-ac online 0 / battery Discharging, replug -> online 1; LED green at 100% (user observed); amber charging LED not observed.",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-magsafe-nfc-sep-aes.md#magsafe-and-charging",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-magsafe-nfc-sep-aes.md#magsafe-and-charging",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac. OS FW 26.6.2. MagSafe connected at 47 % discharging; owner saw the LED orange while charging. macsmc-ac online 1 (67.4 W, limit 67.8 W); macsmc-battery Charging, 51 %, 4.758 A at 12.184 V, 58.0 W. Battery rose from 47 % to 51 % after connecting. Green LED at full charge not re-tested.",
      "matches_pin": false
     },
     "usb-pd": {
@@ -16414,6 +16414,28 @@
      "kernel": "84734bd09c79",
      "aura": "1.0.0b20-gfaaeed17",
      "note": "stub 26.6.2. Green LED on notch lit during camera capture (user observed); dmesg calls it best-effort software camera indicator via DCP, not a privacy guarantee.",
+     "matches_pin": false
+    },
+    "crypto-aes": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#crypto-aes",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-magsafe-nfc-sep-aes.md#hardware-aes-apple-aes",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-magsafe-nfc-sep-aes.md#hardware-aes-apple-aes",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac. OS FW 26.6.2. apple-sio-aes-crypto 42900c000.crypto: AES engine rev 5 ready (42-bit DMA, ECB/CBC/CTR, priority 150, realtime requests pump). ctr/cbc/ecb-aes-apple-sio registered with selftest passed. CPU CE has higher priority (300) for ordinary requests.",
+     "matches_pin": false
+    },
+    "nfc": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#nfc",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-magsafe-nfc-sep-aes.md#nfc",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-magsafe-nfc-sep-aes.md#nfc",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac. OS FW 26.6.2. apple-stockholm bound on SPMI device 7-09 (NCI 1.0 controller, manufacturer 0x04, firmware 45010160, 0 RF interfaces; parked off). Controller enumerated and bound; no contactless tag read.",
      "matches_pin": false
     },
     "cpu-info": {
