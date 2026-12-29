@@ -7813,8 +7813,9 @@
      "nano_texture": true,
      "source": "https://support.apple.com/en-us/148302",
      "start": {
-      "state": "partial",
-      "src": "evidence/k116s"
+      "state": "working",
+      "src": "Boards/k116s.md#validation",
+      "kernel": "ec75a78e4884"
      }
     }
    ],
