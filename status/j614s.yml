@@ -339,16 +339,20 @@ features:
       tag read.
     state: working
   notch:
-    aura: 1.0.0b23.2
-    by: halfdane
-    date: '2026-12-27'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#internal-display
-    kernel: 1ce5def3908e
-    note: Stub 27.2, NixOS. Default mode is 3024x1890 so the desktop ends below the
-      notch; the 3024x1964 mode of the older receipt is not offered. Per the tester,
-      fullscreen and moved windows use the top of the desktop; the strip beside the
-      notch is not used.
-    state: partial
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-notch.md#notch
+    kernel: 06e433eff824
+    note: Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. 74 px notch (apple,notch-height
+      0x4a; chosen asahi/aurora,show-notch 1; card1-eDP-1 notch=shown). eDP-1 full
+      panel 3024x1964@120 active; panel_geometry notch_rows=74, safe_area 0 74 3024
+      1890, cutout 1328 0 368 63. Omarchy Shell bar 48 logical px (64 physical, matching
+      63 px cutout) moves center widgets off the notch; tiled windows start 80 physical
+      px below the top, clearing the 74 px safe area; owner confirmed desktop fills
+      the full panel. Fullscreen apps can be covered at top center by the notch in
+      shown mode (seen in an earlier game run); hidden mode not switched.
+    state: working
   nvme:
     aura: 1.0.0b23.2
     by: halfdane
