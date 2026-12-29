@@ -149,6 +149,18 @@ features:
       a secondary display; backlight apple-panel-bl 116 -> 300 -> 116 of 600 through
       logind, readback matched and the tester saw the panel get brighter.
     state: working
+  display-audio:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#display-audio
+    kernel: 06e433eff824
+    note: 'Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. USB-C DisplayPort (Dell
+      U3421WE, ALSA card 9 USBC) stereo 48 kHz PCM: 440 Hz tone via aplay and PipeWire
+      (rc=0) heard by owner. HDMI (card 8) PCM present. Owner switched playback across
+      internal speakers, Jabra Link 370, Dell USB-C DP and HDMI and heard all four;
+      no DCP audio errors.'
+    state: working
   ext-display:
     aura: 1.0.0b23.2
     by: halfdane
@@ -161,6 +173,17 @@ features:
       without a hang (linux#6159 is closed; that report was a race, so one pass is
       not proof). The same monitor through a USB-C dock (DP alt mode to HDMI) worked
       after one retry with DPTX link faults. Earlier USB-C DP alt receipt: https://github.com/aurora-silicon/linux/issues/3314#issuecomment-7294746150'
+    state: working
+  ext-display-max:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#multiple-external-displays
+    kernel: 06e433eff824
+    note: 'Arch Linux ARM with Omarchy Mac, OS FW 26.6.2, Hyprland 0.57.2. Two external
+      displays active at once: Dell U3421WE on DP-1 (3440x1440@59.973) and RTK FHD
+      on HDMI-A-1 (1920x1080@60), plus eDP-1; all connected/enabled/DPMS on with active
+      workspaces. Apple''s maximum for M4 Pro (2 external).'
     state: working
   gpu:
     aura: 1.0.0b23.2
@@ -182,6 +205,32 @@ features:
       matches a CPU calculation for 1.3M rays, task+mesh shader output exact for 1.3M
       pixels, 0 wrong. Ray tracing pipeline exposed but not tested; no CTS.'
     state: working
+  hdcp:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#hdcp
+    kernel: 06e433eff824
+    note: 'Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. DRM active auth on card1:
+      DP-1 (Dell U3421WE over USB-C DP) Type 0 Enabled in 1.405 s and Type 1 Enabled
+      in 0.953 s; HDMI-A-1 Type 0 Enabled on Dell U3421WE, Dell U2518D (6.319 s) and
+      RTK FHD (5.624 s), and Type 1 Enabled on Dell U3421WE over HDMI. Type 1 stayed
+      Desired on RTK FHD and Dell U2518D (sink Type 0-only). Properties restored to
+      0, DRM master dropped, 0 oops.'
+    state: working
+  hdmi-cec:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#hdmi-cec
+    kernel: 06e433eff824
+    note: '/dev/cec0 registers (apple-dcp 3a2e00000.dcp, card1 connector 92, CEC 2.0,
+      physical address 1.0.0.0), transmits GIVE_DEVICE_VENDOR_ID from unregistered
+      LA and --clear releases cleanly. No logical address allocated: polling LA 4/8/11/12/13
+      fails tx_status=0x00a0 and topology is empty on both an RTK FHD monitor and
+      a 2013 Sony TV with BRAVIA Sync enabled; live ACK/RX needs a responding CEC
+      sink.'
+    state: partial
   hdmi-out:
     aura: 1.0.0b23.2
     by: halfdane
@@ -490,6 +539,17 @@ features:
       passed with no password (exit 0, journal apple_sep match). Not tested: polkit
       by finger, suspend/resume, enrolment across reboot.'
     state: working
+  usb:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#usb
+    kernel: 06e433eff824
+    note: Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. USB-C data path enumerated
+      10 Gb/s xHCI root hub, 5 Gb/s Microchip hub, Realtek RTL8153 at 5000 M (no carrier)
+      and 4-port USB 3 hub; USB 2 companion hub carries BRIO, Jabra Link 370, receiver
+      and keyboard. All authorized.
+    state: working
   usb-pd:
     aura: 1.0.0b23.2
     by: halfdane
@@ -501,6 +561,18 @@ features:
       W gave 67.8 W. Battery read Charging at about 2.2 A / 29 W into the battery
       from the left top port. Power out: a USB-C trackpad got 5 V as source on two
       ports and enumerated; current not measured.'
+    state: working
+  usb4-pcie:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-external-usb4-display.md#usb4-nvme
+    kernel: 06e433eff824
+    note: 'Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. SATECHI USB4 enclosure (ASM2464PD
+      1b21:2463): generation 4, 2x10 Gb/s, PCIe tunnel to WD_BLACK SN850X 2000GB (nvme1n1,
+      16.0 GT/s x2, 13 queues). Two 64 MiB direct reads matched SHA-256; no writes.
+      APFS partition readable read-only via apfs-fuse-git and unmounted. Suspend/replug
+      not tested.'
     state: working
   video:
     aura: 1.0.0b23.2
