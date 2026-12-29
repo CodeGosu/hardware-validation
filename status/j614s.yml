@@ -114,6 +114,17 @@ features:
     note: 'stub 26.6.2. apple_idle (menu governor): two WFI states, both CPU clock-gated
       1 us; only clock-gated idle states.'
     state: partial
+  crypto-aes:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-29'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-magsafe-nfc-sep-aes.md#hardware-aes-apple-aes
+    kernel: 06e433eff824
+    note: 'Arch Linux ARM with Omarchy Mac. OS FW 26.6.2. apple-sio-aes-crypto 42900c000.crypto:
+      AES engine rev 5 ready (42-bit DMA, ECB/CBC/CTR, priority 150, realtime requests
+      pump). ctr/cbc/ecb-aes-apple-sio registered with selftest passed. CPU CE has
+      higher priority (300) for ordinary requests.'
+    state: working
   deep-sleep:
     aura: 1.0.0b23.2
     by: halfdane
