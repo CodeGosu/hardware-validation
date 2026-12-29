@@ -15983,9 +15983,9 @@
    ],
    "counts": {
     "working": 55,
-    "partial": 4,
+    "partial": 5,
     "broken": 0,
-    "untested": 16,
+    "untested": 15,
     "na": 0,
     "applicable": 75,
     "working_on_pin": 0,
@@ -16199,6 +16199,17 @@
      "kernel": "06e433eff824",
      "aura": "1.0.0b21-gb31fa7f6",
      "note": "Arch Linux ARM with Omarchy Mac. OS FW 26.6.2. apple-isp bound to 580000000.isp, /dev/video0 card MacBook Pro Camera (1920x1080 NV12, 30 fps). 5-frame v4l2-ctl stream-mmap capture gave live non-black frames; PipeWire source present; live image observed by owner. Owner reports image quality is not great; no denoise filter, Center Stage/modes not tested.",
+     "matches_pin": false
+    },
+    "center-stage": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#center-stage",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-center-stage.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261229-omarchy-center-stage.md",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. Built public aurora-silicon/camera-denoise 07fa4a6 (0.1.0, OpenCV 5.1.0) with framing; 20/20 tests, user service active, filter node publishes camera.framing.supported=true (zoom 1.0-3.0). Full-res 30/30 NV12 frames at 3040x2880 (4032x3024 request) and 1080p; auto-framing (framing=on, zoom=0.0) visually confirmed with moving face; fixed zoom 2.0 accepted. Partial: no /dev/video1 Desk View node on FW 26.6.2; T6040 Desk View fails OPCODE 0x0a42 (-62) on FW 27.2 (linux#4398). Missing isp_2224 setfile, image quality poor.",
      "matches_pin": false
     },
     "wifi": {
