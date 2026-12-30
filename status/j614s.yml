@@ -1,5 +1,18 @@
 # Status for j614s. Edit with tools/hv set; history: git log -p status/j614s.yml
 features:
+  ane:
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-30'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261230-omarchy-ane.md
+    kernel: 06e433eff824
+    note: 'Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. Real H16G inference on /dev/accel/accel0
+      (ane_t6021, H16 ABI 3) with installed camera-denoise 07fa4a6: 3 Vane-compiled
+      programs h16g-320x240/640x360/960x540 on synthetic NV12 frames, 300+120+120
+      mapped calls + 120 copy-path calls; 1080p p50 6.45 ms, 720p 2.56 ms, 640x480
+      0.96 ms; ane_stats jobs 0->660, busy_ns 0->1.27e9, wedged 0, no ANE/DART errors;
+      output luma changed 26.7-34.7%, mapped/copy 1080p output hashes identical.'
+    state: working
   av1:
     aura: 1.0.0b23.2
     by: halfdane
