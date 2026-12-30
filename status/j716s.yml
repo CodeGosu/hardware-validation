@@ -73,6 +73,17 @@ features:
       usage 3,936,314 / time 8,583,090,369 us (state0 9,881 / 332,863 us) at capture;
       cpu0 and cpu6 same pattern.
     state: working
+  desktop-smooth:
+    aura: 1.0.0b23.2-2-gf9939cd4
+    by: amd-willpalacek
+    date: '2026-12-30'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j716s/20261230-ubuntu-desktop-smooth.md
+    kernel: ec75a78e48849ad98960676830301ac0a168686d
+    note: Stub 27.2, stock Ubuntu aurora27, GNOME 50.1 Wayland, internal 120 Hz VRR.
+      DCP animation 120.00 and 119.93 Hz with no gaps over 12.5 ms. Pointer 119.78
+      Hz with one 20.787 ms gap. Hardware cursor active 175/175 samples with 174 position
+      changes. No new kernel warnings or failed units. KDE and external displays untested.
+    state: working
   display:
     aura: 1.0.0b23.2
     by: dejanr
