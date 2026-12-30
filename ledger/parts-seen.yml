@@ -258,3 +258,4 @@ seen:
   - {board: j716s, part: sn201202x, version: m5-pro-18c20g, who: outside tester, read: December 2026, note: 'four macOS controller IDs, family from the device tree', src: evidence/j716s/20261230-macos-parts.md}
   - {board: j716s, part: atcrt, version: m5-pro-18c20g, who: outside tester, read: December 2026, note: 'three active macOS retimer services', src: evidence/j716s/20261230-macos-parts.md}
   - {board: j716s, part: stockholm, version: m5-pro-18c20g, who: outside tester, read: December 2026, note: 'macOS SPMI and control services active', src: evidence/j716s/20261230-macos-parts.md}
+  - {board: j415, part: atcrt, version: m2-8c10g, who: outside tester, read: December 2026, note: 'live I2C2 0x18 read (05ac:2200, chip_revision_b1); 0x19 powered off when unplugged', src: evidence/j415/20261230-omarchy-atcrt-retimer.md}
