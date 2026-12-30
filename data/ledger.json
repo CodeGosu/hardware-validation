@@ -2135,7 +2135,16 @@
     },
     "usb_c_retimer": {
      "atcrt": {
-      "count": 2
+      "count": 2,
+      "seen": [
+       {
+        "version": "m2-8c10g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "note": "live I2C2 0x18 read (05ac:2200, chip_revision_b1); 0x19 powered off when unplugged",
+        "src": "evidence/j415/20261230-omarchy-atcrt-retimer.md"
+       }
+      ]
      }
     },
     "nfc": {
