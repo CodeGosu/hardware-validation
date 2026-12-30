@@ -67,7 +67,7 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | [`j775c`](j775c.md) | Mac Studio M5 Max | [M5 Max](../Chips.md#m5-max) | [G17C](../GPUs.md#g17c) AGX3C, 32/40 cores |  | [0/63 on pin (33 stale)](../Series/M5.md) |
 | [`j775d`](j775d.md) | Mac Studio M5 Ultra | [M5 Ultra](../Chips.md#m5-ultra) | [G17D](../GPUs.md#g17d) AGX3C, 64/80 cores |  | [0/63 on pin (32 stale)](../Series/M5.md) |
 | [`k114c`](k114c.md) | MacBook Pro 14" M5 Max (OLED) | [M5 Max](../Chips.md#m5-max) | [G17C](../GPUs.md#g17c) AGX3C, 32/40 cores | 14.2" 3024x1986 120 Hz | [0/80 working](../Series/M5.md) |
-| [`k116s`](k116s.md) | MacBook Pro 16" M5 Pro (OLED) | [M5 Pro](../Chips.md#m5-pro) | [G17S](../GPUs.md#g17s) AGX3C, 16/20 cores | 16.3" 3472x2266 120 Hz | [0/80 on pin (26 stale)](../Series/M5.md) |
+| [`k116s`](k116s.md) | MacBook Pro 16" M5 Pro (OLED) | [M5 Pro](../Chips.md#m5-pro) | [G17S](../GPUs.md#g17s) AGX3C, 16/20 cores | 16.3" 3472x2266 120 Hz | [0/80 on pin (40 stale)](../Series/M5.md) |
 | [`k116c`](k116c.md) | MacBook Pro 16" M5 Max (OLED) | [M5 Max](../Chips.md#m5-max) | [G17C](../GPUs.md#g17c) AGX3C, 32/40 cores | 16.3" 3472x2266 120 Hz | [0/80 on pin (10 stale)](../Series/M5.md) |
 | [`j804`](j804.md) | MacBook Pro 14" M6 | [M6](../Chips.md#m6) | [G18G](../GPUs.md#g18g) AGX3D, 10/12 cores | 14.2" 3024x1964 120 Hz | [0/78 on pin (23 stale)](../Series/M6.md) |
 | [`j873g`](j873g.md) | Mac mini M6 | [M6](../Chips.md#m6) | [G18G](../GPUs.md#g18g) AGX3D, 10/12 cores |  | [0/59 on pin (46 stale)](../Series/M6.md) |

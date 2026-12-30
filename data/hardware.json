@@ -3116,7 +3116,7 @@
    "chip_name": "M5 Pro",
    "gpu_gen": "G17S",
    "validation": {
-    "working": 26,
+    "working": 40,
     "applicable": 80,
     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md"
    }

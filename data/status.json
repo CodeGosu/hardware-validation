@@ -24939,14 +24939,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 26,
+    "working": 40,
     "partial": 15,
     "broken": 3,
-    "untested": 36,
+    "untested": 22,
     "na": 0,
     "applicable": 80,
     "working_on_pin": 0,
-    "stale_working": 26
+    "stale_working": 40
    },
    "features": {
     "boot": {
@@ -24961,14 +24961,14 @@
      "matches_pin": false
     },
     "stub-272": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#stub-272",
      "date": "2026-12-29",
      "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "OS firmware 27.2; the tool could not read the system firmware version",
+     "note": "OS firmware 27.2. The tool reads the system firmware version as unknown",
      "matches_pin": false
     },
     "display": {
@@ -25024,7 +25024,29 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "2560x1440 at 59.95 to 239.97 Hz over USB-C, hot-plug works on all three ports. In Hyprland 0.57.2 the pointer is invisible there unless cursor.no_hardware_cursors = 1. HDMI not tested",
+     "note": "2560x1440 at 59.95 to 239.97 Hz over USB-C, hot-plug works on all three ports. In Hyprland 0.57.2 the pointer is invisible there unless cursor.no_hardware_cursors = 1. HDMI is in the hdmi-out row",
+     "matches_pin": false
+    },
+    "hdmi-out": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#hdmi-out",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-hdmi-usb-camera.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-hdmi-usb-camera.md",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "LG UltraGear, 1920x1080 at up to 143.98 Hz, 1280x1024 and 1280x720; two unplug and replug cycles, picture back each time. 4K not testable on this display",
+     "matches_pin": false
+    },
+    "hdcp": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#hdcp",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-hdmi-usb-camera.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-hdmi-usb-camera.md",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "HDMI to an LG UltraGear: Type 0 enabled in 2.29 s, Type 1 in 0.82 s. Not tested over USB-C",
      "matches_pin": false
     },
     "gpu": {
@@ -25036,6 +25058,28 @@
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
      "note": "1620 MHz reached and 99% busy for 18 s with a Vulkan compute filter, GLES compute smoke test passes. No 3D program run",
+     "matches_pin": false
+    },
+    "gpu-rt-mesh": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#gpu-rt-mesh",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "Own Vulkan test against values worked out on the CPU: 65536 ray queries and 128 mesh shader triangles, 0 wrong. Ray tracing pipelines and the CTS not run",
+     "matches_pin": false
+    },
+    "gpu-neural": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#gpu-neural",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "VK_KHR_cooperative_matrix offers 29 configurations; a float16 8x8x8 multiply-add is correct. Other types, speed and whether the accelerators did the work not checked",
      "matches_pin": false
     },
     "speakers": {
@@ -25054,11 +25098,11 @@
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#headphones",
      "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-headphones.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-headphones.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "Left and right correct, output switches to the jack. Sometimes a very faint crackle as playback starts; switching back on unplug not tested",
+     "note": "Left and right correct. Output moves to the jack on plugging in and back on unplugging, 2 of 2 times (to Bluetooth; fallback to the speakers not tested). Sometimes a very faint crackle as playback starts",
      "matches_pin": false
     },
     "mics": {
@@ -25072,6 +25116,17 @@
      "note": "Speech recorded from the default source and heard on playback. Quiet: peak -22.8 dBFS at default settings",
      "matches_pin": false
     },
+    "mic-lid-disconnect": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#mic-lid-disconnect",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-lid-storage.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-lid-storage.md",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "Lid closed: Internal Mic Jack turns off and all three raw microphones give exact zeros, in a running and in a new stream. Sound is back after opening",
+     "matches_pin": false
+    },
     "camera": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#camera",
@@ -25081,6 +25136,18 @@
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
      "note": "1920x1080 at 30 fps, picture checked",
+     "matches_pin": false
+    },
+    "center-stage": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#center-stage",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-hdmi-usb-camera.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/4398",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-hdmi-usb-camera.md",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "Framing package 0.1.0-18: automatic framing runs, but the tracking kept cutting in and out. Fixed zoom 2.0 accepted. Camera node is 1920x1080 only, no Desk View node",
      "matches_pin": false
     },
     "wifi": {
@@ -25094,6 +25161,29 @@
      "note": "1.27 GB downloaded at about 19 MB/s, Wi-Fi 6, 80 MHz. Reconnects after both sleep modes",
      "matches_pin": false
     },
+    "wifi-6ghz": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#wifi-6ghz",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-radios-cpu.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-radios-cpu.md",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "59 channels enabled for passive scanning (country US). No 6 GHz access point in range, so receiving and connecting are not tested",
+     "matches_pin": false
+    },
+    "wifi7": {
+     "state": "broken",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#wifi7",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-radios-cpu.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/4730",
+     "url": "https://github.com/aurora-silicon/linux/issues/4730",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "No EHT, 320 MHz or MLO in iw phy",
+     "matches_pin": false
+    },
     "bluetooth": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#bluetooth",
@@ -25103,6 +25193,18 @@
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
      "note": "AirPods Pro 3: paired, AAC playback on the correct sides, reconnect by themselves after deep sleep",
+     "matches_pin": false
+    },
+    "thread": {
+     "state": "broken",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#thread",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-radios-cpu.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/2390",
+     "url": "https://github.com/aurora-silicon/linux/issues/2390",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "No 802.15.4 device or wpan interface",
      "matches_pin": false
     },
     "input": {
@@ -25117,14 +25219,25 @@
      "matches_pin": false
     },
     "touchid-internal": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#touchid-internal",
      "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-lid-touchid.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-lid-touchid.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "Enrol, match, no-match, sudo, and match after deep sleep work. Screen unlock not tested",
+     "note": "Enrol, match, no-match, sudo, match after deep sleep, and unlocking hyprlock with its fingerprint option on",
+     "matches_pin": false
+    },
+    "touchid-lid-disable": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#touchid-lid-disable",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-lid-touchid.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-lid-touchid.md",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "Real lid close with sleep held off, no external display: fprintd lists no reader while closed, and the finger matches after opening",
      "matches_pin": false
     },
     "sep": {
@@ -25142,12 +25255,12 @@
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#smc",
      "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-test-k116s-1.md",
      "issue": "https://github.com/aurora-silicon/linux/issues/9107",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
-     "kernel": "ec75a78e4884",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-test-k116s-1.md",
+     "kernel": "1e438e3950f1",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "TNSz reads 1024 C, the other sensors look normal. Fans work, but from a standstill they first turn about 10 s into full load, with the chip already past 95 C",
+     "note": "Test build with linux#9118, merged since: TNSz gives no data instead of 1024 C. Fans work, but from a standstill they first turn about 10 s into full load, with the chip already past 95 C (seen on 7.4.0-aurora27)",
      "matches_pin": false
     },
     "battery": {
@@ -25176,22 +25289,23 @@
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#usb-pd",
      "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-usb-c-charging.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/9157",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-usb-c-charging.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "45 W (20 V, 2.25 A) accepted on both left ports with a full battery. Right port, charging a battery that is not full, and powering devices not tested",
+     "note": "Apple's power brick at 60 W: charging holds within 5 s on all three ports, 4 of 4. A small 45 W charger often loses the 20 V contract in a loop first: 3 of 8 plug-ins held within 5 s, others took 33 to 80 s or did not hold while measured. In macOS the same charger held at once, 4 of 4. Charges a phone. More than 60 W not tested",
      "matches_pin": false
     },
     "power-profiles": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#power-profiles",
      "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "All three profiles switch and read back; their effect was not measured",
+     "note": "On battery with 6 busy threads: power-saver is about 40% slower and draws about half the power. Performance and balanced measured the same",
      "matches_pin": false
     },
     "cpufreq": {
@@ -25217,15 +25331,26 @@
      "matches_pin": false
     },
     "perf-pmu": {
-     "state": "broken",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#perf-pmu",
      "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-test-k116s-1.md",
      "issue": "https://github.com/aurora-silicon/linux/issues/9106",
-     "url": "https://github.com/aurora-silicon/linux/issues/9106",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-test-k116s-1.md",
+     "kernel": "1e438e3950f1",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "Test build with linux#9117, merged since; 7.4.0-aurora27 has no CPU counters. Counts on one core of each cluster, also after deep sleep",
+     "matches_pin": false
+    },
+    "sme": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#sme",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "cpu_pmu is disabled in t6050-k116s.dts until it has been tried on this Mac",
+     "note": "Off by default (linux#6008): no SME in AT_HWCAP2, prctl returns EINVAL. Not tried switched on",
      "matches_pin": false
     },
     "mte": {
@@ -25272,15 +25397,37 @@
      "note": "Restart and power off finish cleanly. Watchdog not tested",
      "matches_pin": false
     },
-    "nvme": {
-     "state": "partial",
-     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#nvme",
+    "nvram": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#nvram",
      "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-startup-disk.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-startup-disk.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "1.27 GB file copied and compared, identical. Throughput, TRIM and flush across sleep not tested",
+     "note": "macOS chosen for one start with aurora-bless --next --set-boot-macos: it started by itself, and the next restart came back to Aurora by itself. Changing the normal startup disk and starting Recovery not tested",
+     "matches_pin": false
+    },
+    "nvme": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#nvme",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-lid-storage.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-lid-storage.md",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "About 11 GB/s write and 13 GB/s read. 2 GB flushed right before a deep sleep read back correctly after it. TRIM: 4.56 GB discarded, neighbouring files unchanged",
+     "matches_pin": false
+    },
+    "ane": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#ane",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
+     "kernel": "ec75a78e4884",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "120 denoising frames at 1920x1080 on the engine, 4.3 ms each, noise clearly reduced, same output in 3 runs, no errors. Not compared with a reference result for the same model",
      "matches_pin": false
     },
     "video": {
@@ -25309,11 +25456,12 @@
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#video-enc",
      "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-encoder.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/9158",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-encoder.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "H.264 and HEVC at 1920x1080 encode correctly, about 7 times real time. MCTF pre-filter not tested",
+     "note": "H.264 and HEVC up to 3840x2160, HEVC Main10 and the MCTF pre-filter work. H.264 constant quality on noisy video leaves SPS and PPS out of some keyframes",
      "matches_pin": false
     },
     "jpeg": {
@@ -25350,14 +25498,14 @@
      "matches_pin": false
     },
     "usb": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#usb",
      "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-hdmi-usb-camera.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-hdmi-usb-camera.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "A USB-C headphone converter works in one left port. No storage, USB 3 speed or Thunderbolt test",
+     "note": "USB 3 drive at 5 Gbit/s on all three USB-C ports, 1 GB read twice with identical hashes; a USB-C headphone converter also works. Writing, 10 Gbit/s and Thunderbolt not tested",
      "matches_pin": false
     },
     "sensors-aop": {
@@ -25397,23 +25545,34 @@
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#crypto-aes",
      "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-test-k116s-1.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-test-k116s-1.md",
+     "kernel": "1e438e3950f1",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "Kernel self-tests pass for the apple-sio cbc, ctr and ecb drivers, on a test build that has them enabled. No throughput test",
+     "matches_pin": false
+    },
+    "nfc": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#nfc",
+     "date": "2026-12-29",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-aurora27-compute-storage.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "From the suite: cbc, ctr and ecb drivers of apple-sio registered. No throughput test",
+     "note": "Controller found (NCI 1.0, firmware 45010160) and parked off. No tag read",
      "matches_pin": false
     },
     "touchscreen": {
-     "state": "broken",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k116s.md#touchscreen",
      "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-test-k116s-1.md",
      "issue": "https://github.com/aurora-silicon/linux/issues/9105",
-     "url": "https://github.com/aurora-silicon/linux/issues/9105",
-     "kernel": "ec75a78e4884",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-test-k116s-1.md",
+     "kernel": "1e438e3950f1",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "The kiwi node is disabled in t6050-k116s.dts, so no touch device appears",
+     "note": "Test build with linux#9116, merged since; 7.4.0-aurora27 has no touch. Taps, drags, pinch and five fingers, also after deep sleep",
      "matches_pin": false
     },
     "cpu-info": {
@@ -25435,7 +25594,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k116s/20261229-arch-minimal.md",
      "kernel": "ec75a78e4884",
      "aura": "1.0.0b23.2-2-gf9939cd4",
-     "note": "GRUB: Esc, Enter and arrow keys work. U-Boot's own prompt not tried",
+     "note": "Limine boot menu: Esc, Enter and arrow keys work. U-Boot's own prompt not tried",
      "matches_pin": false
     }
    }

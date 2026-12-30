@@ -7011,42 +7011,114 @@
     },
     "panel_controller": {
      "dp855": {
-      "count": 1
+      "count": 1,
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "note": "macOS panel service reports model 855",
+        "src": "evidence/j716s/20261230-macos-parts.md"
+       }
+      ]
      }
     },
     "touch_id_sensor": {
      "touch-id-13142": {
-      "count": 1
+      "count": 1,
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "note": "sensor ID from the running macOS device tree",
+        "src": "evidence/j716s/20261230-macos-parts.md"
+       }
+      ]
      }
     },
     "wifi_bluetooth": {
      "n1": {
-      "count": 1
+      "count": 1,
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "note": "three Centauri PCI functions active in macOS",
+        "src": "evidence/j716s/20261230-macos-parts.md"
+       }
+      ]
      }
     },
     "speaker_amplifier": {
      "sn012776": {
-      "count": 6
+      "count": 6,
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "note": "six macOS device tree nodes, one active amplifier service",
+        "src": "evidence/j716s/20261230-macos-parts.md"
+       }
+      ]
      }
     },
     "audio_codec": {
      "cs42l84": {
-      "count": 1
+      "count": 1,
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "note": "macOS codec service active",
+        "src": "evidence/j716s/20261230-macos-parts.md"
+       }
+      ]
      }
     },
     "usb_c_controller": {
      "sn201202x": {
-      "count": 4
+      "count": 4,
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "note": "four macOS controller IDs, family from the device tree",
+        "src": "evidence/j716s/20261230-macos-parts.md"
+       }
+      ]
      }
     },
     "usb_c_retimer": {
      "atcrt": {
-      "count": 3
+      "count": 3,
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "note": "three active macOS retimer services",
+        "src": "evidence/j716s/20261230-macos-parts.md"
+       }
+      ]
      }
     },
     "nfc": {
      "stockholm": {
-      "count": 1
+      "count": 1,
+      "seen": [
+       {
+        "version": "m5-pro-18c20g",
+        "who": "outside tester",
+        "read": "December 2026",
+        "note": "macOS SPMI and control services active",
+        "src": "evidence/j716s/20261230-macos-parts.md"
+       }
+      ]
      }
     }
    }
