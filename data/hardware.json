@@ -2820,7 +2820,7 @@
    "chip_name": "M5 Pro",
    "gpu_gen": "G17S",
    "validation": {
-    "working": 16,
+    "working": 17,
     "applicable": 79,
     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j716s.md"
    }

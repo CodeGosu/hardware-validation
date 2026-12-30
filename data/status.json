@@ -22795,14 +22795,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 16,
+    "working": 17,
     "partial": 9,
     "broken": 0,
-    "untested": 54,
+    "untested": 53,
     "na": 0,
     "applicable": 79,
     "working_on_pin": 0,
-    "stale_working": 16
+    "stale_working": 17
    },
    "features": {
     "boot": {
@@ -23078,6 +23078,17 @@
      "kernel": "de3d42b76e4f",
      "aura": "1.0.0b23.2",
      "note": "Stub 27.2, NixOS. lscpu + cpufreq policies (CPU-X not packaged on aarch64): Apple M5 Pro, 18 CPUs online (0-17), 3 apple-cpufreq policies at min 300 MHz: policy0 0-5 max 4380 MHz, policy6 6-11 max 4380 MHz, policy12 12-17 max 4608 MHz; schedutil.",
+     "matches_pin": false
+    },
+    "desktop-smooth": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j716s.md#desktop-smooth",
+     "date": "2026-12-30",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j716s/20261230-ubuntu-desktop-smooth.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j716s/20261230-ubuntu-desktop-smooth.md",
+     "kernel": "ec75a78e48849ad98960676830301ac0a168686d",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "Stub 27.2, stock Ubuntu aurora27, GNOME 50.1 Wayland, internal 120 Hz VRR. DCP animation 120.00 and 119.93 Hz with no gaps over 12.5 ms. Pointer 119.78 Hz with one 20.787 ms gap. Hardware cursor active 175/175 samples with 174 position changes. No new kernel warnings or failed units. KDE and external displays untested.",
      "matches_pin": false
     }
    }
