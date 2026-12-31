@@ -18,12 +18,11 @@ features:
       not packaged yet) shows all frames, but without the grain.'
     state: partial
   battery:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: macsmc-battery 79% Not charging, charge_control_end_threshold roundtrip
-      100->80->100 PASS.
+    aura: 1.0.0b23.2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md
+    kernel: d3d58ce3f55d
+    note: '2026-12-30, 27.2 stub: battery telemetry 100% Full reported cleanly'
     state: working
   bench-cpu:
     aura: 1.0.0b23
@@ -48,16 +47,12 @@ features:
     note: PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).
     state: working
   boot:
-    aura: 1.0.0b23
-    by: DjDeveloperr
-    date: '2026-12-20'
-    evidence: https://github.com/aurora-silicon/aura/pull/983#issuecomment-7895574338
-    kernel: c0afbd055f33
-    note: '7.3.0-77.fc44.aurora.aarch64 (c0afbd055f33) + Stage 2 1.0.0b23 (aura#983
-      head 12b0c3e58689, merged 1a73c44b6373, Stage 1 1.0.0b8): one-shot trial boot
-      into Linux in 12 s; aurora-hw-smoke.sh neo --laptop PASS (kernel, usrmerge,
-      card1 apple-drm, renderD128 drm_aurora, apple-panel-bl, PipeWire sinks) and
-      sensorless Touch ID SPI DT contract verified, 0 errors.'
+    aura: 1.0.0b23.2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md
+    kernel: d3d58ce3f55d
+    note: '2026-12-30, 27.2 stub: Ubuntu 26.04 guarded one-shot on 7.4.0-aurora-ci
+      d3d58ce3f55d, 0 failed units, 0 splats/faults'
     state: working
   boot-attestation:
     aura: 1.0.0b23
@@ -195,11 +190,12 @@ features:
       not in a public 7.3 kernel yet.'
     state: partial
   gpu:
-    aura: dev-8785b07e4bf4
-    date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md
-    kernel: 9a11280f695c
-    note: PASS on the packaged 7.3.0-82 (linux 9a11280f695c).
+    aura: 1.0.0b23.2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md
+    kernel: d3d58ce3f55d
+    note: '2026-12-30, 27.2 stub: drm_aurora GLES3_OK on Apple A18 Pro (G17P B1),
+      0 faults'
     state: working
   gpu-rt-mesh:
     aura: dev-8785b07e4bf4
@@ -301,19 +297,19 @@ features:
       and GStreamer.'
     state: working
   reboot:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: Clean one-shot trial boot into 7.3.0-73 (b06c27f1) and clean byte-exact
-      reboot back to saved 7.3.0+.
+    aura: 1.0.0b23.2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md
+    kernel: d3d58ce3f55d
+    note: '2026-12-30, 27.2 stub: clean one-shot boot and return to saved default'
     state: working
   s2idle:
-    aura: dev-8785b07e4bf4
-    date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md
-    kernel: c05d7b655ab9
-    note: PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).
+    aura: 1.0.0b23.2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md
+    kernel: d3d58ce3f55d
+    note: '2026-12-30, 27.2 stub: freeze via apple-pmu-rtc PASS (success_delta=1,
+      fail_delta=0, Wi-Fi 5/5 post-wake)'
     state: working
   scaler:
     aura: 1.0.0b23
@@ -378,12 +374,11 @@ features:
       (evidence/20261218-sgv2-saved.md) and speakerguardd-v2.service active on b06c27f1.
     state: working
   stub-272:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: FW 27.2 stub (os_fw=27.2, sys_fw=27.2), Stage 1 1.0.0b20-179-gb8c198bd,
-      Stage 2 1.0.0b23 CTXR, U-Boot 2b7cca5bb0c8, kernel 7.3.0-73 (b06c27f1).
+    aura: 1.0.0b23.2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md
+    kernel: d3d58ce3f55d
+    note: '2026-12-30: system-fw-version 27.2, os-fw-version 27.2, mBoot-20457.41.3'
     state: working
   touchid-external:
     by: RyanTheTide
@@ -446,13 +441,12 @@ features:
       packet).
     state: working
   wifi:
-    aura: dev-8785b07e4bf4
-    date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md
-    kernel: c05d7b655ab9
-    note: PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4). Open
-      networks need linux#7384 (merged 22 Dec, not in 7.3.0-82); with it, open, WPA3
-      and WPA2 networks join and rejoin after deep sleep.
+    aura: 1.0.0b23.2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md
+    kernel: d3d58ce3f55d
+    note: '2026-12-30, 27.2 stub: mt7932-fullmac wld0 connected, 5/5 gateway ping
+      pre- and post-sleep'
     state: working
   wifi-6ghz:
     aura: 1.0.0b23
