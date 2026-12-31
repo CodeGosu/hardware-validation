@@ -42,11 +42,11 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | [M2](Series/M2.md) | 12 | `██░░░░░░░░` 24% | 0/725 | 173 | 12 | 4 | 536 | 1 |
 | [M3](Series/M3.md) | 12 | `███░░░░░░░` 25% | 0/804 | 203 | 55 | 13 | 533 | 0 |
 | [M4](Series/M4.md) | 12 | `████░░░░░░` 42% | 0/797 | 334 | 45 | 3 | 415 | 1 |
-| [M5](Series/M5.md) | 14 | `█████░░░░░` 47% | 0/1038 | 486 | 88 | 12 | 452 | 1 |
+| [M5](Series/M5.md) | 14 | `█████░░░░░` 47% | 0/1038 | 487 | 87 | 12 | 452 | 1 |
 | [M6](Series/M6.md) | 3 | `███░░░░░░░` 34% | 0/201 | 69 | 11 | 9 | 112 | 1 |
 | [A18 Pro](Series/A18-Pro.md) | 1 | `████████░░` 82% | 0/57 | 47 | 8 | 0 | 2 | 0 |
 | [DTK](Series/DTK.md) | 1 | `░░░░░░░░░░` 0% | 0/0 | 0 | 0 | 0 | 0 | 0 |
-| **All** | 66 | `████░░░░░░` 35% | 0/4258 | 1503 | 251 | 42 | 2462 | 10 |
+| **All** | 66 | `████░░░░░░` 35% | 0/4258 | 1504 | 250 | 42 | 2462 | 10 |
 
 ### By product
 
@@ -57,7 +57,7 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | [MacBook Neo](Platform/MacBook-Neo.md) | 1 | `████████░░` 82% | 0/57 | 47 | 8 | 0 | 2 | 0 |
 | [iMac](Platform/iMac.md) | 7 | `░░░░░░░░░░` 0% | 0/406 | 0 | 0 | 0 | 406 | 0 |
 | [Mac mini](Platform/Mac-mini.md) | 7 | `██████░░░░` 57% | 0/383 | 218 | 14 | 4 | 147 | 5 |
-| [Mac Studio](Platform/Mac-Studio.md) | 8 | `█░░░░░░░░░` 14% | 0/455 | 65 | 6 | 0 | 384 | 0 |
+| [Mac Studio](Platform/Mac-Studio.md) | 8 | `█░░░░░░░░░` 15% | 0/455 | 66 | 5 | 0 | 384 | 0 |
 | [Mac Pro](Platform/Mac-Pro.md) | 1 | `░░░░░░░░░░` 0% | 0/55 | 0 | 0 | 0 | 55 | 0 |
 | [Other](Platform/Other.md) | 1 | `░░░░░░░░░░` 0% | 0/0 | 0 | 0 | 0 | 0 | 0 |
 

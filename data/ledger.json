@@ -45,7 +45,7 @@
      "start": {
       "state": "working",
       "src": "Boards/j316s.md#validation",
-      "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8"
+      "kernel": "9a13b0f009c1"
      }
     }
    ],
@@ -1878,7 +1878,7 @@
      "start": {
       "state": "working",
       "src": "Boards/j473.md#validation",
-      "kernel": "8062547142f4"
+      "kernel": "9a13b0f009c1"
      }
     }
    ],
@@ -4549,7 +4549,7 @@
      "start": {
       "state": "working",
       "src": "Boards/j616s.md#validation",
-      "kernel": "ec75a78e4884"
+      "kernel": "9a13b0f009c1"
      }
     }
    ],

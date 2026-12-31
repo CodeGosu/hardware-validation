@@ -35,7 +35,7 @@ T6000 · 5 nm · G13X GPU · 1 video encode and 1 ProRes engine · [more](Chips.
 |---|---|---|---|---|---|---|---|
 | 8 (6P+2E) | 14 | [MacBook Pro (14-inch, M1 Pro, 2021)](Boards/j314s.md#versions-of-this-mac) `j314s` | 16, 32 GB | 200 GB/s | 512 GB, 1, 2, 4, 8 TB |  | ⚠️ [ran, start only partly shown (outside tester)](evidence/j314s/20261214-linux5923-deep-resume.md) |
 | 10 (8P+2E) | 14 | [MacBook Pro (14-inch, M1 Pro, 2021)](Boards/j314s.md#versions-of-this-mac) `j314s` | 16, 32 GB | 200 GB/s | 512 GB, 1, 2, 4, 8 TB |  | ⬜ no start recorded |
-| 10 (8P+2E) | 16 | [MacBook Pro (16-inch, M1 Pro, 2021)](Boards/j316s.md#versions-of-this-mac) `j316s` | 16, 32 GB | 200 GB/s | 512 GB, 1, 2, 4, 8 TB |  | ✅ [started (kernel `5d87fa79150a`)](Boards/j316s.md#validation) |
+| 10 (8P+2E) | 16 | [MacBook Pro (16-inch, M1 Pro, 2021)](Boards/j316s.md#versions-of-this-mac) `j316s` | 16, 32 GB | 200 GB/s | 512 GB, 1, 2, 4, 8 TB |  | ✅ [started (kernel `9a13b0f009c1`)](Boards/j316s.md#validation) |
 | 10 (8P+2E) | 16 | [MacBook Pro (14-inch, M1 Pro, 2021)](Boards/j314s.md#versions-of-this-mac) `j314s` | 16, 32 GB | 200 GB/s | 512 GB, 1, 2, 4, 8 TB |  | ⬜ no start recorded |
 
 ### M1 Max
@@ -70,7 +70,7 @@ T8112 · 5 nm, second generation · G14G GPU · 1 video encode and 1 ProRes engi
 |---|---|---|---|---|---|---|---|
 | 8 (4P+4E) | 8 | [MacBook Air (13-inch, M2, 2022)](Boards/j413.md#versions-of-this-mac) `j413` | 8, 16, 24 GB | 100 GB/s | 256, 512 GB, 1, 2 TB |  | ✅ [started (ours, kernel `b06c27f1b913`)](evidence/j413/20261218-b1-sweep-b06c27f1.md) |
 | 8 (4P+4E) | 10 | [MacBook Air (13-inch, M2, 2022)](Boards/j413.md#versions-of-this-mac) `j413` | 8, 16, 24 GB | 100 GB/s | 256, 512 GB, 1, 2 TB |  | ✅ [started (team, kernel `1ce5def3908e`)](evidence/j413/20261226-1ce5def3-hands-on.md) |
-| 8 (4P+4E) | 10 | [Mac mini (M2, 2023)](Boards/j473.md#versions-of-this-mac) `j473` | 8, 16, 24 GB | 100 GB/s | 256, 512 GB, 1, 2 TB | Ethernet 1 Gb or 10 Gb | ✅ [started (kernel `8062547142f4`)](Boards/j473.md#validation) |
+| 8 (4P+4E) | 10 | [Mac mini (M2, 2023)](Boards/j473.md#versions-of-this-mac) `j473` | 8, 16, 24 GB | 100 GB/s | 256, 512 GB, 1, 2 TB | Ethernet 1 Gb or 10 Gb | ✅ [started (kernel `9a13b0f009c1`)](Boards/j473.md#validation) |
 | 8 (4P+4E) | 10 | [MacBook Air (15-inch, M2, 2023)](Boards/j415.md#versions-of-this-mac) `j415` | 8, 16, 24 GB | 100 GB/s | 256, 512 GB, 1, 2 TB |  | ✅ [started (outside tester, kernel `7.3.0.aurora`)](https://github.com/aurora-silicon/alarm-aurora/issues/970) |
 | 8 (4P+4E) | 10 | [MacBook Pro (13-inch, M2, 2022)](Boards/j493.md#versions-of-this-mac) `j493` | 8, 16, 24 GB | 100 GB/s | 256, 512 GB, 1, 2 TB |  | ⚠️ [ran, start only partly shown](Boards/j493.md#validation) |
 
@@ -186,7 +186,7 @@ T6040 · 3 nm, second generation · G16S GPU · 1 video encode and 1 ProRes engi
 |---|---|---|---|---|---|---|---|
 | 12 (8P+4E) | 16 | [MacBook Pro (14-inch, M4 Pro)](Boards/j614s.md#versions-of-this-mac) `j614s` | 24, 48 GB | 273 GB/s | 512 GB, 1, 2, 4 TB | nano-texture glass | ✅ [started (outside tester, kernel `84734bd09c79`)](evidence/j614s) |
 | 12 (8P+4E) | 16 | [Mac mini (M4 Pro, 2024)](Boards/j773s.md#versions-of-this-mac) `j773s` | 24, 48, 64 GB | 273 GB/s | 512 GB, 1, 2, 4, 8 TB | Ethernet 1 Gb or 10 Gb | ✅ [started (outside tester, kernel `940c982ce629`)](https://github.com/aurora-silicon/linux/issues/1479) |
-| 14 (10P+4E) | 20 | [MacBook Pro (16-inch, M4 Pro)](Boards/j616s.md#versions-of-this-mac) `j616s` | 24, 48 GB | 273 GB/s | 512 GB, 1, 2, 4 TB | nano-texture glass | ✅ [started (kernel `ec75a78e4884`)](Boards/j616s.md#validation) |
+| 14 (10P+4E) | 20 | [MacBook Pro (16-inch, M4 Pro)](Boards/j616s.md#versions-of-this-mac) `j616s` | 24, 48 GB | 273 GB/s | 512 GB, 1, 2, 4 TB | nano-texture glass | ✅ [started (kernel `9a13b0f009c1`)](Boards/j616s.md#validation) |
 | 14 (10P+4E) | 20 | [MacBook Pro (14-inch, M4 Pro)](Boards/j614s.md#versions-of-this-mac) `j614s` | 24, 48 GB | 273 GB/s | 512 GB, 1, 2, 4 TB | nano-texture glass | ✅ [started (outside tester, kernel `1ce5def3908e`)](evidence/j614s/20261225-power-gpu-stub.md) |
 | 14 (10P+4E) | 20 | [Mac mini (M4 Pro, 2024)](Boards/j773s.md#versions-of-this-mac) `j773s` | 24, 48, 64 GB | 273 GB/s | 512 GB, 1, 2, 4, 8 TB | Ethernet 1 Gb or 10 Gb | ✅ [started (outside tester)](https://github.com/aurora-silicon/aura/pull/795) |
 

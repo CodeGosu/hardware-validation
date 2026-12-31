@@ -8,21 +8,21 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 
 | Feature | Mac Studio M1 Max<br>`j375c` T6001 | Mac Studio M1 Ultra<br>`j375d` T6002 | Mac Studio M2 Max<br>`j475c` T6021 | Mac Studio M2 Ultra<br>`j475d` T6022 | Mac Studio M3 Ultra<br>`j575d` T6032 | Mac Studio M4 Max<br>`j575c` T6041 | Mac Studio M5 Max<br>`j775c` T6050 | Mac Studio M5 Ultra<br>`j775d` T6050 |
 |---|---|---|---|---|---|---|---|---|
-| Boot to desktop (default cmdline) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/4361#issuecomment-7425973448) | [⚠️](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log) |
-| On the 27.2 stub (stub + system firmware upgraded) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/2866) |
-| External display (USB-C/TB/HDMI) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/3682#issuecomment-7326725139) | [⚠️](https://github.com/aurora-silicon/aura/pull/471#issuecomment-7454668147) |
+| Boot to desktop (default cmdline) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/4361#issuecomment-7425973448) | [⚠️](https://github.com/aurora-silicon/linux/issues/4953) |
+| On the 27.2 stub (stub + system firmware upgraded) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md) |
+| External display (USB-C/TB/HDMI) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/3682#issuecomment-7326725139) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md) |
 | Multiple external displays at Apple's maximum count (2 / 3 / 4 / 5 / 8 at once) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | HDMI port: native output (mode set, hot-plug) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/3682#issuecomment-7326725139) | ⬜ |
 | HDMI 8K 60 Hz / 4K 240 Hz / VRR (48 Gbps HDMI 2.1) | ➖ | ➖ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Audio over HDMI / DisplayPort (incl. multichannel) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | HDCP 2.2 on external outputs (DRM Content Protection reaches Enabled; Type 1 where the sink supports it) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| GPU full clocks + GL/Vulkan | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/4366) | [✅⏳](https://github.com/aurora-silicon/linux/pull/2866) |
+| GPU full clocks + GL/Vulkan | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/4366) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md) |
 | GPU hardware ray tracing + mesh shading (Vulkan ray query / mesh shader) | ➖ | ➖ | ➖ | ➖ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/4366) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log) |
 | GPU Neural Accelerators (per-core matrix units, compute) | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log) |
 | Speakers (speakerguardd v2) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Headphone jack | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/3848) | [⚠️](https://github.com/aurora-silicon/linux/pull/2890) |
 | High-impedance headphones (auto 1.25 / 3 V RMS output) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Wi-Fi | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/linux/pull/2884) |
+| Wi-Fi | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md) |
 | Wi-Fi 6 GHz band (Wi-Fi 6E / 7) | ➖ | ➖ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/2884) |
 | Wi-Fi 7 (320 MHz, MLO) on Apple N1 | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ⬜ | ⬜ |
 | Bluetooth | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log) |
@@ -41,9 +41,9 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | CPU performance counters (perf on every core type) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log) |
 | Arm SME matrix unit (M4 / A18 Pro and later) | ➖ | ➖ | ➖ | ➖ | ➖ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log) |
 | Memory tagging (EMTE / Memory Integrity Enforcement, M5 and later) | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | [✅⏳](https://github.com/aurora-silicon/linux/pull/4361#issuecomment-7425973448) | ⬜ |
-| Sleep (s2idle) + wake | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/4361#issuecomment-7425973448) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-batch1.log) |
+| Sleep (s2idle) + wake | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/4361#issuecomment-7425973448) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md) |
 | Deep sleep (SoC off) + wake | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Reboot, power off, watchdog | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/linux/pull/3029) |
+| Reboot, power off, watchdog | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md) |
 | Boot NVRAM: set startup disk, reboot to macOS / recovery | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/linux/pull/3099) |
 | Internal NVMe storage (ANS): throughput, TRIM, flush across sleep | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log) |
 | Neural Engine | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/4361#issuecomment-7425973448) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-ane.log) |
@@ -62,22 +62,21 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | USB-A ports | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log) |
 | HDMI-CEC (/dev/cec0) | ➖ | ➖ | ➖ | ➖ | ⬜ | ⬜ | ⬜ | ⬜ |
 | SDXC card reader | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Wired Ethernet (1 / 2.5 / 10 GbE) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/aura/pull/361#issuecomment-7454667871) |
+| Wired Ethernet (1 / 2.5 / 10 GbE) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md) |
 | Wake on LAN / WLAN (magic packet over Ethernet, or Wi-Fi on Macs without Ethernet) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261207-wol.log) |
 | Hardware AES crypto engine (apple-aes) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/linux/pull/4440#issuecomment-7462086220) |
 | NFC (Stockholm, Apple Pay controller on SPMI) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261207-sep-nfc.log) |
-| CPU identification (CPU-X, the Linux CPU-Z): cores, clusters, max clocks | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log) |
+| CPU identification (CPU-X, the Linux CPU-Z): cores, clusters, max clocks | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775c/20261204-checks.log) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md) |
 | Geekbench 6 CPU (single / multi) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://browser.geekbench.com/v6/cpu/19558526) | [✅⏳](https://browser.geekbench.com/v6/cpu/19567436) |
 | Geekbench 6 GPU (Vulkan + OpenCL) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | [✅⏳](https://browser.geekbench.com/v6/compute/7003351) | [✅⏳](https://browser.geekbench.com/v6/compute/7007710) |
 | Bootloader keyboard: USB (U-Boot and GRUB, direct and via dock) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Desktop frame pacing and hardware cursor (GNOME and KDE Wayland) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 
-0 of 455 applicable cells working on target pin (65 stale working, 0 not applicable).
+0 of 455 applicable cells working on target pin (66 stale working, 0 not applicable).
 
 ## Not working / partial
 
-- ⚠️ **j775d** Boot to desktop (default cmdline): 27.2 sys / 27.2 stub: boots headless ALARM to SSH with 0 failed units and 0 oops; current main still needs PR #3989 (disabled ps_auss) and arm64.nomte, and no monitor is attached for desktop verification (https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log)
-- ⚠️ **j775d** External display (USB-C/TB/HDMI): Exact Stage 2 author trial on a headless J775D. dcpext0 handed off outside usable RAM and Linux apple-dcp initialized it without display or memory errors. This row covers handoff and probe. (https://github.com/aurora-silicon/aura/pull/471#issuecomment-7454668147)
+- ⚠️ **j775d** Boot to desktop (default cmdline): 27.2 fw: 3 starts with 2x 4K monitors, 36 CPUs, dual-die GPU, Ethernet/Wi-Fi, light sleep PASS on 7.4.0-aurora27 + b23.4 test build 97081056c2dd (Stage 1 aura#1072 6d589480); still pending 7.4.0-aurora29 + tagged release loader + default cmdline/0-failed-units/apple-spmi 0x6a100f00 check (https://github.com/aurora-silicon/linux/issues/4953)
 - ⚠️ **j775d** Headphone jack: 27.2 stub: AppleJ775D sound card registers via AOP RTKit mailbox with Headphone Jack and Headset Mic Jack controls (0 AOP errors); physical plug detect and playback untested (headless lab) (https://github.com/aurora-silicon/linux/pull/2890)
 - ⚠️ **j775d** USB-C power delivery: charge from any USB-C port, fast charge, power to devices: 27.2 sys / 27.2 stub: 5 SN201202x/TPS6598x Type-C controllers (/sys/class/typec/port0..4 + source_psy hwmon) active with partner detection on port0 and port2; PD power sourcing under load untested (https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log)
 - ⚠️ **j775d** JPEG encode + decode (hardware): 27.0/27.2 stub: hardware JPEG encode verified on both engines (/dev/video10, /dev/video13, HWREV 0x110010, byte-identical output matching libjpeg-turbo PSNR); hardware JPEG decode untested (https://github.com/aurora-silicon/linux/pull/2278#issuecomment-7084262551)
