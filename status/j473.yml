@@ -29,10 +29,12 @@ features:
     kernel: 8062547142f4
     state: working
   boot:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub (mBoot-20457.41.3): 7.4.0-aurora29 F45 Enforcing, 0 failed units,
+      gdm active, 0 kernel err+'
     state: working
   boot-attestation:
     aura: 1.0.0b23.3
@@ -124,10 +126,11 @@ features:
       TB device.'
     state: working
   ethernet:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: wired Ethernet active throughout both 7.4.0-aurora29 runs'
     state: working
   ext-display:
     aura: 1.0.0b23.2
@@ -149,10 +152,12 @@ features:
       with DPMS On before and after s2idle, DCP 2/2. Beta retest pending.
     state: working
   gpu:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: gpubench-vk render.light (d1=348.7 us, d4=55.5 us) + headless
+      Wayland vkcube PASS on 7.4.0-aurora29, 0 GPU errors'
     state: working
   hdcp:
     aura: dev-8785b07e4bf4
@@ -241,16 +246,19 @@ features:
     kernel: 8062547142f4
     state: working
   reboot:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: clean one-shot 7.4.0-aurora29 boot and return to saved kernel'
     state: working
   s2idle:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: 2/2 rtc1 freeze cycles PASS in Wi-Fi row + 1/1 rtc1 freeze in
+      15-min SGV2 soak on 7.4.0-aurora29'
     state: working
   scaler:
     aura: 1.0.0b23.3
@@ -276,10 +284,12 @@ features:
     kernel: 8062547142f4
     state: working
   smc:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: SMC fan 1690-1710 RPM and temps 32.1-32.5 C across 15-min soak
+      on 7.4.0-aurora29'
     state: working
   speakers:
     aura: 1.0.0b23.3
@@ -294,10 +304,11 @@ features:
       starts, 2 new grants). Audible verification held by night policy.'
     state: partial
   stub-272:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: system firmware 27.2 (mBoot-20457.41.3), stub 27.2 on 7.4.0-aurora29
     state: working
   tb-display-tunnel:
     aura: 1.0.0b19
@@ -325,10 +336,12 @@ features:
       while kernel Magic Keyboard Touch ID driver (linux#6313) remains draft.
     state: broken
   usb:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: attached USB storage remained mounted and intact pre- and post-sleep
+      on 7.4.0-aurora29'
     state: working
   usb-a:
     aura: 1.0.0b23.3
@@ -378,12 +391,12 @@ features:
       wayland-0 + gpubench-vk PASS, 0 linux#8153 -110 timeouts, 0 splats'
     state: working
   wifi:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
-    note: '7.4.0-aurora21 (8062547142f4) + aura 1.0.0b23.3: wld0 scan PASS (nmcli
-      23 BSS, iw scan flush 17 BSS, 54 6GHz ch), SPLATS=0'
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: BCM4388/4 10-min idle + 3x30s DL/UL/BIDIR (med 201/274 Mbps)
+      + reconnect + post-sleep 5/5 ping, 0 brcmfmac errors'
     state: working
   wifi-6ghz:
     aura: 1.0.0b23.3
