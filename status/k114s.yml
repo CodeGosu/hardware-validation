@@ -41,10 +41,10 @@ features:
     state: working
   boot:
     aura: 1.0.0b23.2
-    by: Ryan Murray
-    date: '2026-12-29'
-    evidence: evidence/k114s/20261229-aurora27-ec75a78e.md
-    kernel: ec75a78e4884
+    by: MAC-K114S
+    date: '2027-01-01'
+    evidence: evidence/k114s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   boot-attestation:
     date: '2026-12-25'
@@ -88,10 +88,11 @@ features:
       split, gone on stop; every capture gated on a confirmed present, uncovered 0'
     state: working
   camera:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: evidence/k114s/20261225-aurora21-80625471.md
-    kernel: '80625471'
+    aura: 1.0.0b23.2
+    by: MAC-K114S
+    date: '2027-01-01'
+    evidence: evidence/k114s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   capture-privacy-overlay:
     aura: 1.0.0b23.2
@@ -140,10 +141,10 @@ features:
     state: working
   deep-sleep:
     aura: 1.0.0b23.2
-    by: Ryan Murray
-    date: '2026-12-26'
-    evidence: evidence/k114s/20261226-aurora22-de3d42b7.md
-    kernel: de3d42b7
+    by: MAC-K114S
+    date: '2027-01-01'
+    evidence: evidence/k114s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   desktop-smooth:
     aura: dev-8785b07e4bf4
@@ -166,10 +167,10 @@ features:
     state: working
   display:
     aura: 1.0.0b23.2
-    by: Ryan Murray
-    date: '2026-12-29'
-    evidence: evidence/k114s/20261229-aurora27-ec75a78e.md
-    kernel: ec75a78e4884
+    by: MAC-K114S
+    date: '2027-01-01'
+    evidence: evidence/k114s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   display-audio:
     aura: dev-b93a92cf49ae
@@ -261,10 +262,10 @@ features:
     state: working
   gpu:
     aura: 1.0.0b23.2
-    by: Ryan Murray
-    date: '2026-12-29'
-    evidence: evidence/k114s/20261229-aurora27-ec75a78e.md
-    kernel: ec75a78e4884
+    by: MAC-K114S
+    date: '2027-01-01'
+    evidence: evidence/k114s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   gpu-neural:
     aura: 1.0.0b23.3
@@ -444,10 +445,10 @@ features:
     state: working
   reboot:
     aura: 1.0.0b23.2
-    by: Ryan Murray
-    date: '2026-12-29'
-    evidence: evidence/k114s/20261229-aurora27-ec75a78e.md
-    kernel: ec75a78e4884
+    by: MAC-K114S
+    date: '2027-01-01'
+    evidence: evidence/k114s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   refresh:
     aura: 1.0.0b23.3
@@ -456,10 +457,11 @@ features:
     kernel: '80625471'
     state: working
   s2idle:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: evidence/k114s/20261225-aurora21-80625471.md
-    kernel: '80625471'
+    aura: 1.0.0b23.2
+    by: MAC-K114S
+    date: '2027-01-01'
+    evidence: evidence/k114s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   scaler:
     aura: 1.0.0b23.3
@@ -524,10 +526,10 @@ features:
     state: partial
   stub-272:
     aura: 1.0.0b23.2
-    by: Ryan Murray
-    date: '2026-12-29'
-    evidence: evidence/k114s/20261229-aurora27-ec75a78e.md
-    kernel: ec75a78e4884
+    by: MAC-K114S
+    date: '2027-01-01'
+    evidence: evidence/k114s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   tb-display-tunnel:
     aura: 1.0.0b19
@@ -649,10 +651,10 @@ features:
     state: partial
   wifi:
     aura: 1.0.0b23.2
-    by: Ryan Murray
-    date: '2026-12-29'
-    evidence: evidence/k114s/20261229-aurora27-ec75a78e.md
-    kernel: ec75a78e4884
+    by: MAC-K114S
+    date: '2027-01-01'
+    evidence: evidence/k114s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   wifi-6ghz:
     aura: 1.0.0b23.2
