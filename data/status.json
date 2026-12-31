@@ -2306,12 +2306,11 @@
     "camera": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#camera",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "apple-isp /dev/video0: 4/4 real 10-frame V4L2 MMAP captures (31,104,000 B, 0 ENODEV) PASS pre-sleep, after 2x s2idle, and after 1x deep sleep.",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.1-1-g839d6986",
      "matches_pin": false
     },
     "capture-privacy-overlay": {
@@ -2590,23 +2589,21 @@
     "video-enc": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#video-enc",
-     "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-ave-avd.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-ave-avd.md",
-     "kernel": "07adaadd88ab",
-     "aura": "dev-8785b07e4bf4",
-     "note": "Saved Fedora 45, firmware 27.2. Apple AVE encoded 300 frames at 1080p30. H.264 Baseline, HEVC Main and Main 10 measured 47.61, 51.13 and 51.46 dB against the source. No MCTF video node exposed.",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.1-1-g839d6986",
      "matches_pin": false
     },
     "jpeg": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#jpeg",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "apple-jpeg encode (PSNR 39.50 dB) and apple-jpeg-dec decode (PSNR 72.53 dB) 640x480 NV12 PASS.",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.1-1-g839d6986",
      "matches_pin": false
     },
     "prores": {
@@ -2623,12 +2620,11 @@
     "scaler": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#scaler",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "apple-scaler GStreamer v4l2convert 640x360->384x216 NV12 30 frames (3,732,480 B, PSNR 39.00 dB) PASS.",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.1-1-g839d6986",
      "matches_pin": false
     },
     "usb": {
@@ -2686,12 +2682,11 @@
     "wake-on-lan": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#wake-on-lan",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "iw phy0 wowlan show: WoWLAN enabled (wake up on magic packet).",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.1-1-g839d6986",
      "matches_pin": false
     },
     "sensors-aop": {
@@ -13150,11 +13145,11 @@
     "sep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j616s.md#sep",
-     "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261229-aurora27-sweep-ec75a78e.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261229-aurora27-sweep-ec75a78e.md",
-     "kernel": "ec75a78e4884",
-     "aura": "1.0.0b23.1",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
      "matches_pin": false
     },
     "secure-boot": {
@@ -13295,11 +13290,11 @@
     "deep-sleep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j616s.md#deep-sleep",
-     "date": "2026-12-25",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261225-aurora21-sweep-80625471.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261225-aurora21-sweep-80625471.md",
-     "kernel": "8062547142f4",
-     "aura": "1.0.0b23.1",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
      "matches_pin": false
     },
     "reboot": {
