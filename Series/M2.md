@@ -2,7 +2,7 @@
 
 [Back to the board](../README.md) · [All features](../Features.md)
 
-Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura [`v1.0.0b21.1`](https://github.com/aurora-silicon/aura/releases/tag/v1.0.0b21.1) · firmware `27.2` ([`pin.yml`](../pin.yml))
+Target pin (2027-01-01 release (7.4.0-aurora29 / v1.0.0b23.2)): kernel [`9a13b0f009c1`](https://github.com/aurora-silicon/linux/commit/9a13b0f009c1) · Aura [`v1.0.0b23.2`](https://github.com/aurora-silicon/aura/releases/tag/v1.0.0b23.2) · firmware `27.2` ([`pin.yml`](../pin.yml))
 
 ✅ working on target pin · ✅⏳ stale working (older/other kernel or Aura) · ⚠️ partial · ❌ not working (links to its issue) · ⬜ untested · ➖ not applicable (this Mac lacks the hardware). Click a mark for the receipt.
 
