@@ -88,12 +88,11 @@ features:
       a witness on an intact J316s.
     state: untested
   camera:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'apple-isp /dev/video0: 4/4 real 10-frame V4L2 MMAP captures (31,104,000
-      B, 0 ENODEV) PASS pre-sleep, after 2x s2idle, and after 1x deep sleep.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   capture-privacy-overlay:
     aura: dev-8785b07e4bf4
@@ -255,12 +254,11 @@ features:
     kernel: 9a13b0f009c1
     state: working
   jpeg:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple-jpeg encode (PSNR 39.50 dB) and apple-jpeg-dec decode (PSNR 72.53
-      dB) 640x480 NV12 PASS.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   kbd-backlight:
     aura: 1.0.0b23.1-1-g839d6986
@@ -365,12 +363,11 @@ features:
       3, fail 0 with 2 deep sleeps)'
     state: working
   scaler:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple-scaler GStreamer v4l2convert 640x360->384x216 NV12 30 frames (3,732,480
-      B, PSNR 39.00 dB) PASS.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   sdcard:
     aura: dev-b93a92cf49ae
@@ -500,14 +497,11 @@ features:
       decode by size and SHA-256.
     state: working
   video-enc:
-    aura: dev-8785b07e4bf4
-    by: RyanTheTide
-    date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-ave-avd.md
-    kernel: 07adaadd88ab
-    note: Saved Fedora 45, firmware 27.2. Apple AVE encoded 300 frames at 1080p30.
-      H.264 Baseline, HEVC Main and Main 10 measured 47.61, 51.13 and 51.46 dB against
-      the source. No MCTF video node exposed.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   vrr:
     by: RyanTheTide
@@ -516,11 +510,11 @@ features:
       unit); non-panel features are validated normally.
     state: na
   wake-on-lan:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'iw phy0 wowlan show: WoWLAN enabled (wake up on magic packet).'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   wifi:
     aura: 1.0.0b23.1-1-g839d6986
