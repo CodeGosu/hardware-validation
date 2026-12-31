@@ -6500,11 +6500,12 @@
     "device-security": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#device-security",
-     "date": "2026-12-25",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md",
-     "kernel": "8062547142f4",
-     "aura": "1.0.0b23.3",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "fwupdmgr security: UEFI bootservice variables Locked, IOMMU Enabled, Secure Enclave driver Found, Linux kernel Untainted",
      "matches_pin": false
     },
     "boot-attestation": {
@@ -6645,11 +6646,12 @@
     "video": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#video",
-     "date": "2026-12-25",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md",
-     "kernel": "8062547142f4",
-     "aura": "1.0.0b23.3",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "AVD forced-hw v4l2slh264dec (56a4b79deaa8ca21) + v4l2slh265dec (f6a3c5198e5767bc) bit-exact NV12 SHA-256, 0 AVD faults",
      "matches_pin": false
     },
     "video-enc": {
@@ -6670,16 +6672,18 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md",
      "kernel": "9a13b0f009c1",
      "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "Apple JPEG hw v4l2jpegenc (7213 B, PSNR 57.16 dB) + v4l2jpegdec (460800 B, PSNR 76.98 dB), 0 faults",
      "matches_pin": false
     },
     "prores": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#prores",
-     "date": "2026-12-25",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md",
-     "kernel": "8062547142f4",
-     "aura": "1.0.0b23.3",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "Apple ProRes hw prores_v4l2m2m nv16 encode (72491 B, PSNR 69.29 dB) + v4l2proresdec (PSNR 69.29 dB), 0 faults",
      "matches_pin": false
     },
     "scaler": {
@@ -6771,12 +6775,12 @@
     "wake-on-lan": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#wake-on-lan",
-     "date": "2026-12-25",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b232-lit-hdmi.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b232-lit-hdmi.md",
-     "kernel": "8062547142f4",
-     "aura": "1.0.0b23.2",
-     "note": "7.4.0-aurora21 (8062547142f4) + aura 1.0.0b23.2 (c4de841f) + U-Boot ge42101402032 lit HDMI-A-1 1920x1080@120: 2/2 boots (start + restart), 3/3 Mutter DPMS off/on, 3/3 rtc1 deep sleep + 2/2 WoL deep wake + 2/2 s2idle, card 8 HDMI audio, vkcube wayland-0 + gpubench-vk PASS, 0 linux#8153 -110 timeouts, 0 splats",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "WoWLAN enabled (wake up on magic packet) and Ethernet Supports Wake-on: g (Wake-on: g)",
      "matches_pin": false
     },
     "crypto-aes": {
@@ -6792,11 +6796,12 @@
     "nfc": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#nfc",
-     "date": "2026-12-25",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md",
-     "kernel": "8062547142f4",
-     "aura": "1.0.0b23.3",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "apple-stockholm 3-08 NCI 1.0 controller (manufacturer 0x04, firmware 880102d2, 5 RF interfaces; parked off)",
      "matches_pin": false
     },
     "cpu-info": {
