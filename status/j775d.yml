@@ -48,23 +48,23 @@ features:
       HCI/LMP v0x11), 5 s scan sees 20 nearby devices, 0 BT driver errors'
     state: working
   boot:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: boots headless ALARM to SSH with 0 failed units and
-      0 oops; current main still needs PR #3989 (disabled ps_auss) and arm64.nomte,
-      and no monitor is attached for desktop verification'
+    aura: 1.0.0b23.4-97081056c2dd
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
+    issue: https://github.com/aurora-silicon/linux/issues/4953
+    kernel: ec75a78e4884
+    note: '27.2 fw: 3 starts with 2x 4K monitors, 36 CPUs, dual-die GPU, Ethernet/Wi-Fi,
+      light sleep PASS on 7.4.0-aurora27 + b23.4 test build 97081056c2dd (Stage 1
+      aura#1072 6d589480); still pending 7.4.0-aurora29 + tagged release loader +
+      default cmdline/0-failed-units/apple-spmi 0x6a100f00 check'
     state: partial
   cpu-info:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: 30 CPUs online (0-29), 6 clusters (4x 5M 4380 MHz
-      + 2x 5P 4608 MHz)'
+    aura: 1.0.0b23.4-97081056c2dd
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
+    kernel: ec75a78e4884
+    note: '27.2 fw: 36 of 36 CPUs online on 7.4.0-aurora27 + Aura b23.4 test build
+      97081056c2dd'
     state: working
   cpufreq:
     aura: 1.0.0b19-56-g90b2157a
@@ -95,31 +95,28 @@ features:
       autosuspend (aes off-0, sio/fab8-soc on) and module reload'
     state: working
   ethernet:
-    aura: af255cf49f3f1452839f48374397b7dc27a8840d
-    by: DRAFT-USERSPACE
-    date: '2026-12-07'
-    evidence: https://github.com/aurora-silicon/aura/pull/361#issuecomment-7454667871
-    note: Exact Stage 2 author trial on J775D. Port 2 identified the Ethernet class,
-      r8169 bound, and end0 linked at 10 Gbps full duplex with SSH and 4/4 ICMP replies.
+    aura: 1.0.0b23.4-97081056c2dd
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
+    kernel: ec75a78e4884
+    note: '27.2 fw: Ethernet active across 3 starts on 7.4.0-aurora27 + Aura b23.4
+      test build 97081056c2dd'
     state: working
   ext-display:
-    aura: 3211ddad7c5249ef30dd974120687f6a5f57158f
-    by: DRAFT-USERSPACE
-    date: '2026-12-07'
-    evidence: https://github.com/aurora-silicon/aura/pull/471#issuecomment-7454668147
-    note: Exact Stage 2 author trial on a headless J775D. dcpext0 handed off outside
-      usable RAM and Linux apple-dcp initialized it without display or memory errors.
-      This row covers handoff and probe.
-    state: partial
+    aura: 1.0.0b23.4-97081056c2dd
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
+    kernel: ec75a78e4884
+    note: '27.2 fw: both 4K monitors active across 3 starts on 7.4.0-aurora27 + Aura
+      b23.4 test build 97081056c2dd (aura#1156)'
+    state: working
   gpu:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/linux/pull/2866
-    kernel: 207f9a9673d4
-    note: '27.2 sys / 27.2 stub: G17D B1 (64/80 binned cores, linux#4656) Borealis
-      Vulkan 1.4 + Zink GL (KHR-GL33.info.renderer PASS), dEQP-VK.api.smoke 8/8 PASS,
-      60 s render.heavy 879.36 Gpix/s, 0 GPU/MMU faults'
+    aura: 1.0.0b23.4-97081056c2dd
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
+    kernel: ec75a78e4884
+    note: '27.2 fw: both GPU dies active across 3 starts on 7.4.0-aurora27 + Aura
+      b23.4 test build 97081056c2dd'
     state: working
   gpu-neural:
     aura: 1.0.0b19-56-g90b2157a
@@ -170,9 +167,9 @@ features:
     note: '27.2 stub: aurora-silicon/linux#5036 (tested at head e36be5808c69 on main
       + #3989 for J775D boot, merged 8268567f5e02): apple-stockholm 3-09 bound on
       aop-spmi0 (NCI 1.0, manufacturer 0x04, firmware 41010160, 0 RF interfaces; parked
-      off, macsmc-low-gpio gpio-14 out lo); 3/3 clean probes across boot, reload, and
-      post-s2idle reload, data-ready IRQ 2->6, error IRQ 0, wlan0/hci0 parity, 0 new
-      kernel errors'
+      off, macsmc-low-gpio gpio-14 out lo); 3/3 clean probes across boot, reload,
+      and post-s2idle reload, data-ready IRQ 2->6, error IRQ 0, wlan0/hci0 parity,
+      0 new kernel errors'
     state: working
   nvme:
     aura: 1.0.0b19-56-g90b2157a
@@ -209,9 +206,9 @@ features:
     kernel: 403bd959de38
     note: '27.2 stub: apple-clpc platform-profile-0 (low-power / balanced / performance)
       on main (+ #3989 for J775D boot): balanced 4380/4608 MHz across all 6 clusters
-      (97.8 W 12-core load), low-power caps to 2652/2880 MHz (42.5 W, -56.5%),
-      performance 4380/4608 MHz (98.4 W), balanced restored (97.4 W); post-s2idle
-      (rtc1 1/1) profile cycling PASS, 0 new kernel errors'
+      (97.8 W 12-core load), low-power caps to 2652/2880 MHz (42.5 W, -56.5%), performance
+      4380/4608 MHz (98.4 W), balanced restored (97.4 W); post-s2idle (rtc1 1/1) profile
+      cycling PASS, 0 new kernel errors'
     state: working
   prores:
     aura: 1.0.0b19-56-g90b2157a
@@ -224,23 +221,19 @@ features:
       Proxy/LT/422/HQ (PSNR 46.16-99.99 dB) and 4444 NV24 (99.99 dB), 0 errors'
     state: working
   reboot:
-    aura: 1.0.0b19-f13056d9
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/linux/pull/3029
-    kernel: ef99c025131c
-    note: '27.2 stub: apple_wdt WD2 simple-reconfig (/dev/watchdog0) verified: WDT_IOCTL_PASS,
-      live 8 s expiry self-reset, and apple_wdt_restart() cold-reset (with aura#491)'
+    aura: 1.0.0b23.4-97081056c2dd
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
+    kernel: ec75a78e4884
+    note: '27.2 fw: 3 starts + rollback to previous loader PASS on 7.4.0-aurora27
+      + Aura b23.4 test build 97081056c2dd'
     state: working
   s2idle:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-batch1.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: 3/3 10 s RTC-woken s2idle cycles (macsmc-rtc, suspend_stats
-      success=3 fail=0); post-resume NVMe direct read, 10 GbE link, and dEQP-VK.api.smoke
-      8/8 PASS, 0 failed units, 0 errors'
+    aura: 1.0.0b23.4-97081056c2dd
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
+    kernel: ec75a78e4884
+    note: '27.2 fw: light sleep PASS on 7.4.0-aurora27 + Aura b23.4 test build 97081056c2dd'
     state: working
   scaler:
     aura: 1.0.0b19-56-g90b2157a
@@ -259,11 +252,10 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261207-sep-nfc.log
     kernel: 0bee6ee3351f
     note: '27.2 stub: aurora-silicon/linux#5001 (tested at head aa23b4ccce48 on main
-      + #3989 for J775D boot, merged 0bee6ee3351f): t6050-sep.dtsi with
-      apple,no-biometric-sensor; first-bind xART guard level 1 (0 refusals), warm-reboot
-      restore (0 iBootSystemContainer writes), cross-reboot and pre/post-s2idle trusted
-      key seal/unseal, /dev/hwrng entropy, touchid=absent, 0 apple_sep errors, Macintosh
-      HD reboot round trip'
+      + #3989 for J775D boot, merged 0bee6ee3351f): t6050-sep.dtsi with apple,no-biometric-sensor;
+      first-bind xART guard level 1 (0 refusals), warm-reboot restore (0 iBootSystemContainer
+      writes), cross-reboot and pre/post-s2idle trusted key seal/unseal, /dev/hwrng
+      entropy, touchid=absent, 0 apple_sep errors, Macintosh HD reboot round trip'
     state: working
   smc:
     aura: 1.0.0b19-56-g90b2157a
@@ -283,13 +275,11 @@ features:
     note: '27.2 sys / 27.2 stub: SME / SME2 / SME2p1 feature flags exposed in /proc/cpuinfo'
     state: working
   stub-272:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/linux/pull/2866
-    kernel: 207f9a9673d4
-    note: '27.2 sys / 27.2 stub (26B123): boots Linux 7.3.0 with G17D B1 GPU, media
-      engines, N1 Wi-Fi/BT, and 10 GbE active'
+    aura: 1.0.0b23.4-97081056c2dd
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
+    kernel: ec75a78e4884
+    note: 27.2 firmware verified on 7.4.0-aurora27 + Aura b23.4 test build 97081056c2dd
     state: working
   usb:
     aura: 1.0.0b19-56-g90b2157a
@@ -345,18 +335,17 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261207-wol.log
     kernel: f468a4bf4f28
     note: '27.2 stub: end0 (r8169 RTL8127A, Wake-on g / wolopts=0x20, PCIe PME on
-      0000:00:02.0) on main (+ #3989 for J775D boot): magic packet woke s2idle 37 s
-      before 60 s rtc1 fallback (rtc1 IRQ 0, PCIe PME IRQ 0->1, SSH back in 12.69 s);
-      post-wake 10 GbE link, NVMe direct read, and dEQP-VK.api.smoke 8/8 PASS'
+      0000:00:02.0) on main (+ #3989 for J775D boot): magic packet woke s2idle 37
+      s before 60 s rtc1 fallback (rtc1 IRQ 0, PCIe PME IRQ 0->1, SSH back in 12.69
+      s); post-wake 10 GbE link, NVMe direct read, and dEQP-VK.api.smoke 8/8 PASS'
     state: working
   wifi:
-    aura: 1.0.0b19-7bf44a63
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/linux/pull/2884
-    kernel: 9f5f6b766b08
-    note: '27.0/27.2 stub: apple_centauri_t6050 probes wlan0 (2.4/5/6 GHz channels),
-      full scans and live WPA3/SAE join with IPv6 traffic verified'
+    aura: 1.0.0b23.4-97081056c2dd
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
+    kernel: ec75a78e4884
+    note: '27.2 fw: Wi-Fi active across 3 starts on 7.4.0-aurora27 + Aura b23.4 test
+      build 97081056c2dd'
     state: working
   wifi-6ghz:
     aura: 1.0.0b19-7bf44a63
