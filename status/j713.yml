@@ -60,14 +60,12 @@ features:
       clean, 0 kbd_bad, 0 resync, 12 video nodes)'
     state: working
   boot:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: Fedora 45 GNOME Wayland Enforcing on 7.4.0-aurora29, 0 failed
+      units, 0 warnings, 0 GPU faults'
     state: working
   boot-attestation:
     date: '2026-12-25'
@@ -213,14 +211,12 @@ features:
       Kernel.Tainted=not-tainted, Fwupd.Plugins=not-tainted, Uefi.BootserviceVars=locked).'
     state: working
   display:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: GNOME Wayland 2560x1664 XR30 desktop picture PASS pre- and post-sleep
+      on 7.4.0-aurora29'
     state: working
   display-audio:
     aura: 1.0.0b19
@@ -255,24 +251,20 @@ features:
       GNOME + sway; fw-27 A007 no longer sent on Type-C'
     state: working
   gpu:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: Borealis git-2529224ca8 vulkaninfo, vkcube, Steam sign-in, Proton
+      D3D11/D3D12, vkQuake.exe + vkquake PASS on 7.4.0-aurora29, 0 GPU faults'
     state: working
   gpu-rt-mesh:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89 + Mesa 27.0.0-devel (git-ede6b1ff5d, Borealis):
-      Apple M4 (G16G B1) exposes VK_EXT_mesh_shader, VK_KHR_acceleration_structure,
-      VK_KHR_ray_query, VK_KHR_ray_tracing_pipeline.'
+    aura: 1.0.0b23.2-1-g831207e2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: vkquake on Apple M4 (G16G B1) with VK_KHR_ray_query + VK_KHR_acceleration_structure
+      PASS on 7.4.0-aurora29'
     state: working
   hdcp:
     aura: dev-8785b07e4bf4
@@ -381,14 +373,11 @@ features:
       clean, 0 kbd_bad, 0 resync, 12 video nodes)'
     state: working
   nvme:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: internal NVMe clean across 4-start 7.4.0-aurora29 cycle'
     state: working
   nvram:
     aura: 1.0.0b23.2
@@ -427,24 +416,19 @@ features:
       PASS.'
     state: working
   reboot:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: 4-start signed upgrade and way-back PASS on 7.4.0-aurora29'
     state: working
   s2idle:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: rtc1 25 s light sleep PASS (0->1, Wi-Fi back in 1 s, desktop
+      and muted speakers intact) on 7.4.0-aurora29'
     state: working
   scaler:
     aura: 1.0.0b23.2
@@ -516,14 +500,11 @@ features:
       during the 100% sequence. Both idle openings contained 960/960 zeros.
     state: partial
   stub-272:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: system firmware 27.2 (mBoot-20457.41.3), stub 27.2 on 7.4.0-aurora29
     state: working
   tb-display-tunnel:
     by: RyanTheTide
@@ -627,14 +608,11 @@ features:
       brcmfmac hot resume; suspend_stats 12/0, Enforcing, 0 failed.'
     state: working
   wifi:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: wld0 3/3 ping + DNS PASS pre- and post-sleep on 7.4.0-aurora29'
     state: working
   wifi-6ghz:
     aura: 1.0.0b23.2
