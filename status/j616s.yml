@@ -154,10 +154,11 @@ features:
     kernel: ec75a78e4884
     state: working
   deep-sleep:
-    aura: 1.0.0b23.1
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261225-aurora21-sweep-80625471.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   desktop-smooth:
     aura: 1.0.0b23.1
@@ -462,11 +463,11 @@ features:
     kernel: ec75a78e4884
     state: working
   sep:
-    aura: 1.0.0b23.1
-    by: RyanTheTide
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261229-aurora27-sweep-ec75a78e.md
-    kernel: ec75a78e4884
+    aura: 1.0.0b23.2-2-gf9939cd4
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   smc:
     aura: 1.0.0b23.1
