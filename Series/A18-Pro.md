@@ -10,7 +10,7 @@ Target pin (2027-01-01 release (7.4.0-aurora29 / v1.0.0b23.2)): kernel [`9a13b0f
 |---|---|
 | Boot to desktop (default cmdline) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md) |
 | On the 27.2 stub (stub + system firmware upgraded) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md) |
-| Internal display + brightness | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md) |
+| Internal display + brightness | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261229-aurora27-ec75a78e.md) |
 | External display (USB-C/TB/HDMI) | [⚠️](https://github.com/aurora-silicon/linux/issues/7093) |
 | Audio over HDMI / DisplayPort (incl. multichannel) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261214-edge-735485e6-msi-audio.md) |
 | HDCP 2.2 on external outputs (DRM Content Protection reaches Enabled; Type 1 where the sink supports it) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261214-hdcp-msi-735485e6.md) |
@@ -21,11 +21,11 @@ Target pin (2027-01-01 release (7.4.0-aurora29 / v1.0.0b23.2)): kernel [`9a13b0f
 | Microphones (HQ default, LP hidden) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md) |
 | Mic hardware disconnect on lid close (capture recovers on open) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md) |
 | Camera | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md) |
-| On-screen camera and microphone privacy indicator (GNOME) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md) |
+| On-screen camera and microphone privacy indicator (GNOME) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261229-aurora27-ec75a78e.md) |
 | Wi-Fi | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md) |
 | Wi-Fi 6 GHz band (Wi-Fi 6E / 7) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md) |
 | Bluetooth | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md) |
-| Keyboard, trackpad, Force Touch | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261223-neo-hands-on-7.3.0-87-and-7.4.md) |
+| Keyboard, trackpad, Force Touch | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261229-aurora27-ec75a78e.md) |
 | Touch ID, built-in sensor (enrol + unlock + sudo) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261223-neo-hands-on-7.3.0-87-and-7.4.md) |
 | Touch ID on an external Magic Keyboard with Touch ID | ⬜ |
 | Touch ID disabled while the lid is closed (clamshell; re-enabled on open) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md) |
@@ -42,7 +42,7 @@ Target pin (2027-01-01 release (7.4.0-aurora29 / v1.0.0b23.2)): kernel [`9a13b0f
 | CPU performance counters (perf on every core type) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md) |
 | Arm SME matrix unit (M4 / A18 Pro and later) | [⚠️](https://github.com/aurora-silicon/linux/pull/6775) |
 | Sleep (s2idle) + wake | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md) |
-| Deep sleep (SoC off) + wake | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md) |
+| Deep sleep (SoC off) + wake | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261229-aurora27-ec75a78e.md) |
 | Reboot, power off, watchdog | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261230-jan2-74-d3d58ce3.md) |
 | Boot NVRAM: set startup disk, reboot to macOS / recovery | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md) |
 | Internal NVMe storage (ANS): throughput, TRIM, flush across sleep | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261224-neo-headphones-disk-load.md) |
