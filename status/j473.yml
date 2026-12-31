@@ -98,10 +98,13 @@ features:
       p99 8.522 ms, 1000 reqs / 7.99 s), 0 DCP/GPU kernel warnings, Enforcing, FAILED=0'
     state: working
   device-security:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 'fwupdmgr security: UEFI bootservice variables Locked, IOMMU Enabled, Secure
+      Enclave driver Found, Linux kernel Untainted'
     state: working
   display-audio:
     aura: 1.0.0b23.2
@@ -203,15 +206,21 @@ features:
     state: na
   jpeg:
     aura: 1.0.0b23.2-2-gf9939cd4
+    by: Ryan Murray
     date: '2027-01-01'
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
     kernel: 9a13b0f009c1
+    note: Apple JPEG hw v4l2jpegenc (7213 B, PSNR 57.16 dB) + v4l2jpegdec (460800
+      B, PSNR 76.98 dB), 0 faults
     state: working
   nfc:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: apple-stockholm 3-08 NCI 1.0 controller (manufacturer 0x04, firmware 880102d2,
+      5 RF interfaces; parked off)
     state: working
   nvme:
     aura: 1.0.0b23.2-2-gf9939cd4
@@ -238,10 +247,13 @@ features:
     kernel: 9a13b0f009c1
     state: working
   prores:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: Apple ProRes hw prores_v4l2m2m nv16 encode (72491 B, PSNR 69.29 dB) + v4l2proresdec
+      (PSNR 69.29 dB), 0 faults
     state: working
   reboot:
     aura: 1.0.0b23.2-2-gf9939cd4
@@ -366,10 +378,13 @@ features:
       TB5 dock re-attached (hands, MORNING.md); 12-15 07adaadd sweep shows no TB device.'
     state: working
   video:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b233.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: AVD forced-hw v4l2slh264dec (56a4b79deaa8ca21) + v4l2slh265dec (f6a3c5198e5767bc)
+      bit-exact NV12 SHA-256, 0 AVD faults
     state: working
   video-enc:
     aura: 1.0.0b23.2-2-gf9939cd4
@@ -378,14 +393,13 @@ features:
     kernel: 9a13b0f009c1
     state: working
   wake-on-lan:
-    aura: 1.0.0b23.2
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261225-linux-7.4-aurora21-b232-lit-hdmi.md
-    kernel: 8062547142f4
-    note: '7.4.0-aurora21 (8062547142f4) + aura 1.0.0b23.2 (c4de841f) + U-Boot ge42101402032
-      lit HDMI-A-1 1920x1080@120: 2/2 boots (start + restart), 3/3 Mutter DPMS off/on,
-      3/3 rtc1 deep sleep + 2/2 WoL deep wake + 2/2 s2idle, card 8 HDMI audio, vkcube
-      wayland-0 + gpubench-vk PASS, 0 linux#8153 -110 timeouts, 0 splats'
+    aura: 1.0.0b23.2-2-gf9939cd4
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 'WoWLAN enabled (wake up on magic packet) and Ethernet Supports Wake-on:
+      g (Wake-on: g)'
     state: working
   wifi:
     aura: 1.0.0b23.2-2-gf9939cd4
