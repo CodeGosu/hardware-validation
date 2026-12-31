@@ -48,11 +48,12 @@ features:
     kernel: ec75a78e4884
     state: working
   boot:
-    aura: 1.0.0b23.1
-    by: RyanTheTide
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261229-aurora27-sweep-ec75a78e.md
-    kernel: ec75a78e4884
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: Debian GNOME Wayland on 7.4.0-aurora29, 0 failed units, 0 warnings,
+      0 GPU faults'
     state: working
   boot-attestation:
     aura: 1.0.0b23.3
@@ -176,11 +177,11 @@ features:
     kernel: ec75a78e4884
     state: working
   display:
-    aura: 1.0.0b23.1
-    by: RyanTheTide
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261229-aurora27-sweep-ec75a78e.md
-    kernel: ec75a78e4884
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: internal GNOME Wayland desktop active on 7.4.0-aurora29'
     state: working
   display-audio:
     aura: dev-b93a92cf49ae
@@ -218,18 +219,20 @@ features:
       12-15 BOARD-SYNC: Needs as many external monitors as Apple allows (hands).'
     state: untested
   gpu:
-    aura: 1.0.0b23.1
-    by: RyanTheTide
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261229-aurora27-sweep-ec75a78e.md
-    kernel: ec75a78e4884
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: 5 Vulkan + 5 OpenGL probes, FEX GL, Proton D3D11/D3D12 startcheck,
+      vkquake on Borealis git-2529224ca8, 0 GPU faults'
     state: working
   gpu-rt-mesh:
-    aura: 1.0.0b23.1
-    by: RyanTheTide
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261229-aurora27-sweep-ec75a78e.md
-    kernel: ec75a78e4884
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: vkquake 1.38.0 on Borealis git-2529224ca8 with ray queries PASS
+      on 7.4.0-aurora29, 0 GPU faults'
     state: working
   hdcp:
     aura: dev-8785b07e4bf4
@@ -366,11 +369,11 @@ features:
     kernel: ec75a78e4884
     state: working
   nvme:
-    aura: 1.0.0b23.1
-    by: RyanTheTide
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261229-aurora27-sweep-ec75a78e.md
-    kernel: ec75a78e4884
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: internal NVMe clean across 3-start 7.4.0-aurora29 cycle'
     state: working
   nvram:
     aura: 1.0.0b23.1
@@ -403,11 +406,11 @@ features:
       PASS (boot 1060fc4f, DMESG_MEDIA_FAULT=0, FAILED=0)
     state: working
   reboot:
-    aura: 1.0.0b23.1
-    by: RyanTheTide
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261229-aurora27-sweep-ec75a78e.md
-    kernel: ec75a78e4884
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: 3-start upgrade and rollback PASS on 7.4.0-aurora29'
     state: working
   refresh:
     aura: 1.0.0b23.1
@@ -417,10 +420,11 @@ features:
     kernel: ec75a78e4884
     state: working
   s2idle:
-    aura: 1.0.0b23.1
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261225-aurora21-sweep-80625471.md
-    kernel: 8062547142f4
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: rtc1 16 s light sleep PASS on 7.4.0-aurora29'
     state: working
   scaler:
     aura: 1.0.0b23.1
@@ -492,11 +496,11 @@ features:
       sweep −13.60/−22.04 dBFS, THD 1.27/0.71%, 0 full-scale samples.
     state: partial
   stub-272:
-    aura: 1.0.0b23.1
-    by: RyanTheTide
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261229-aurora27-sweep-ec75a78e.md
-    kernel: ec75a78e4884
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: system firmware 27.2 (mBoot-20457.41.3), stub 27.2 on 7.4.0-aurora29
     state: working
   tb-display-tunnel:
     by: FLEET-NOHANDS
@@ -611,11 +615,11 @@ features:
     kernel: 9d083f20f370
     state: working
   wifi:
-    aura: 1.0.0b23.1
-    by: RyanTheTide
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261229-aurora27-sweep-ec75a78e.md
-    kernel: ec75a78e4884
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 stub: Wi-Fi active on 7.4.0-aurora29'
     state: working
   wifi-6ghz:
     aura: 1.0.0b23.1
