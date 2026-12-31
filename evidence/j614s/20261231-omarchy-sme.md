@@ -74,8 +74,12 @@ RESULT: PASS
 
 The ZA context-switch check keeps ZA enabled across the sleep
 (`smstop sm`, 50 ms nanosleep, `smstart sm`) and reads the same 16x16 tile
-afterwards. No SIGILL or process crash occurred; the kernel log for the test
-window had no SME, SVE or trap faults and no kernel errors.
+afterwards. Two preliminary runs of the harness failed with SIGILL (exit 132)
+because the first harness called libc `nanosleep` while `PSTATE.SM=1`; libc is
+not streaming-compatible. That was a harness bug, not a kernel or hardware
+fault. The final harness stops streaming mode around the sleep while leaving
+ZA enabled; its three runs had no SIGILL or crash, and the kernel log for the
+test window had no SME, SVE or trap faults and no kernel errors.
 
 ## Scope
 
