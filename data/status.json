@@ -18739,11 +18739,12 @@
     "ane": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#ane",
-     "date": "2026-12-29",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261229-aurora27-ec75a78e.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261229-aurora27-ec75a78e.md",
-     "kernel": "ec75a78e4884",
-     "aura": "1.0.0b23.2",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20270101-aurora29-sweep-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20270101-aurora29-sweep-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "H17 ABI v3 /dev/accel/accel0: clean-room 16384-lane FP16 add128 5/5 bit-exact (0 ULP, sha256=b6f99eab38c18036), 0 ANE faults",
      "matches_pin": false
     },
     "video": {
@@ -18799,11 +18800,12 @@
     "scaler": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#scaler",
-     "date": "2026-12-25",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261225-aurora21-full-sweep-80625471.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261225-aurora21-full-sweep-80625471.md",
-     "kernel": "80625471",
-     "aura": "1.0.0b23.3",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20270101-aurora29-sweep-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20270101-aurora29-sweep-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.2-2-gf9939cd4",
+     "note": "Apple scaler v4l2convert 640x384->384x256 NV12 (5 frames, Y-PSNR 41.48 dB vs bilinear ref), 0 scaler faults",
      "matches_pin": false
     },
     "usb": {
