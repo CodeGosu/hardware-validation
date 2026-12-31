@@ -45,13 +45,12 @@ features:
     note: /sys/class/bluetooth/hci0 present pre- and post-sleep.
     state: working
   boot:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'Packaged F45 7.3.0-73 (rtb-1 b06c27f1) + aura 1.0.0b23 + U-Boot 2b7cca5bb0c8
-      one-shot trial boot 5b9d0c2c PASS: Enforcing, 0 failed units, 0 severe faults
-      across 1,128 kernel journal lines, apfs.ko signed load/unload OK.'
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261228-aurora22-debian-firststart.md
+    kernel: de3d42b76e4f
+    note: '2026-12-28, 27.2 stub: Debian 7.4.0-aurora22 clean first start, state running,
+      0 failed units'
     state: working
   boot-attestation:
     aura: 1.0.0b23.2
@@ -308,11 +307,11 @@ features:
     note: 'apple-dcp 231c00000.dcp: Detected display with notch of 64 pixel (shown).'
     state: working
   nvme:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: APPLE SSD AP0256Z (233.8G), 4 MiB dd conv=fsync + sha256sum read-back match.
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261228-aurora22-debian-firststart.md
+    kernel: de3d42b76e4f
+    note: '2026-12-28, 27.2 stub: APPLE SSD AP0256Z mounted cleanly on 7.4.0-aurora22'
     state: working
   nvram:
     aura: 1.0.0b23
@@ -388,13 +387,12 @@ features:
     note: 6 AOP IIO sensor devices present under /sys/bus/iio/devices/.
     state: working
   sep:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple_sep 25e400000.sep ready in 621 ms (12 endpoints, key store open, 1
-      enrolled Touch ID identity restored); /dev/sep-{attest,bio,bio-rearm,key,pnon},
-      diag=chosen, 32 B /dev/hwrng read OK.
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261228-aurora22-debian-firststart.md
+    kernel: de3d42b76e4f
+    note: '2026-12-28, 27.2 stub: apple_sep ready in 1022 ms, 12 endpoints, key store
+      open on 7.4.0-aurora22'
     state: working
   smc:
     aura: 1.0.0b23
@@ -414,12 +412,11 @@ features:
       confirmed clean (0 frames over capacity).
     state: working
   stub-272:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: OS/system firmware 27.2/27.2, Stage 1 1.0.0b20-179-gb8c198bd, Stage 2 aura
-      1.0.0b23 + U-Boot 2026.07-g2b7cca5bb0c8 + t8112-j413-fw27.dtb.
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261228-aurora22-debian-firststart.md
+    kernel: de3d42b76e4f
+    note: '2026-12-28: system-fw-version 27.2, os-fw-version 27.2, mBoot-20457.41.3'
     state: working
   tb-display-tunnel:
     by: FLEET-NOHANDS
@@ -523,9 +520,10 @@ features:
       backstop), wifibt wake record, brcmfmac hot resume (saved 07adaadd).
     state: working
   wifi:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: wld0 UP pre- and post-sleep; passive scan observed 16 BSS entries.
+    aura: 1.0.0b23.2-2-gf9939cd4
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261228-aurora22-debian-firststart.md
+    kernel: de3d42b76e4f
+    note: '2026-12-28, 27.2 stub: wld0 UP with IPv4/IPv6, DNS resolution, and NTP
+      sync on 7.4.0-aurora22'
     state: working
