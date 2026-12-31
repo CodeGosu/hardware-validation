@@ -516,18 +516,20 @@ features:
       curve): https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261214-obonhector-12c16g-default-install.md#smc-fans-and-thermals'
     state: working
   sme:
-    aura: 1.0.0b23.2
-    by: halfdane
-    date: '2026-12-27'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#arm-sme
-    issue: https://github.com/aurora-silicon/linux/pull/6775
-    kernel: 1ce5def3908e
-    note: 'Stub 27.2, NixOS. Off by default on this kernel (no sme in /proc/cpuinfo,
-      AT_HWCAP2 SME/SME2 clear, SYS_ID_AA64PFR1_EL1[27:24] forced to 0; the older
-      receipt on 84734bd09c79 had it on). With id_aa64pfr1.sme=2 on the command line:
-      sme and sme2 in cpuinfo and HWCAP2, SVL 64 bytes, smstart/rdsvl/zero za/smstop
-      test program exit 0, no crash in a desktop session.'
-    state: partial
+    aura: 1.0.0b21-gb31fa7f6
+    by: CodeGosu
+    date: '2026-12-31'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261231-omarchy-sme.md
+    kernel: 851f20b4675b
+    note: 'Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. Default boot still masks
+      SME (SYS_ID_AA64PFR1_EL1[27:24] forced to 0; AT_HWCAP2 0x3a6181). Opt-in id_aa64pfr1.sme=2
+      after reboot: dmesg SME2, min/max/default VL 64 B; /proc/cpuinfo sme/sme2; AT_HWCAP
+      SVE=0, AT_HWCAP2 0x1a03fba6181 SME=1 SME2=1 SME2P1=1. clang 23.1.7 -march=armv8-a+sme+sme2
+      test: rdsvl=64; single fmopa 1000x16x16 256000 elems vs fmaf 0 mismatches; 2x
+      accum fmopa non-dyadic 0 mismatches; ZA context-switch across 50 ms sleep 256/256
+      exact; SME2 zero {zt0}; SVCR=0 after smstop; three runs incl. cpu0/cpu11 PASS;
+      0 kernel faults.'
+    state: working
   speakers:
     aura: 1.0.0b23.2
     by: halfdane
