@@ -14140,12 +14140,12 @@
     "ane": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j713.md#ane",
-     "date": "2026-12-25",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md",
-     "kernel": "06fe9961",
-     "aura": "1.0.0b23.3",
-     "note": "Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032: aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep clean, 0 kbd_bad, 0 resync, 12 video nodes)",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.2-1-g831207e2",
+     "note": "H16 ABI v3 /dev/accel/accel0: clean-room 16384-lane FP16 add128 5/5 bit-exact (0 ULP, sha256=b6f99eab38c18036), 0 ANE faults",
      "matches_pin": false
     },
     "video": {
@@ -14156,17 +14156,18 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md",
      "kernel": "9a13b0f009c1",
      "aura": "1.0.0b23.2-1-g831207e2",
+     "note": "AVD forced-hw v4l2slh264dec (56a4b79deaa8ca21) + v4l2slh265dec (f6a3c5198e5767bc) bit-exact NV12 SHA-256, 0 AVD faults",
      "matches_pin": false
     },
     "av1": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j713.md#av1",
-     "date": "2026-12-25",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md",
-     "kernel": "97e6863748ac",
-     "aura": "1.0.0b23.2",
-     "note": "Saved Fedora 45 7.3.0-89: avd stateless AV1 HW decode (v4l2slav1dec) bit-exact I420 MD5 vs ffmpeg sw (abed2827e765).",
+     "date": "2027-01-01",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md",
+     "kernel": "9a13b0f009c1",
+     "aura": "1.0.0b23.2-1-g831207e2",
+     "note": "AVD forced-hw v4l2slav1dec bit-exact NV12 SHA-256 (140df307d0ddd902, 2211840 B), 0 AVD faults",
      "matches_pin": false
     },
     "video-enc": {
@@ -14187,6 +14188,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md",
      "kernel": "9a13b0f009c1",
      "aura": "1.0.0b23.2-1-g831207e2",
+     "note": "Apple JPEG hw v4l2jpegenc (7213 B, PSNR 57.16 dB) + v4l2jpegdec (460800 B, PSNR 76.98 dB), 0 faults",
      "matches_pin": false
     },
     "prores": {
@@ -14197,6 +14199,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md",
      "kernel": "9a13b0f009c1",
      "aura": "1.0.0b23.2-1-g831207e2",
+     "note": "Apple ProRes hw prores_v4l2m2m nv16 encode (72491 B, PSNR 69.29 dB) + v4l2proresdec (PSNR 69.29 dB), 0 faults",
      "matches_pin": false
     },
     "scaler": {
@@ -14207,6 +14210,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md",
      "kernel": "9a13b0f009c1",
      "aura": "1.0.0b23.2-1-g831207e2",
+     "note": "Apple scaler hw v4l2convert 640x384->384x256 NV12 (737280 B, PSNR 43.67 dB vs bilinear ref), 0 faults",
      "matches_pin": false
     },
     "usb": {
