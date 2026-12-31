@@ -9,12 +9,11 @@ features:
       fails=0 (d204a71ab8e044be, p50 3664 us) and 2-client pair 2x10/10 bit-identical.'
     state: working
   battery:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: macsmc-battery 100% Full; charge_control_end_threshold round-trip 100->80->100
-      PASS.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   bench-cpu:
     aura: 1.0.0b23
@@ -33,11 +32,11 @@ features:
       on G13S C0, 0 faults; summary https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
     state: working
   bluetooth:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'hci_bcm4377 bound and Powered: yes after deep wake.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   boot:
     aura: 1.0.0b23.1-1-g839d6986
@@ -106,34 +105,32 @@ features:
       unit. Needs visible GNOME camera and microphone indicators on an intact panel.
     state: untested
   cpu-info:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 10 CPUs (2 Icestorm + 8 Firestorm, Apple M1 Pro T6000); SME/SVE absent as
-      expected.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   cpufreq:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'apple-cpufreq: policy0 600-2064 MHz, policy2/policy6 600-3228 MHz.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   cpuidle:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple_idle state0 (157522->157528) and state1 (152617->152768) active.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   crypto-aes:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 12 Apple/AES-CE crypto drivers; AF_ALG cbc(aes) and xts(aes) round-trip
-      PASS.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   deep-sleep:
     aura: 1.0.0b23.1-1-g839d6986
@@ -151,12 +148,11 @@ features:
       2026-12-21). Needs a lit display (hands).'
     state: untested
   device-security:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'fwupdmgr security --force --json: 18 attrs (17 distinct HSI IDs; Iommu=enabled,
-      Apple.Sep=found, Apple.Stage1Manifest=found).'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   display:
     by: RyanTheTide
@@ -252,14 +248,11 @@ features:
       (>150 ohm) plugged in for Jack Impedance readout and 1.25/3 V RMS characterization'
     state: untested
   input:
-    aura: dev-8785b07e4bf4
-    by: RyanTheTide
-    date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md#after-the-restart
-    kernel: 07adaadd88ab
-    note: '27.2 saved Fedora after restart. SPI3 keyboard, trackpad and Force Click
-      registered with the rebuilt image after Fedora #962. Firmware still controls
-      clicks. No override. SPI4 panel probe still failed. No physical input test.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   jpeg:
     aura: 1.0.0b23
@@ -270,18 +263,18 @@ features:
       dB) 640x480 NV12 PASS.
     state: working
   kbd-backlight:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: kbd_backlight max_brightness=255, round-trip 77->1->77 PASS.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   magsafe:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: macsmc-ac online=1, macsmc-battery 100% Full.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   mic-lid-disconnect:
     aura: 1.0.0b23
@@ -301,11 +294,11 @@ features:
       blocked by headless capture privacy (no display, -19). Prior measurement retained.'
     state: working
   nfc:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple-stockholm 5-0c SPMI driver bound.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   notch:
     by: RyanTheTide
@@ -322,18 +315,18 @@ features:
       and return'
     state: working
   nvram:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: mtd nvram present; aurora-nvram read listed 42 variables (read-only).
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   perf-pmu:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'perf stat apple_firestorm_pmu: 1,175,213 cycles, 1,317,573 instructions.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   power-profiles:
     aura: 1.0.0b23
@@ -402,28 +395,25 @@ features:
       kept partial pending M1 aaBlob policy (matching j274/j313).
     state: partial
   sensors-aop:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 6/6 IIO AOP sensors readable (las, als-temp, als, accel, gyro, devmotion6).
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   sep:
-    aura: 1.0.0b23
-    by: RyanTheTide
-    date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-79.md
-    kernel: 5d87fa79150ac61d161df0f5e2408d04d9a296c8
-    note: 27.2. SEP ready in 619 ms with 12 endpoints and an open key store. Enrolled
-      identities restored. After deep wake the apple-sep hardware RNG returned 32
-      bytes.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   smc:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple-pmu-rtc (rtc1) and 14 hwmon devices active.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   speakers:
     aura: 1.0.0b23.1-1-g839d6986
@@ -450,11 +440,11 @@ features:
       a TB dock/eGPU passthrough monitor (hands)
     state: untested
   tb-p2p:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: thunderbolt0 UP,LOWER_UP over USB4/TB link 0-1 across 3 TB4 domains.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   touchid-external:
     by: RyanTheTide
@@ -481,18 +471,18 @@ features:
     note: Inhibited uinput SW_LID 0->1->0 toggled fprintd GetDevices 1->0->1.
     state: working
   usb:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 3/3 dwc3-apple controllers, 4 Type-C ports, and 3 TB4 root domains bound.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   usb-pd:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 4 Type-C ports and 4 tps6598x controllers bound.
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   usb4-pcie:
     by: RyanTheTide
