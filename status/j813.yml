@@ -369,21 +369,16 @@ features:
       0 faults.
     state: working
   reboot:
-    aura: 1.0.0b21-g500e5111
-    by: sithglan
-    date: '2026-12-16'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j813/20261216-rtb1-90175092-suite.log
-    kernel: 9017509234a5
-    note: 'RTB-1 9017509234a5: clean one-shot grub-reboot into RTB-1 and clean reboot
-      back to stock.'
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j813/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 fw: one-shot 7.4.0-aurora29 boot and clean return to installed kernel'
     state: working
   s2idle:
-    aura: 1.0.0b19
-    by: itspollo
-    date: '2026-12-07'
-    evidence: https://github.com/aurora-silicon/omarchy-aurora/issues/30#issuecomment-7457713241
-    kernel: f5f6446c02653b0458d25d8f89b6d3977944c492
-    note: Suspend and resume work cleanly with audio on -56.
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j813/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 fw: 7.4.0-aurora29 light sleep PASS with Wi-Fi recovery and 0 warnings'
     state: working
   scaler:
     aura: 1.0.0b23.2
@@ -456,11 +451,10 @@ features:
       devices and PipeWire sinks (j813.miraeq, sgv2.voicing.j813) present.
     state: working
   stub-272:
-    by: sithglan
-    date: '2026-12-05'
-    evidence: https://github.com/aurora-silicon/aurora-installer/pull/193
-    note: Live OS stub and system firmware both 27.2 (26B123). Debian minimal booted
-      from internal NVMe with 0 failed units on kernel 7.3.0-1-aurora.
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j813/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 27.2 firmware verified on 7.4.0-aurora29
     state: working
   tb-p2p:
     aura: 1.0.0b20
@@ -541,14 +535,11 @@ features:
       frame 0 bit-identical across sw/vaapi/avd), hevc_vaapi (50.02 dB PSNR); 0 faults.'
     state: working
   wifi:
-    aura: 1.0.0b23.2
-    by: EmilyTsum
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j813/20261225-ea9febb1-validation-sweep.md
-    kernel: ea9febb17d1c
-    note: apple_centauri wlp1s0f0 (fw Rev 93.1.7 PrxB1 dF=0) linked on 5 GHz (5320
-      MHz, 160 MHz width, -41 dBm, HE-MCS 11 NSS 2, rx 2402.0 / tx 2401.9 MBit/s);
-      6 GHz verified separately.
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j813/20270101-aurora29-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: '27.2 fw: 7.4.0-aurora29 DL 626 Mbps, UL 399 Mbps, bidir 572 Mbps, idle
+      ping 3.2 ms, Wi-Fi off/on PASS (linux#9291)'
     state: working
   wifi-6ghz:
     aura: 1.0.0b23.2
