@@ -20,14 +20,11 @@ features:
       I420 MD5 vs ffmpeg sw (abed2827e765).'
     state: working
   battery:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   bench-cpu:
     aura: 1.0.0b23.2
@@ -50,14 +47,11 @@ features:
       0 GPU faults.'
     state: working
   bluetooth:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   boot:
     aura: 1.0.0b23.2-1-g831207e2
@@ -114,23 +108,18 @@ features:
       frames. Visual LED proof from the earlier linked run only.
     state: working
   camera:
-    aura: 1.0.0b23
-    by: RyanTheTide
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261218-b1-func-b06c27f1.md
-    kernel: b06c27f1b913
-    note: V4L2 NV12 capture on apple-isp PASS 20/20 frames each across /dev/video0
-      3040x2880, /dev/video1 Desk View 1920x1440, and /dev/video0 1920x1080 (boot
-      9c5c7f25, 0 faults).
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   capture-privacy-overlay:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: /sys/class/drm/card1-eDP-1/capture_indicator
-      live (off 0 0 0 0 none when idle).'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   center-stage:
     aura: dev-8785b07e4bf4
@@ -144,40 +133,32 @@ features:
       camera.
     state: partial
   cpu-info:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: lscpu 10 cores online (Apple M4 T8132, 4 P-cores
-      4.464 GHz + 6 E-cores 2.892 GHz).'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   cpufreq:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: apple-cpufreq active on policy0 (912-4464 MHz)
-      and policy1 (900-2892 MHz).'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   cpuidle:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: apple_idle active with 2 WFI idle states (state0/state1
-      residency active).'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   crypto-aes:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: apple-sio AES rev 5 (priority 150) AF_ALG 4096
-      B ECB/CBC/CTR encrypt byte-identical to OpenSSL.'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   deep-sleep:
     aura: 1.0.0b23.3
@@ -202,14 +183,11 @@ features:
       until opaque-X A352 0x4f is enabled on M1-M4 panels (tracked in linux#7914).'
     state: partial
   device-security:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89 + fwupd 2.1.10-1.fc45.aurora6: 17 distinct HSI
-      SecurityAttributes (Iommu=enabled, Apple.Sep=found, Apple.Stage1Manifest=found,
-      Kernel.Tainted=not-tainted, Fwupd.Plugins=not-tainted, Uefi.BootserviceVars=locked).'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   display:
     aura: 1.0.0b23.2-1-g831207e2
@@ -298,38 +276,32 @@ features:
       (>150 ohm) plugged in for Jack Impedance readout and 1.25/3 V RMS characterization'
     state: untested
   input:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   jpeg:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: apple-jpeg 640x480 NV12->JPEG encode (19927 B,
-      PSNR 39.50 dB) and apple-jpeg-dec decode (460800 B, PSNR 72.53 dB) PASS.'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   kbd-backlight:
-    aura: 1.0.0b23.2
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: /sys/class/leds/kbd_backlight sysfs online (0/255).'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   magsafe:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: macsmc-ac online=1, macsmc-battery 100% Full.'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   mic-lid-disconnect:
     aura: 1.0.0b23
@@ -341,37 +313,25 @@ features:
       PipeWire sgv2.mic.j713 (11 -> 0 -> 11).
     state: working
   mics:
-    aura: dev-8785b07e4bf4
-    by: RyanTheTide
-    date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261221-hwv-airs.md
-    issue: https://github.com/aurora-silicon/speakerguardd/issues/430
-    kernel: 07adaadd88ab
-    note: '27.2, saved SGV2 0.82. 48 kHz built-in capture, 50% sweep clean. The 100%
-      saturation is in the recording chain: the processed source sgv2.mic.j713 applies
-      the board graph''s fixed pre-DSP boost (linear, >10 dB from 300 Hz to 11 kHz
-      in an offline render) and has no limiter, so the s16 take clips while the raw
-      array has headroom. Not a mixer or gain-range bug. Repeat at 100% on sgv2.mic.raw.j713
-      (or f32) in an audio window.'
-    state: partial
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    state: working
   nfc:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: apple-stockholm 2-09 NCI 1.0 controller (manufacturer
-      0x04, firmware 41010160; parked off).'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   notch:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   nvme:
     aura: 1.0.0b23.2-1-g831207e2
@@ -381,22 +341,18 @@ features:
     note: '27.2 stub: internal NVMe clean across 4-start 7.4.0-aurora29 cycle'
     state: working
   nvram:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: mtd3 nvram (1 MiB) present alongside aura_stage1.log,
-      aura_stage2.log, adt.'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   perf-pmu:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: apple_t8132_pmu + apple_mcc registered; perf
-      stat cycles/instructions PASS on both P-core (CPU0) and E-core (CPU6).'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   power-profiles:
     aura: 1.0.0b23.2
@@ -407,14 +363,11 @@ features:
     note: 'Saved Fedora 45 7.3.0-89: tuned-adm active balanced on saved default install.'
     state: working
   prores:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: apple-prores-decode 640x480 PRES->NV16 (PSNR
-      64.63 dB) and ffmpeg prores_v4l2m2m 1080p30 HQ encode (11530696 B, decode rc=0)
-      PASS.'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   reboot:
     aura: 1.0.0b23.2-1-g831207e2
@@ -425,20 +378,17 @@ features:
     state: working
   s2idle:
     aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-9a13b0f0.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
     kernel: 9a13b0f009c1
-    note: '27.2 stub: rtc1 25 s light sleep PASS (0->1, Wi-Fi back in 1 s, desktop
-      and muted speakers intact) on 7.4.0-aurora29'
     state: working
   scaler:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: apple-scaler v4l2convert 30f NV12 640x360->384x216
-      (3732480 B, PSNR 39.04 dB vs bilinear) PASS.'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   secure-boot:
     aura: 1.0.0b23.3
@@ -453,33 +403,25 @@ features:
       Stage 1/release keys remain tracked in aurora-platform#57.
     state: working
   sensors-aop:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: 6 AOP IIO sensors online (als, als-temp, accel,
-      devmotion6, gyro, las).'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   sep:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   smc:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   sme:
     aura: 1.0.0b23.2
@@ -532,13 +474,11 @@ features:
       ID driver tracked in https://github.com/aurora-silicon/linux/issues/4426.
     state: untested
   touchid-internal:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: fprintd Device/0 online; retains hands-on verify-match
-      receipt evidence/j713/20261206-touchid.log.'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   touchid-lid-disable:
     aura: 1.0.0b23
@@ -550,24 +490,18 @@ features:
       fprintd (Device/0 -> ao 0 -> Device/1).
     state: working
   usb:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: both dwc3-apple controllers (402280000.usb, 40a280000.usb)
-      bound with DT dr_mode=otg, role-switch-default-mode=host, usb-role-switch=yes;
-      retains transfer receipt evidence/j713/20261214-edge-735485e6-usb-host-device.md.'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   usb-pd:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   usb4-pcie:
     by: FLEET-NOHANDS
@@ -581,32 +515,25 @@ features:
       (EG02 on the J473 tonight).'
     state: working
   video:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-linux-7.4-aurora19-b233.md
-    kernel: 06fe9961
-    note: 'Signed 7.4.0-aurora19 (06fe9961) + aura 1.0.0b23.3 + uboot ge42101402032:
-      aurora19-short (SEC9 PASS, 5/5 deep, 1/1 s2idle, 4/4 GPU-across-sleep, 2/2 600f
-      bit-exact AVD decode, NVMe 2.1 GB/s, 0 splats) + aurora19-quick (20/20 deep
-      clean, 0 kbd_bad, 0 resync, 12 video nodes)'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   video-enc:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: apple-ave 640x360 30f HW encode PASS: v4l2h264enc
-      (431118 B, PSNR 55.45 dB) and v4l2h265enc (435994 B, PSNR 66.60 dB).'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   wake-on-lan:
-    aura: dev-8785b07e4bf4
-    date: '2026-12-15'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261215-edge-07adaadd-wowl-privacy-aop.md
-    kernel: 07adaadd88ab
-    note: 'Promoted EDGE 07adaadd88ab (boot 5872d247, fw 27.2, #6046): 20s RTC control
-      + 2/2 magic-packet deep-sleep wakes via SMC.OutboxNotEmpty (MBSW wifibt) with
-      brcmfmac hot resume; suspend_stats 12/0, Enforcing, 0 failed.'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
   wifi:
     aura: 1.0.0b23.2-1-g831207e2
@@ -616,11 +543,9 @@ features:
     note: '27.2 stub: wld0 3/3 ping + DNS PASS pre- and post-sleep on 7.4.0-aurora29'
     state: working
   wifi-6ghz:
-    aura: 1.0.0b23.2
-    by: RyanTheTide
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261225-saved-f45-7.3.0-89-func.md
-    kernel: 97e6863748ac
-    note: 'Saved Fedora 45 7.3.0-89: iw list exposes 56 6 GHz channels; retains 5975
-      MHz WPA3-SAE join receipt evidence/j713/20261206-wifi-6ghz.log.'
+    aura: 1.0.0b23.2-1-g831207e2
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
     state: working
