@@ -5158,6 +5158,15 @@
         "src": "https://github.com/aurora-silicon/linux/pull/7190"
        }
       ]
+     },
+     "ssd-ap0256z": {
+      "seen": [
+       {
+        "who": "outside tester",
+        "read": "January 2027",
+        "src": "https://github.com/aurora-silicon/linux/pull/8229#issuecomment-8271864060"
+       }
+      ]
      }
     },
     "nand_flash": {
