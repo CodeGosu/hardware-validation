@@ -52,14 +52,14 @@ Every feature the board tracks, and which series it applies to. A series only sh
 | <a id="cpufreq"></a>CPU frequency scaling (all clusters reach max, idle down) | `cpufreq` | 5/11 | 4/12 | 4/12 | 7/12 | 12/14 | 2/3 | 1/1 |  |
 | <a id="cpuidle"></a>CPU idle states (deep idle, residency) | `cpuidle` | 5/11 | 4/12 | 5/12 | 6/12 | 10/14 | 2/3 | 1/1 |  |
 | <a id="perf-pmu"></a>CPU performance counters (perf on every core type) | `perf-pmu` | 5/11 | 4/12 | 4/12 | 7/12 | 11/14 | 2/3 | 1/1 |  |
-| <a id="sme"></a>Arm SME matrix unit (M4 / A18 Pro and later) (only j616s, j713, j604, j715, j773g, j623, j624, j614s, j773s, j614c, j616c, j575c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, j873s, j775c, j775d, k114c, k116s, k116c, j804, j873g, j833ct, j700) | `sme` |  |  |  | 3/12 | 7/14 | 1/3 | 0/1 |  |
+| <a id="sme"></a>Arm SME matrix unit (M4 / A18 Pro and later) (only j616s, j713, j604, j715, j773g, j623, j624, j614s, j773s, j614c, j616c, j575c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, j873s, j775c, j775d, k114c, k116s, k116c, j804, j873g, j833ct, j700) | `sme` |  |  |  | 4/12 | 7/14 | 1/3 | 0/1 |  |
 | <a id="mte"></a>Memory tagging (EMTE / Memory Integrity Enforcement, M5 and later) (only k114s, j813, j815, j704, j714s, j714c, j716s, j716c, j873s, j775c, j775d, k114c, k116s, k116c, j804, j873g, j833ct) | `mte` |  |  |  |  | 8/14 | 2/3 |  |  |
 | <a id="s2idle"></a>Sleep (s2idle) + wake | `s2idle` | 5/11 | 4/12 | 5/12 | 6/12 | 11/14 | 2/3 | 1/1 |  |
 | <a id="deep-sleep"></a>Deep sleep (SoC off) + wake | `deep-sleep` | 4/11 | 3/12 | 3/12 | 4/12 | 5/14 | 1/3 | 1/1 |  |
 | <a id="reboot"></a>Reboot, power off, watchdog | `reboot` | 4/11 | 3/12 | 3/12 | 6/12 | 9/14 | 1/3 | 1/1 |  |
 | <a id="nvram"></a>Boot NVRAM: set startup disk, reboot to macOS / recovery | `nvram` | 4/11 | 2/12 | 2/12 | 5/12 | 9/14 | 1/3 | 1/1 |  |
 | <a id="nvme"></a>Internal NVMe storage (ANS): throughput, TRIM, flush across sleep | `nvme` | 4/11 | 4/12 | 4/12 | 6/12 | 11/14 | 2/3 | 1/1 |  |
-| <a id="ane"></a>Neural Engine | `ane` | 5/11 | 3/12 | 4/12 | 6/12 | 9/14 | 1/3 | 1/1 |  |
+| <a id="ane"></a>Neural Engine | `ane` | 5/11 | 3/12 | 4/12 | 7/12 | 9/14 | 1/3 | 1/1 |  |
 | <a id="video"></a>Video decode (AVD: H.264/HEVC/VP9; AV1 on its own row) | `video` | 5/11 | 4/12 | 4/12 | 7/12 | 11/14 | 2/3 | 1/1 |  |
 | <a id="av1"></a>AV1 hardware decode (M3 / A18 Pro and later) (only j613, j615, j504, j433, j434, j514s, j516s, j514c, j516c, j514m, j516m, j575d, j616s, j713, j604, j715, j773g, j623, j624, j614s, j773s, j614c, j616c, j575c, k114s, j813, j815, j704, j714s, j714c, j716s, j716c, j873s, j775c, j775d, k114c, k116s, k116c, j804, j873g, j833ct, j700) | `av1` |  |  | 4/12 | 7/12 | 10/14 | 2/3 | 0/1 |  |
 | <a id="video-enc"></a>Video encode (AVE: H.264/HEVC) + MCTF pre-filter | `video-enc` | 3/11 | 3/12 | 3/12 | 7/12 | 9/14 | 2/3 | 1/1 |  |

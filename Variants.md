@@ -6,7 +6,7 @@ Every version of every Apple silicon Mac: 43 chip variants in 65 models, 101 ver
 
 ✅ started · ⚠️ ran, start only partly shown · ❔ the model has started, but nobody recorded which version · ⬜ no start recorded, which doesn't mean it can't work.
 
-So far: 44 ✅, 12 ⚠️, 18 ❔, 27 ⬜. **Do you have one of the ❔ or ⬜?** [Tell us](CONTRIBUTING.md), one start is enough.
+So far: 45 ✅, 12 ⚠️, 18 ❔, 26 ⬜. **Do you have one of the ❔ or ⬜?** [Tell us](CONTRIBUTING.md), one start is enough.
 
 Search it: `tools/ledger find A3404`, `tools/ledger variants j700`, `tools/ledger filter --soc T6050 --never-run` ([how to](CONTRIBUTING.md#chips-variants-and-parts)). For scripts: [`data/ledger.json`](data/ledger.json).
 
@@ -132,7 +132,7 @@ T6030 · 3 nm · G15S GPU · 1 video encode and 1 ProRes engine · [more](Chips.
 | CPU cores | GPU cores | Mac | Memory | Bandwidth | Storage | Options | Start |
 |---|---|---|---|---|---|---|---|
 | 11 (5P+6E) | 14 | [MacBook Pro (14-inch, M3 Pro, Nov 2023)](Boards/j514s.md#versions-of-this-mac) `j514s` | 18, 36 GB | 150 GB/s | 512 GB, 1, 2, 4 TB |  | ✅ [started (outside tester, kernel `f5f6446c0265`)](evidence/j514s/20261206-debian-7.3.0-9-with-sleep.log) |
-| 12 (6P+6E) | 18 | [MacBook Pro (14-inch, M3 Pro, Nov 2023)](Boards/j514s.md#versions-of-this-mac) `j514s` | 18, 36 GB | 150 GB/s | 512 GB, 1, 2, 4 TB |  | ⬜ no start recorded |
+| 12 (6P+6E) | 18 | [MacBook Pro (14-inch, M3 Pro, Nov 2023)](Boards/j514s.md#versions-of-this-mac) `j514s` | 18, 36 GB | 150 GB/s | 512 GB, 1, 2, 4 TB |  | ✅ [started (outside tester, kernel `79c84a7`)](evidence/j514s/20261231-fedora45-79c84a7-boot.md) |
 | 12 (6P+6E) | 18 | [MacBook Pro (16-inch, M3 Pro, Nov 2023)](Boards/j516s.md#versions-of-this-mac) `j516s` | 18, 36 GB | 150 GB/s | 512 GB, 1, 2, 4 TB |  | ✅ [started (kernel `c0afbd055f33`)](Boards/j516s.md#validation) |
 
 ### M3 Max (14-core CPU)

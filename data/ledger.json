@@ -3809,7 +3809,11 @@
      "bandwidth_gbs": [150],
      "source": "https://support.apple.com/en-us/117736",
      "start": {
-      "state": "untested"
+      "state": "working",
+      "who": "outside tester",
+      "kernel": "79c84a7",
+      "src": "evidence/j514s/20261231-fedora45-79c84a7-boot.md",
+      "note": "12 CPUs online and 18 GPU cores (Aurora DRM masks 0x1ff and 0x1ff)"
      }
     }
    ],

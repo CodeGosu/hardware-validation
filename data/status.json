@@ -15995,14 +15995,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 55,
-    "partial": 5,
+    "working": 57,
+    "partial": 4,
     "broken": 0,
-    "untested": 15,
+    "untested": 14,
     "na": 0,
     "applicable": 75,
     "working_on_pin": 0,
-    "stale_working": 55
+    "stale_working": 57
    },
    "features": {
     "boot": {
@@ -16380,15 +16380,14 @@
      "matches_pin": false
     },
     "sme": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#sme",
-     "date": "2026-12-27",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#arm-sme",
-     "issue": "https://github.com/aurora-silicon/linux/pull/6775",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261227-halfdane-nixos-sleep-bench.md#arm-sme",
-     "kernel": "1ce5def3908e",
-     "aura": "1.0.0b23.2",
-     "note": "Stub 27.2, NixOS. Off by default on this kernel (no sme in /proc/cpuinfo, AT_HWCAP2 SME/SME2 clear, SYS_ID_AA64PFR1_EL1[27:24] forced to 0; the older receipt on 84734bd09c79 had it on). With id_aa64pfr1.sme=2 on the command line: sme and sme2 in cpuinfo and HWCAP2, SVL 64 bytes, smstart/rdsvl/zero za/smstop test program exit 0, no crash in a desktop session.",
+     "date": "2026-12-31",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261231-omarchy-sme.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261231-omarchy-sme.md",
+     "kernel": "851f20b4675b",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. Default boot still masks SME (SYS_ID_AA64PFR1_EL1[27:24] forced to 0; AT_HWCAP2 0x3a6181). Opt-in id_aa64pfr1.sme=2 after reboot: dmesg SME2, min/max/default VL 64 B; /proc/cpuinfo sme/sme2; AT_HWCAP SVE=0, AT_HWCAP2 0x1a03fba6181 SME=1 SME2=1 SME2P1=1. clang 23.1.7 -march=armv8-a+sme+sme2 test: rdsvl=64; single fmopa 1000x16x16 256000 elems vs fmaf 0 mismatches; 2x accum fmopa non-dyadic 0 mismatches; ZA context-switch across 50 ms sleep 256/256 exact; SME2 zero {zt0}; SVCR=0 after smstop; three runs incl. cpu0/cpu11 PASS; 0 kernel faults.",
      "matches_pin": false
     },
     "s2idle": {
@@ -16445,6 +16444,17 @@
      "kernel": "1ce5def3908e",
      "aura": "1.0.0b23.2",
      "note": "Stub 27.2, NixOS. 512 GB SSD (AP0512Z): O_DIRECT fio 4 GiB QD32 write 3810 MiB/s, read 5713 MiB/s; 4 KiB randread QD64 232k IOPS; fstrim trimmed 16.9 GiB; 256 MiB file intact (page cache dropped) after 7 deep + 3 s2idle cycles, which closes the flush-across-sleep gap. Cmdline has nvme_apple.flush_interval=0 from the NixOS config. Earlier receipt by ulaas on the same kernel (2 TB AP2048Z, Btrfs over dm-crypt, SHA-256 match, dd write 2.6-2.9 GB/s, read 4.7-4.9 GB/s, TRIM through dm-crypt): https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261225-nvme.md",
+     "matches_pin": false
+    },
+    "ane": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j614s.md#ane",
+     "date": "2026-12-30",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261230-omarchy-ane.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j614s/20261230-omarchy-ane.md",
+     "kernel": "06e433eff824",
+     "aura": "1.0.0b21-gb31fa7f6",
+     "note": "Arch Linux ARM with Omarchy Mac, OS FW 26.6.2. Real H16G inference on /dev/accel/accel0 (ane_t6021, H16 ABI 3) with installed camera-denoise 07fa4a6: 3 Vane-compiled programs h16g-320x240/640x360/960x540 on synthetic NV12 frames, 300+120+120 mapped calls + 120 copy-path calls; 1080p p50 6.45 ms, 720p 2.56 ms, 640x480 0.96 ms; ane_stats jobs 0->660, busy_ns 0->1.27e9, wedged 0, no ANE/DART errors; output luma changed 26.7-34.7%, mapped/copy 1080p output hashes identical.",
      "matches_pin": false
     },
     "video": {
