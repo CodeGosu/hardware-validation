@@ -36,5 +36,49 @@ MEMORY_DEVICE_0_CONFIGURED_SPEED_MTS=8533
 MEMORY_DEVICE_0_FORM_FACTOR=Row Of Chips
 ```
 
-`25769803776` bytes is 24 GiB. Serial numbers and other per-machine
-identifiers were omitted.
+`25769803776` bytes is 24 GiB.
+
+## Speaker amplifiers
+
+Six `sn012776` devices are present on I²C and bound to `tas2764`:
+
+```text
+0-0038 name=sn012776 modalias=of:NcodecT(null)Cti,sn012776Cti,tas2764 driver=tas2764
+0-0039 name=sn012776 modalias=of:NcodecT(null)Cti,sn012776Cti,tas2764 driver=tas2764
+0-003a name=sn012776 modalias=of:NcodecT(null)Cti,sn012776Cti,tas2764 driver=tas2764
+2-003b name=sn012776 modalias=of:NcodecT(null)Cti,sn012776Cti,tas2764 driver=tas2764
+2-003c name=sn012776 modalias=of:NcodecT(null)Cti,sn012776Cti,tas2764 driver=tas2764
+2-003d name=sn012776 modalias=of:NcodecT(null)Cti,sn012776Cti,tas2764 driver=tas2764
+```
+
+## Headphone codec
+
+The CS42L84 codec is bound at I²C address `1-004b`:
+
+```text
+1-004b name=cs42l84 modalias=of:NcodecT(null)Ccirrus,cs42l84 driver=cs42l84
+```
+
+## USB-C controllers
+
+Four `sn201202x` controllers are bound on SPMI:
+
+```text
+1-08 driver=sn201202x
+1-0a driver=sn201202x
+1-0c driver=sn201202x
+2-0c driver=sn201202x
+```
+
+## NFC
+
+The Stockholm NFC controller is bound at SPMI `7-09`:
+
+```text
+7-09 name= modalias= driver=apple-stockholm
+```
+
+Its `uevent` reports `OF_COMPATIBLE_0=apple,stockholm-nci` on
+`/spmi@510914000/nfc@9`.
+
+Serial numbers and other per-machine identifiers were omitted.
