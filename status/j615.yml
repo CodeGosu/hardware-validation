@@ -7,21 +7,21 @@ features:
     kernel: '80625471'
     state: working
   av1:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: AVD forced-hw v4l2slav1dec bit-exact NV12 SHA-256 (140df307d0ddd902, 2211840
+      B), 0 AVD faults
     state: working
   battery:
-    aura: 1.0.0b23.2
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261229-linux-7.4-aurora27-b232.md
-    kernel: ec75a78e4884
-    note: 'FW 27.2 (mBoot-20457.41.3), public signed 7.4.0-aurora27 (ec75a78e4884,
-      boot 7503c98d) + aura 1.0.0b23.2 + U-Boot ge42101402032: deep=5/5 (10/10 Wi-Fi
-      0s every wake), s2idle=1/1, gpu_across_sleep=4/4 (Apple M3 G15G C0), video=2/2
-      H.264/HEVC 600/600 bit-exact, 15/15 USB Wi-Fi modules load/unload, SEP/camera/BT/NVMe/SMC/battery/input
-      OK, apfs vermagic OK, 0 splats, 0 failed units.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: macsmc-battery 100% Full (26.4 C)
     state: working
   bench-cpu:
     aura: 1.0.0b23.3
@@ -36,15 +36,12 @@ features:
     kernel: '80625471'
     state: working
   bluetooth:
-    aura: 1.0.0b23.2
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261229-linux-7.4-aurora27-b232.md
-    kernel: ec75a78e4884
-    note: 'FW 27.2 (mBoot-20457.41.3), public signed 7.4.0-aurora27 (ec75a78e4884,
-      boot 7503c98d) + aura 1.0.0b23.2 + U-Boot ge42101402032: deep=5/5 (10/10 Wi-Fi
-      0s every wake), s2idle=1/1, gpu_across_sleep=4/4 (Apple M3 G15G C0), video=2/2
-      H.264/HEVC 600/600 bit-exact, 15/15 USB Wi-Fi modules load/unload, SEP/camera/BT/NVMe/SMC/battery/input
-      OK, apfs vermagic OK, 0 splats, 0 failed units.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 'Powered: yes; passive scan discovered 33 nearby devices'
     state: working
   boot:
     aura: 1.0.0b23.2-2-gf9939cd4
@@ -93,45 +90,53 @@ features:
       the green LED / notch U).'
     state: working
   camera:
-    aura: 1.0.0b23.2
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261229-linux-7.4-aurora27-b232.md
-    kernel: ec75a78e4884
-    note: 'FW 27.2 (mBoot-20457.41.3), public signed 7.4.0-aurora27 (ec75a78e4884,
-      boot 7503c98d) + aura 1.0.0b23.2 + U-Boot ge42101402032: deep=5/5 (10/10 Wi-Fi
-      0s every wake), s2idle=1/1, gpu_across_sleep=4/4 (Apple M3 G15G C0), video=2/2
-      H.264/HEVC 600/600 bit-exact, 15/15 USB Wi-Fi modules load/unload, SEP/camera/BT/NVMe/SMC/battery/input
-      OK, apfs vermagic OK, 0 splats, 0 failed units.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: apple-isp /dev/video0 5-frame V4L2 MMAP capture PASS (15552000 B)
     state: working
   capture-privacy-overlay:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 'capture_privacy: mode 0, style auto, panel off: revoke, camera: auto'
     state: working
   cpu-info:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 8 CPUs online (Apple M3 T8122)
     state: working
   cpufreq:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 2 active apple-cpufreq policies (policy0 696-4056 MHz, policy1 744-2748
+      MHz, schedutil)
     state: working
   cpuidle:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: apple_idle (menu), state0 WFI and state1 CPU PD active
     state: working
   crypto-aes:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: apple-sio-aes-crypto rev 5 (ctr/cbc/ecb-aes-apple-sio)
     state: working
   deep-sleep:
     aura: 1.0.0b23.2-2-gf9939cd4
@@ -154,10 +159,13 @@ features:
       planes 1, cursor active during motion 174/174, 0 splats, 0 failed units.'
     state: working
   device-security:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 'fwupdmgr security: UEFI bootservice variables Locked, Secure Enclave driver
+      Found, Linux kernel Untainted'
     state: working
   display:
     aura: 1.0.0b23.2-2-gf9939cd4
@@ -202,18 +210,20 @@ features:
       were disconnected on 16 Dec, so a current display retest is pending.
     state: partial
   gpu:
-    aura: 1.0.0b23.2-2-gf9939cd4
+    aura: 1.0.0b23.1-1-g839d6986
     by: Ryan Murray
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-9a13b0f0.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
     kernel: 9a13b0f009c1
+    note: Apple M3 (G15G C0) Vulkan, 0 GPU faults
     state: working
   gpu-rt-mesh:
-    aura: 1.0.0b23.2-2-gf9939cd4
+    aura: 1.0.0b23.1-1-g839d6986
     by: Ryan Murray
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-9a13b0f0.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
     kernel: 9a13b0f009c1
+    note: Apple M3 (G15G C0) Vulkan VK_KHR_ray_query, VK_EXT_mesh_shader, VK_KHR_cooperative_matrix
     state: working
   hdcp:
     aura: dev-8785b07e4bf4
@@ -249,33 +259,38 @@ features:
       measurement.
     state: untested
   input:
-    aura: 1.0.0b23.2
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261229-linux-7.4-aurora27-b232.md
-    kernel: ec75a78e4884
-    note: 'FW 27.2 (mBoot-20457.41.3), public signed 7.4.0-aurora27 (ec75a78e4884,
-      boot 7503c98d) + aura 1.0.0b23.2 + U-Boot ge42101402032: deep=5/5 (10/10 Wi-Fi
-      0s every wake), s2idle=1/1, gpu_across_sleep=4/4 (Apple M3 G15G C0), video=2/2
-      H.264/HEVC 600/600 bit-exact, 15/15 USB Wi-Fi modules load/unload, SEP/camera/BT/NVMe/SMC/battery/input
-      OK, apfs vermagic OK, 0 splats, 0 failed units.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: Apple MTP keyboard/multi-touch/Force Click, SMC lid, USB-C DP, headphone
+      jack inputs registered
     state: working
   jpeg:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: Apple JPEG hw v4l2jpegenc (7213 B, PSNR 57.16 dB) + v4l2jpegdec (460800
+      B, PSNR 76.98 dB), 0 faults
     state: working
   kbd-backlight:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: kbd_backlight active (cur=128, max=255)
     state: working
   magsafe:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: macsmc-ac Mains online=1
     state: working
   mic-lid-disconnect:
     aura: 1.0.0b23.3
@@ -284,35 +299,45 @@ features:
     kernel: '80625471'
     state: working
   mics:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
-    state: working
-  nfc:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
-    state: working
-  notch:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
-    state: working
-  nvme:
-    aura: 1.0.0b23.2-2-gf9939cd4
+    aura: 1.0.0b23.1-1-g839d6986
     by: Ryan Murray
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-9a13b0f0.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
     kernel: 9a13b0f009c1
+    note: Silent PipeWire mic capture PASS (284672 frames, 279996 non-zero, zero playback)
+    state: working
+  nfc:
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: apple-stockholm 4-09 NCI 1.0 controller (manufacturer 0x04, firmware 41010160;
+      parked off)
+    state: working
+  notch:
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: apple-dcp 64-pixel notch detected (shown) on card1-eDP-1 (2880x1864)
+    state: working
+  nvme:
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 8 MiB write + fsync + iflag=direct SHA-256 readback PASS
     state: working
   nvram:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: mtd3 nvram present; aurora-bless --list-volumes read-only PASS
     state: working
   perf-pmu:
     aura: 1.0.0b23.3
@@ -321,16 +346,21 @@ features:
     kernel: '80625471'
     state: working
   power-profiles:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: powerprofilesctl platform_profile cycled balanced -> power-saver -> balanced
     state: working
   prores:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: Apple ProRes hw prores_v4l2m2m nv16 encode (72491 B, PSNR 69.29 dB) + v4l2proresdec
+      (PSNR 69.29 dB), 0 faults
     state: working
   reboot:
     aura: 1.0.0b23.2-2-gf9939cd4
@@ -340,21 +370,21 @@ features:
     kernel: 9a13b0f009c1
     state: working
   s2idle:
-    aura: 1.0.0b23.2
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261229-linux-7.4-aurora27-b232.md
-    kernel: ec75a78e4884
-    note: 'FW 27.2 (mBoot-20457.41.3), public signed 7.4.0-aurora27 (ec75a78e4884,
-      boot 7503c98d) + aura 1.0.0b23.2 + U-Boot ge42101402032: deep=5/5 (10/10 Wi-Fi
-      0s every wake), s2idle=1/1, gpu_across_sleep=4/4 (Apple M3 G15G C0), video=2/2
-      H.264/HEVC 600/600 bit-exact, 15/15 USB Wi-Fi modules load/unload, SEP/camera/BT/NVMe/SMC/battery/input
-      OK, apfs vermagic OK, 0 splats, 0 failed units.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: rtcwake -d rtc1 -m freeze -s 10 (apple-pmu-rtc) PASS (ok=0->1, fail=0->0)
     state: working
   scaler:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: Apple scaler hw v4l2convert 640x384->384x256 NV12 (737280 B, PSNR 43.67
+      dB vs bilinear ref), 0 faults
     state: working
   secure-boot:
     aura: v1.0.0b23-15-gc106f72f
@@ -369,32 +399,30 @@ features:
       byte-exact)'
     state: working
   sensors-aop:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 6/6 IIO AOP sensors live (als-temp, devmotion6, als, las, accel, gyro)
     state: working
   sep:
-    aura: 1.0.0b23.2
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261229-linux-7.4-aurora27-b232.md
-    kernel: ec75a78e4884
-    note: 'FW 27.2 (mBoot-20457.41.3), public signed 7.4.0-aurora27 (ec75a78e4884,
-      boot 7503c98d) + aura 1.0.0b23.2 + U-Boot ge42101402032: deep=5/5 (10/10 Wi-Fi
-      0s every wake), s2idle=1/1, gpu_across_sleep=4/4 (Apple M3 G15G C0), video=2/2
-      H.264/HEVC 600/600 bit-exact, 15/15 USB Wi-Fi modules load/unload, SEP/camera/BT/NVMe/SMC/battery/input
-      OK, apfs vermagic OK, 0 splats, 0 failed units.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: apple_sep 29e400000.sep ready in 627 ms (12 endpoints, key store open, xART
+      enabled, hwrng 32 B; aurora-sep PASS 23/0/0)
     state: working
   smc:
-    aura: 1.0.0b23.2
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261229-linux-7.4-aurora27-b232.md
-    kernel: ec75a78e4884
-    note: 'FW 27.2 (mBoot-20457.41.3), public signed 7.4.0-aurora27 (ec75a78e4884,
-      boot 7503c98d) + aura 1.0.0b23.2 + U-Boot ge42101402032: deep=5/5 (10/10 Wi-Fi
-      0s every wake), s2idle=1/1, gpu_across_sleep=4/4 (Apple M3 G15G C0), video=2/2
-      H.264/HEVC 600/600 bit-exact, 15/15 USB Wi-Fi modules load/unload, SEP/camera/BT/NVMe/SMC/battery/input
-      OK, apfs vermagic OK, 0 splats, 0 failed units.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: macsmc_hwmon (46.2 C), macsmc_soc_die (52.8 C), macsmc_battery, macsmc_ac
+      active
     state: working
   speakers:
     aura: 1.0.0b23.1-1-g839d6986
@@ -444,10 +472,13 @@ features:
       physical finger.
     state: untested
   touchid-internal:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: Touch ID SPI sensor online/attached, restored 2 enrolled identities across
+      reboot (fprintd)
     state: working
   touchid-lid-disable:
     aura: 1.0.0b23.3
@@ -456,16 +487,21 @@ features:
     kernel: '80625471'
     state: working
   usb:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-final.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 3 Type-C ports + 2 Thunderbolt domains (domain0..1, 0-1 attached)
     state: working
   usb-pd:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 3 Type-C ports (port0..2 with 3 partners) and 3 tps6598x PD supplies (C
+      [PD])
     state: working
   usb4-pcie:
     aura: 1.0.0b19
@@ -480,27 +516,29 @@ features:
       Needs the EG02 TB5 dock re-attached (hands, MORNING.md).'
     state: working
   video:
-    aura: 1.0.0b23.2
-    date: '2026-12-29'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261229-linux-7.4-aurora27-b232.md
-    kernel: ec75a78e4884
-    note: 'FW 27.2 (mBoot-20457.41.3), public signed 7.4.0-aurora27 (ec75a78e4884,
-      boot 7503c98d) + aura 1.0.0b23.2 + U-Boot ge42101402032: deep=5/5 (10/10 Wi-Fi
-      0s every wake), s2idle=1/1, gpu_across_sleep=4/4 (Apple M3 G15G C0), video=2/2
-      H.264/HEVC 600/600 bit-exact, 15/15 USB Wi-Fi modules load/unload, SEP/camera/BT/NVMe/SMC/battery/input
-      OK, apfs vermagic OK, 0 splats, 0 failed units.'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: AVD forced-hw v4l2slh264dec (56a4b79deaa8ca21) + v4l2slh265dec (f6a3c5198e5767bc)
+      bit-exact NV12 SHA-256, 0 AVD faults
     state: working
   video-enc:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: Apple AVE hw h264_v4l2m2m encode PASS (17143 B)
     state: working
   wake-on-lan:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: WoWLAN enabled (wake up on magic packet)
     state: working
   wifi:
     aura: 1.0.0b23.2-2-gf9939cd4
@@ -510,8 +548,10 @@ features:
     kernel: 9a13b0f009c1
     state: working
   wifi-6ghz:
-    aura: 1.0.0b23.3
-    date: '2026-12-25'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261225-linux-7.4-aurora21-b233-full-sweep.md
-    kernel: '80625471'
+    aura: 1.0.0b23.1-1-g839d6986
+    by: Ryan Murray
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20270101-aurora29-sweep-9a13b0f0.md
+    kernel: 9a13b0f009c1
+    note: 24 enabled 6 GHz channels in iw list; 5 GHz link active (3/3 ping 0% loss)
     state: working
