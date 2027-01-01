@@ -6,7 +6,7 @@ Every version of every Apple silicon Mac: 43 chip variants in 65 models, 101 ver
 
 ✅ started · ⚠️ ran, start only partly shown · ❔ the model has started, but nobody recorded which version · ⬜ no start recorded, which doesn't mean it can't work.
 
-So far: 45 ✅, 12 ⚠️, 18 ❔, 26 ⬜. **Do you have one of the ❔ or ⬜?** [Tell us](CONTRIBUTING.md), one start is enough.
+So far: 46 ✅, 11 ⚠️, 18 ❔, 26 ⬜. **Do you have one of the ❔ or ⬜?** [Tell us](CONTRIBUTING.md), one start is enough.
 
 Search it: `tools/ledger find A3404`, `tools/ledger variants j700`, `tools/ledger filter --soc T6050 --never-run` ([how to](CONTRIBUTING.md#chips-variants-and-parts)). For scripts: [`data/ledger.json`](data/ledger.json).
 
@@ -255,7 +255,7 @@ T6050 · 3 nm, third generation · G17D GPU · 2 dies · 4 video encode and 4 Pr
 | CPU cores | GPU cores | Mac | Memory | Bandwidth | Storage | Options | Start |
 |---|---|---|---|---|---|---|---|
 | 30 (10 super + 20 performance) | 64 | [Mac Studio (M5 Ultra, 2026)](Boards/j775d.md#versions-of-this-mac) `j775d` | 96, 256 GB | 1200 GB/s | 1, 2, 4, 8, 16 TB |  | ⚠️ [ran, start only partly shown (outside tester, kernel `bcbb6346cc04`)](evidence/j775d/20261206-checks.log) |
-| 36 (12 super + 24 performance) | 80 | [Mac Studio (M5 Ultra, 2026)](Boards/j775d.md#versions-of-this-mac) `j775d` | 96, 256, 512 GB | 1200 GB/s | 1, 2, 4, 8, 16 TB |  | ⚠️ [ran, start only partly shown (outside tester)](https://github.com/aurora-silicon/linux/pull/4952) |
+| 36 (12 super + 24 performance) | 80 | [Mac Studio (M5 Ultra, 2026)](Boards/j775d.md#versions-of-this-mac) `j775d` | 96, 256, 512 GB | 1200 GB/s | 1, 2, 4, 8, 16 TB |  | ✅ [started (outside tester, kernel `9a13b0f009c1`)](evidence/j775d/20270101-aurora29.md) |
 
 ## M6
 

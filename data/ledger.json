@@ -7680,10 +7680,11 @@
      "bandwidth_gbs": [1200],
      "source": "https://support.apple.com/en-us/128107",
      "start": {
-      "state": "partial",
+      "state": "working",
       "who": "outside tester",
-      "src": "https://github.com/aurora-silicon/linux/pull/4952",
-      "note": "36 CPU cores online; the report doesn't mention the GPU"
+      "kernel": "9a13b0f009c1",
+      "src": "evidence/j775d/20270101-aurora29.md",
+      "note": "36 CPU cores online and 80 of 80 GPU cores enabled"
      }
     }
    ],
