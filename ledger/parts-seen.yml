@@ -80,6 +80,7 @@ seen:
   - {board: j716c, part: memory-micron, who: outside tester, src: 'https://github.com/aurora-silicon/adt-collection/blob/main/live/27.2/t6050-j716c.txt'}
   - {board: j773g, part: nor-c88317, who: team, src: 'https://github.com/aurora-silicon/linux/pull/2625'}
   - {board: j773g, part: ssd-ap0512z, who: team, src: 'https://github.com/aurora-silicon/linux/pull/7190'}
+  - {board: j773g, part: ssd-ap0256z, who: outside tester, read: January 2027, src: 'https://github.com/aurora-silicon/linux/pull/8229#issuecomment-8271864060'}
   - {board: j773g, part: memory-hynix, who: outside tester, src: 'https://github.com/GravityLinux/adt-collection/blob/master/26.6.2/t8132-j773.txt'}
   - {board: j773s, part: memory-hynix, who: outside tester, src: 'https://github.com/GravityLinux/adt-collection/blob/master/26.6.2/t6040-j773s.txt'}
   - {board: j616c, part: memory-hynix, who: outside tester, src: 'https://github.com/GravityLinux/adt-collection/blob/master/26.6.2/t6041-j616c.txt'}
