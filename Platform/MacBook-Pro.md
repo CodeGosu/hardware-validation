@@ -336,7 +336,7 @@ The table above is per model. A start counts only for the version it was made on
 | [MacBook Pro (16-inch, M2 Pro, 2023)](../Boards/j416s.md#versions-of-this-mac) `j416s` | 12 CPU / 19 GPU cores | ⚠️ [ran, start only partly shown](../evidence/j416s) |
 | [MacBook Pro (16-inch, M2 Max, 2023)](../Boards/j416c.md#versions-of-this-mac) `j416c` | 12 CPU / 30 GPU cores | ✅ [started (outside tester, kernel `c0a478db512b`)](https://github.com/aurora-silicon/linux/pull/4177) |
 | [MacBook Pro (16-inch, M2 Max, 2023)](../Boards/j416c.md#versions-of-this-mac) `j416c` | 12 CPU / 38 GPU cores | ⬜ no start recorded |
-| [MacBook Pro (14-inch, M3, 2023)](../Boards/j504.md#versions-of-this-mac) `j504` | 8 CPU / 10 GPU cores | ✅ [started (outside tester, kernel `7.3.0.aurora`)](https://github.com/aurora-silicon/linux/pull/524) |
+| [MacBook Pro (14-inch, M3, 2023)](../Boards/j504.md#versions-of-this-mac) `j504` | 8 CPU / 10 GPU cores | ✅ [started (outside tester, kernel `7.3.0.aurora`)](https://github.com/omacom/linux-aurora/issues/524) |
 | [MacBook Pro (14-inch, M3 Pro, Nov 2023)](../Boards/j514s.md#versions-of-this-mac) `j514s` | 11 CPU / 14 GPU cores | ✅ [started (outside tester, kernel `f5f6446c0265`)](../evidence/j514s/20261206-debian-7.3.0-9-with-sleep.log) |
 | [MacBook Pro (14-inch, M3 Pro, Nov 2023)](../Boards/j514s.md#versions-of-this-mac) `j514s` | 12 CPU / 18 GPU cores | ✅ [started (outside tester, kernel `79c84a7`)](../evidence/j514s/20261231-fedora45-79c84a7-boot.md) |
 | [MacBook Pro (16-inch, M3 Pro, Nov 2023)](../Boards/j516s.md#versions-of-this-mac) `j516s` | 12 CPU / 18 GPU cores | ✅ [started (kernel `c0afbd055f33`)](../Boards/j516s.md#validation) |

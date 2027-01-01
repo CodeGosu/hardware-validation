@@ -105,8 +105,8 @@ The table above is per model. A start counts only for the version it was made on
 | [Mac mini (M2 Pro, 2023)](../Boards/j474s.md#versions-of-this-mac) `j474s` | 10 CPU / 16 GPU cores | ⬜ no start recorded |
 | [Mac mini (M2 Pro, 2023)](../Boards/j474s.md#versions-of-this-mac) `j474s` | 12 CPU / 19 GPU cores | ⬜ no start recorded |
 | [Mac mini (M4, 2024)](../Boards/j773g.md#versions-of-this-mac) `j773g` | 10 CPU / 10 GPU cores | ✅ [started (kernel `e5ad5200035c`)](../Boards/j773g.md#validation) |
-| [Mac mini (M4 Pro, 2024)](../Boards/j773s.md#versions-of-this-mac) `j773s` | 12 CPU / 16 GPU cores | ✅ [started (outside tester, kernel `940c982ce629`)](https://github.com/aurora-silicon/linux/issues/1479) |
-| [Mac mini (M4 Pro, 2024)](../Boards/j773s.md#versions-of-this-mac) `j773s` | 14 CPU / 20 GPU cores | ✅ [started (outside tester)](https://github.com/aurora-silicon/aura/pull/795) |
+| [Mac mini (M4 Pro, 2024)](../Boards/j773s.md#versions-of-this-mac) `j773s` | 12 CPU / 16 GPU cores | ✅ [started (outside tester, kernel `940c982ce629`)](https://github.com/aurora-silicon/linux/issues/1479#issuecomment-7646963222) |
+| [Mac mini (M4 Pro, 2024)](../Boards/j773s.md#versions-of-this-mac) `j773s` | 14 CPU / 20 GPU cores | ✅ [started (outside tester)](https://github.com/aurora-silicon/linux/issues/1479#issuecomment-7630012802) |
 | [Mac mini (M5 Pro, 2026)](../Boards/j873s.md#versions-of-this-mac) `j873s` | 15 CPU / 16 GPU cores | ⬜ no start recorded |
 | [Mac mini (M5 Pro, 2026)](../Boards/j873s.md#versions-of-this-mac) `j873s` | 18 CPU / 20 GPU cores | ✅ [started (outside tester, kernel `31bdeb4573cd`)](../evidence/j873s/20261227-j873s-validation.md) |
 | [Mac mini (M6)](../Boards/j873g.md#versions-of-this-mac) `j873g` | 12 CPU / 12 GPU cores | ✅ [started (kernel `63108936100b`)](../Boards/j873g.md#validation) |

@@ -3528,7 +3528,7 @@
       "state": "working",
       "who": "outside tester",
       "kernel": "7.3.0.aurora1-1",
-      "src": "https://github.com/aurora-silicon/linux/pull/524"
+      "src": "https://github.com/omacom/linux-aurora/issues/524"
      }
     }
    ],
@@ -5661,7 +5661,7 @@
       "state": "working",
       "who": "outside tester",
       "kernel": "940c982ce629",
-      "src": "https://github.com/aurora-silicon/linux/issues/1479",
+      "src": "https://github.com/aurora-silicon/linux/issues/1479#issuecomment-7646963222",
       "note": "1 Gb Ethernet"
      }
     },
@@ -5683,7 +5683,7 @@
      "start": {
       "state": "working",
       "who": "outside tester",
-      "src": "https://github.com/aurora-silicon/aura/pull/795"
+      "src": "https://github.com/aurora-silicon/linux/issues/1479#issuecomment-7630012802"
      }
     }
    ],
