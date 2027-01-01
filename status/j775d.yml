@@ -1,163 +1,196 @@
 # Status for j775d. Edit with tools/hv set; history: git log -p status/j775d.yml
 features:
   ane:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-ane.log
-    kernel: f468a4bf4f28
-    note: '27.2 stub: H17 die-0 ANE (/dev/accel/accel0, ABI 3) on main (+ #3989 for
-      J775D boot): A.hwx 1000/1000 & B.hwx 200/200 bit-exact, MobileNetV1 224 16/16
-      top-1 (p50 0.601 ms), pre & post s2idle (rtc1 1/1), clean idle park ane-sys
-      off-0, 0 faults (die-1 ANE not yet enabled)'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#media-engines-and-neural-engine
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: first die: 1000 of 1000 addition runs bit-exact,
+      three convolution programs within 0.003 relative error, exact again after sleep.
+      Second die not enabled'
     state: working
   av1:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/linux/pull/2278#issuecomment-7084262551
-    kernel: 690e8cc4b8b7
-    note: '27.0/27.2 stub: AVD hardware AV1 decode verified across 246 conformance
-      streams (245-246 bit-exact md5)'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#media-engines-and-neural-engine
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: 1080p, 4K and 10-bit bit-exact through GStreamer
+      and VA-API'
     state: working
   bench-cpu:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://browser.geekbench.com/v6/cpu/19567436
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: Geekbench 6.7.1 AArch64 CPU, AC, 30 cores (4x 5M
-      + 2x 5P), 16/16 SC + 16/16 MC PASS, 0 faults'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#benchmarks
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: Geekbench 6.7.3 SC 3425 / MC 36885 with the performance
+      governor (v6/cpu/19661287). On main f76dcd0f6a29: SC 4001 / MC 38601'
     state: working
   bench-gpu:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://browser.geekbench.com/v6/compute/7007710
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: Geekbench 6.7.1 AArch64 Vulkan on Borealis (G17D
-      B1, 64/80 cores), 8/8 PASS, 0 GPU/MMU faults (OpenCL rusticl not installed)'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#benchmarks
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: Geekbench 6.7.3 Vulkan 281929 (v6/compute/7034234),
+      OpenCL 169691 (v6/compute/7034239). On main f76dcd0f6a29: Vulkan 359011, OpenCL
+      183421'
     state: working
   bluetooth:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: btcentauri_t6050 hci0 powered (manufacturer 0x004c,
-      HCI/LMP v0x11), 5 s scan sees 20 nearby devices, 0 BT driver errors'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#storage-ports-and-network
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: powered, 20 devices found in 12 s'
     state: working
   boot:
-    aura: 1.0.0b23.4-97081056c2dd
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#start
     issue: https://github.com/aurora-silicon/linux/issues/4953
-    kernel: ec75a78e4884
-    note: '27.2 fw: 3 starts with 2x 4K monitors, 36 CPUs, dual-die GPU, Ethernet/Wi-Fi,
-      light sleep PASS on 7.4.0-aurora27 + b23.4 test build 97081056c2dd (Stage 1
-      aura#1072 6d589480); still pending 7.4.0-aurora29 + tagged release loader +
-      default cmdline/0-failed-units/apple-spmi 0x6a100f00 check'
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: desktop on two 4K monitors, 0 failed units, 36
+      of 36 CPUs, both GPU dies, distribution''s own command line. Still open: tagged
+      release loader (this was Stage 2 73757959 with Stage 1 aura#1072 6d589480),
+      and apple-spmi fault 0x6a100f00 still appears once per start'
     state: partial
   cpu-info:
-    aura: 1.0.0b23.4-97081056c2dd
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
-    kernel: ec75a78e4884
-    note: '27.2 fw: 36 of 36 CPUs online on 7.4.0-aurora27 + Aura b23.4 test build
-      97081056c2dd'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#cpu-and-power
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: 36 of 36 CPUs in 6 clusters, 4x 4380 MHz and 2x
+      4608 MHz, all reached under load'
     state: working
   cpufreq:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: 30 CPUs across 6 cpufreq policies (4x 5M 300-4380
-      MHz + 2x 5P 300-4608 MHz) active under schedutil governor'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#cpu-and-power
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: all 6 clusters reach their maximum (4380/4608
+      MHz) under all-core and single-core load; at idle four of the six were at 300
+      MHz'
     state: working
   cpuidle:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: apple_idle + menu governor active; state0/state1
-      WFI residency accumulating across M and P clusters'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#cpu-and-power
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: apple_idle with the menu governor, all 36 CPUs
+      enter idle, 34 W at idle'
     state: working
   crypto-aes:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/linux/pull/4440#issuecomment-7462086220
-    kernel: 7b44913f081d
-    note: '27.2 sys / 27.2 stub: apple-sio-aes rev 5 42-bit DMA (merged in linux#4440),
-      9/9 1 MiB dm-crypt modes bit-exact vs aes-ce (47,232 reqs, 0 errors), clean
-      autosuspend (aes off-0, sio/fab8-soc on) and module reload'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#media-engines-and-neural-engine
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: ECB, CBC and CTR at 128, 192 and 256 bits through
+      dm-crypt, 18 of 18 identical between the engine and the CPU'
     state: working
   ethernet:
-    aura: 1.0.0b23.4-97081056c2dd
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
-    kernel: ec75a78e4884
-    note: '27.2 fw: Ethernet active across 3 starts on 7.4.0-aurora27 + Aura b23.4
-      test build 97081056c2dd'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#storage-ports-and-network
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: 10 Gb/s full duplex, 20 of 20 pings, up again
+      after light sleep'
     state: working
   ext-display:
-    aura: 1.0.0b23.4-97081056c2dd
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
-    kernel: ec75a78e4884
-    note: '27.2 fw: both 4K monitors active across 3 starts on 7.4.0-aurora27 + Aura
-      b23.4 test build 97081056c2dd (aura#1156)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#displays-and-docks
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: two 4K monitors at 120 Hz on a Thunderbolt 5 dock,
+      both back after replugging the dock (one after about 11 s). HDMI has its own
+      row'
     state: working
   gpu:
-    aura: 1.0.0b23.4-97081056c2dd
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
-    kernel: ec75a78e4884
-    note: '27.2 fw: both GPU dies active across 3 starts on 7.4.0-aurora27 + Aura
-      b23.4 test build 97081056c2dd'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#gpu
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: Borealis Vulkan 1.4 and OpenGL 4.6 on 80 of 80
+      cores, peak 1620 MHz, 76 of 76 general dEQP-VK cases, 0 GPU errors'
     state: working
   gpu-neural:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: Borealis exposes VK_KHR_cooperative_matrix (rev 2)
-      and VK_NV_cooperative_matrix2 (rev 1); dEQP-VK cooperative_matrix 7/7 executed
-      PASS (3 NS for shader64BitIndexing), 0 fail'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#gpu
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: cooperative matrix 283 of 283 supported dEQP-VK
+      cases, VK_KHR_cooperative_matrix and VK_NV_cooperative_matrix2'
     state: working
   gpu-rt-mesh:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: Borealis exposes VK_KHR_ray_query (rev 1) and VK_EXT_mesh_shader
-      (rev 1); dEQP-VK.ray_query 10/10 PASS and dEQP-VK.mesh_shader 10/10 PASS, 0
-      GPU faults'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#gpu
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: mesh shading 2000 of 2000 (one only when repeated);
+      ray query 1667 of 1674 supported cases, the same 7 fail when repeated (names
+      in the evidence). 0 GPU errors'
+    state: partial
+  hdmi-hfr:
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#hdmi
+    kernel: f76dcd0f6a29
+    note: '27.2 fw, main at f76dcd0f6a29: 4K 240 Hz with DSC works. 8K and VRR not
+      tested. On 7.4.0-aurora29 HDMI crashed, see hdmi-out'
+    state: partial
+  hdmi-out:
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#hdmi
+    kernel: f76dcd0f6a29
+    note: '27.2 fw, main at f76dcd0f6a29: picture at 4K 240 Hz on all four plugs,
+      next to two 4K 240 Hz dock monitors, no crash. NOT WORKING on 7.4.0-aurora29
+      (9a13b0f009c1): the display coprocessor crashed once after a 0.2 s reconnect
+      at 4K 120 Hz with DSC, HDMI dark until restart. That exact sequence did not
+      occur on main'
     state: working
   headphones:
-    aura: 1.0.0b19-c0aaf316
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/linux/pull/2890
-    kernel: 88b412ca5f4a
-    note: '27.2 stub: AppleJ775D sound card registers via AOP RTKit mailbox with Headphone
-      Jack and Headset Mic Jack controls (0 AOP errors); physical plug detect and
-      playback untested (headless lab)'
-    state: partial
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#storage-ports-and-network
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: output switches on plugging in and the owner heard
+      sound. Left and right not checked one by one'
+    state: working
   jpeg:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/linux/pull/2278#issuecomment-7084262551
-    kernel: 85e255df9d40
-    note: '27.0/27.2 stub: hardware JPEG encode verified on both engines (/dev/video10,
-      /dev/video13, HWREV 0x110010, byte-identical output matching libjpeg-turbo PSNR);
-      hardware JPEG decode untested'
-    state: partial
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#media-engines-and-neural-engine
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: encode 57.2 dB and decode 77.0 dB against software
+      with a small picture, 1080p decode 65.5 dB on both decoders. Our own 1080p encode
+      test wrote no data, not looked into'
+    state: working
+  mte:
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#cpu-and-power
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: a wrong tag causes a synchronous tag fault (si_code
+      9)'
+    state: working
   nfc:
     aura: 1.0.0b19-56-g90b2157a
     by: funkzy
@@ -172,13 +205,13 @@ features:
       0 new kernel errors'
     state: working
   nvme:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: APPLE SSD AP1024Z (/dev/nvme0n1, 931.8 GiB) online
-      as root device with discard/TRIM enabled (discard_max_bytes=2199023255040)'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#storage-ports-and-network
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: 5.1 GB/s write, 8.6 GB/s read, 268k random reads
+      per second, data verified, TRIM works, reads fine after light sleep'
     state: working
   nvram:
     aura: 1.0.0b19-c0aaf316
@@ -190,35 +223,31 @@ features:
       12 banks); aurora-bless --next write, read-back, and clear verified'
     state: working
   perf-pmu:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: apple_t6050_pmu registered; perf stat -e cycles,instructions
-      returns live hardware counter values'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#cpu-and-power
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: cycles, instructions and branch misses count on
+      all 6 clusters'
     state: working
   power-profiles:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-07'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261207-power-profiles.log
-    kernel: 403bd959de38
-    note: '27.2 stub: apple-clpc platform-profile-0 (low-power / balanced / performance)
-      on main (+ #3989 for J775D boot): balanced 4380/4608 MHz across all 6 clusters
-      (97.8 W 12-core load), low-power caps to 2652/2880 MHz (42.5 W, -56.5%), performance
-      4380/4608 MHz (98.4 W), balanced restored (97.4 W); post-s2idle (rtc1 1/1) profile
-      cycling PASS, 0 new kernel errors'
-    state: working
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#cpu-and-power
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: balanced 4380/4608 MHz at 173 W and low power
+      2652/2880 MHz at 78 W work. A performance profile is not offered on this kernel'
+    state: partial
   prores:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-batch1.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: apple-prores (/dev/video11 encode, /dev/video12 decode)
-      passed 1920x1080 V4L2 M2M encode + ffmpeg decode + hardware decode across 422
-      Proxy/LT/422/HQ (PSNR 46.16-99.99 dB) and 4444 NV24 (99.99 dB), 0 errors'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#media-engines-and-neural-engine
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: 422 Proxy, LT, 422, HQ and 4444 encode and decode,
+      decode at 66 dB against software'
     state: working
   reboot:
     aura: 1.0.0b23.4-97081056c2dd
@@ -229,21 +258,34 @@ features:
       + Aura b23.4 test build 97081056c2dd'
     state: working
   s2idle:
-    aura: 1.0.0b23.4-97081056c2dd
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
-    kernel: ec75a78e4884
-    note: '27.2 fw: light sleep PASS on 7.4.0-aurora27 + Aura b23.4 test build 97081056c2dd'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#sleep
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: 4 of 4 light sleeps woken by the clock (1x 15
+      s, 3x 25 s); dock monitors, Wi-Fi and Ethernet connected again after each longer
+      one, SSD and Neural Engine fine afterwards'
     state: working
   scaler:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/linux/pull/4732#issuecomment-7454667600
-    kernel: 8ea27212acca
-    note: '27.2 sys / 27.2 stub: both MSR23 scaler/CSC engines (/dev/video17, /dev/video18)
-      passed 18/18 live V4L2 M2M jobs (NV12/P010/NV24/GREY/AR24 crop/compose/scaling,
-      0 faults)'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#media-engines-and-neural-engine
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: NV12, P010, NV16 and NV24 on both engines, 36.7
+      to 41.2 dB against software. Our grey output test wrote no data and BGRA reached
+      only 25 dB, not looked into. Both formats passed on 8ea27212acca (linux#4732)'
+    state: partial
+  sdcard:
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#storage-ports-and-network
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: 4 GB SDHC card: 19.7 MB/s read, 5.7 MB/s write,
+      148 MiB read back identical, found again after reinserting, 0 errors. UHS cards
+      not tested'
     state: working
   sep:
     aura: 1.0.0b19-56-g90b2157a
@@ -258,38 +300,70 @@ features:
       entropy, touchid=absent, 0 apple_sep errors, Macintosh HD reboot round trip'
     state: working
   smc:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: macsmc_hwmon (board temps + dual fans ~1000 RPM),
-      macsmc_soc_die temp, and macsmc-rtc (/dev/rtc0, wakealarm=yes) active'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#cpu-and-power
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: temperatures, both fans (about 1000 rpm), input
+      power and both clocks read; wake alarm on rtc1 woke the Mac 4 of 4 times. Power
+      button not tested'
     state: working
   sme:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: SME / SME2 / SME2p1 feature flags exposed in /proc/cpuinfo'
-    state: working
-  stub-272:
-    aura: 1.0.0b23.4-97081056c2dd
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
-    kernel: ec75a78e4884
-    note: 27.2 firmware verified on 7.4.0-aurora27 + Aura b23.4 test build 97081056c2dd
-    state: working
-  usb:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20261206-checks.log
-    kernel: bcbb6346cc04
-    note: '27.2 sys / 27.2 stub: USB-C xHCI controllers (usb3/usb4) active with live
-      USB-C device enumeration; USB4/Thunderbolt peripherals untested in lab'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#cpu-and-power
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: off by default (linux#6008), HWCAP2_SME=0. Not
+      tried with id_aa64pfr1.sme=2'
     state: partial
+  stub-272:
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#start
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: starts to the desktop with system and OS firmware
+      27.2'
+    state: working
+  tb-display-tunnel:
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#displays-and-docks
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: two 4K monitors at 120 Hz through a CalDigit TS5,
+      both back after replugging'
+    state: working
+  tb-p2p:
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#displays-and-docks
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: M5 Max linked at 80 Gb/s, thunderbolt0 came up
+      by itself, the M5 Max answered two pings. Throughput not measured'
+    state: working
+  tb5:
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#displays-and-docks
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: CalDigit TS5 linked at 80 Gb/s in both directions,
+      and an M5 Max at 80 Gb/s. 120 Gb/s not tested'
+    state: partial
+  usb:
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#storage-ports-and-network
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: all six USB-C ports: five found a hub at 10 Gb/s,
+      the sixth ran a Thunderbolt 5 dock. A USB drive behind the hub ran at 5 Gb/s,
+      157 MB/s read on one port'
+    state: working
   usb-a:
     aura: 1.0.0b19-56-g90b2157a
     by: funkzy
@@ -310,24 +384,24 @@ features:
       sourcing under load untested'
     state: partial
   video:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/linux/pull/2278#issuecomment-7084262551
-    kernel: 690e8cc4b8b7
-    note: '27.0/27.2 stub: dual AVD decoders (/dev/video14, /dev/video16, separate
-      bus_info in linux#2881); conformance md5 check: H.264 72/72, HEVC 142/143, VP9
-      201/176'
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#media-engines-and-neural-engine
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: H.264, HEVC and VP9 in 1080p and 4K, 720p H.264,
+      10-bit HEVC and VP9, all bit-exact through GStreamer and VA-API'
     state: working
   video-enc:
-    aura: 1.0.0b19-56-g90b2157a
-    by: funkzy
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/linux/pull/2882
-    kernel: b839ee8fcf17
-    note: '27.0/27.2 stub: Apple AVE (/dev/video15, firmware 26A428) H.264 (300 frames
-      720p NV12, PSNR 37.29 dB) and HEVC (PSNR 37.50 dB) hardware encode verified'
-    state: working
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
+    date: '2027-01-01'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#media-engines-and-neural-engine
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: H.264, HEVC and 10-bit HEVC encode every frame
+      at 32.7 to 33.3 dB, 1080p at 200 to 231 fps, 4K at 61 to 64 fps. MCTF pre-filter
+      not tested, our script found no device for it'
+    state: partial
   wake-on-lan:
     aura: 1.0.0b19-56-g90b2157a
     by: funkzy
@@ -340,12 +414,13 @@ features:
       s); post-wake 10 GbE link, NVMe direct read, and dEQP-VK.api.smoke 8/8 PASS'
     state: working
   wifi:
-    aura: 1.0.0b23.4-97081056c2dd
+    aura: 1.0.0b23.2-193-g73757959
+    by: erikwb
     date: '2027-01-01'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-b234-aurora27.md
-    kernel: ec75a78e4884
-    note: '27.2 fw: Wi-Fi active across 3 starts on 7.4.0-aurora27 + Aura b23.4 test
-      build 97081056c2dd'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j775d/20270101-aurora29.md#storage-ports-and-network
+    kernel: 9a13b0f009c1
+    note: '27.2 fw, 7.4.0-aurora29: 5 GHz at 1201 Mbit/s, 20 of 20 pings, up again
+      after light sleep'
     state: working
   wifi-6ghz:
     aura: 1.0.0b19-7bf44a63
